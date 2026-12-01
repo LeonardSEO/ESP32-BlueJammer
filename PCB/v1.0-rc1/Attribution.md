@@ -1,0 +1,6 @@
+# Attribution and source notes
+
+- **Carrier PCB and Vepando project files.** The current KiCad carrier, its fabrication outputs, and the assembly views were developed for Leonard van Hemert. The board carries the Vepando mark and Leonard's name.
+- **DIY reference and enclosure.** The enclosure review files are based on the regular DIY enclosure supplied with the original ESP32-RF Transmitter project by EmenstaNougat (@emensta). The reference asset was `ESP32-RF_DIY-PCB_enclosure.stl`, SHA-256 `a9c22a854e6f68869058547cc4ca6112acfbfb29c95de714dcb602a6f42c2b6a`. The local review adaptation includes the USB-C opening, carrier and OLED screw bosses, and branding. [Original project](https://github.com/EmenstaNougat/ESP32-RF-Transmitter)
+- **Firmware archive.** The firmware binaries are pre-existing third-party files. Their original contents, names, and relative paths are preserved in the [firmware archive](../../Firmware/). The [original license](../../LICENSE) remains with the project and has restrictions on copying, modification, and redistribution.
+- **Manufacturer documentation.** Part numbers and manufacturer datasheet links are recorded in the [carrier BOM](Carrier-BOM.csv). The optional OLED model follows a nominal Adafruit 326 outline and mounting pattern. [Adafruit 326](https://www.adafruit.com/product/326)

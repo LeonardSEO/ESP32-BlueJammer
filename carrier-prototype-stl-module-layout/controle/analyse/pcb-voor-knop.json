@@ -1,0 +1,8795 @@
+{
+  "analyzer_type": "pcb",
+  "schema_version": "1.4.0",
+  "kicad_version": "10.0",
+  "file_version": "20260206",
+  "statistics": {
+    "footprint_count": 20,
+    "front_side": 18,
+    "back_side": 2,
+    "smd_count": 8,
+    "tht_count": 6,
+    "copper_layers_used": 2,
+    "copper_layer_names": [
+      "B.Cu",
+      "F.Cu"
+    ],
+    "track_segments": 238,
+    "via_count": 12,
+    "zone_count": 2,
+    "total_track_length_mm": 506.55,
+    "board_width_mm": 48.3,
+    "board_height_mm": 61.2,
+    "board_area_mm2": 2956.0,
+    "net_count": 39,
+    "routing_complete": true,
+    "unrouted_net_count": 0
+  },
+  "layers": [
+    {
+      "number": 0,
+      "name": "F.Cu",
+      "type": "signal",
+      "alias": null
+    },
+    {
+      "number": 2,
+      "name": "B.Cu",
+      "type": "signal",
+      "alias": null
+    },
+    {
+      "number": 9,
+      "name": "F.Adhes",
+      "type": "user",
+      "alias": "F.Adhesive"
+    },
+    {
+      "number": 11,
+      "name": "B.Adhes",
+      "type": "user",
+      "alias": "B.Adhesive"
+    },
+    {
+      "number": 13,
+      "name": "F.Paste",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 15,
+      "name": "B.Paste",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 5,
+      "name": "F.SilkS",
+      "type": "user",
+      "alias": "F.Silkscreen"
+    },
+    {
+      "number": 7,
+      "name": "B.SilkS",
+      "type": "user",
+      "alias": "B.Silkscreen"
+    },
+    {
+      "number": 1,
+      "name": "F.Mask",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 3,
+      "name": "B.Mask",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 17,
+      "name": "Dwgs.User",
+      "type": "user",
+      "alias": "User.Drawings"
+    },
+    {
+      "number": 19,
+      "name": "Cmts.User",
+      "type": "user",
+      "alias": "User.Comments"
+    },
+    {
+      "number": 21,
+      "name": "Eco1.User",
+      "type": "user",
+      "alias": "User.Eco1"
+    },
+    {
+      "number": 23,
+      "name": "Eco2.User",
+      "type": "user",
+      "alias": "User.Eco2"
+    },
+    {
+      "number": 25,
+      "name": "Edge.Cuts",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 27,
+      "name": "Margin",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 31,
+      "name": "F.CrtYd",
+      "type": "user",
+      "alias": "F.Courtyard"
+    },
+    {
+      "number": 29,
+      "name": "B.CrtYd",
+      "type": "user",
+      "alias": "B.Courtyard"
+    },
+    {
+      "number": 35,
+      "name": "F.Fab",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 33,
+      "name": "B.Fab",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 39,
+      "name": "User.1",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 41,
+      "name": "User.2",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 43,
+      "name": "User.3",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 45,
+      "name": "User.4",
+      "type": "user",
+      "alias": null
+    }
+  ],
+  "setup": {
+    "board_thickness_mm": 1.6,
+    "stackup": [
+      {
+        "name": "F.SilkS",
+        "type": "Top Silk Screen",
+        "color": "White"
+      },
+      {
+        "name": "F.Paste",
+        "type": "Top Solder Paste"
+      },
+      {
+        "name": "F.Mask",
+        "type": "Top Solder Mask",
+        "color": "Black",
+        "thickness": 0.01
+      },
+      {
+        "name": "F.Cu",
+        "type": "copper",
+        "thickness": 0.035
+      },
+      {
+        "name": "dielectric 1",
+        "type": "core",
+        "thickness": 1.51,
+        "material": "FR4",
+        "epsilon_r": 4.5,
+        "loss_tangent": 0.02
+      },
+      {
+        "name": "B.Cu",
+        "type": "copper",
+        "thickness": 0.035
+      },
+      {
+        "name": "B.Mask",
+        "type": "Bottom Solder Mask",
+        "color": "Black",
+        "thickness": 0.01
+      },
+      {
+        "name": "B.Paste",
+        "type": "Bottom Solder Paste"
+      },
+      {
+        "name": "B.SilkS",
+        "type": "Bottom Silk Screen",
+        "color": "White"
+      }
+    ],
+    "pad_to_mask_clearance": 0.0,
+    "copper_finish": "None",
+    "dielectric_constraints": "no",
+    "legacy_teardrops": "no",
+    "allow_soldermask_bridges": "no"
+  },
+  "nets": {
+    "1": "/BOOT_IO0",
+    "2": "/GND",
+    "3": "/MODE_IO26",
+    "4": "/OLED_SCL",
+    "5": "/OLED_SDA",
+    "6": "/PWR_LED_A",
+    "7": "/RESET_EN",
+    "8": "/STATUS_IO27",
+    "9": "/STATUS_LED_A",
+    "10": "/USER_IO25",
+    "11": "/V3V3",
+    "12": "unconnected-(J1-Pin_12-Pad12)",
+    "13": "unconnected-(J1-Pin_13-Pad13)",
+    "14": "unconnected-(J1-Pin_15-Pad15)",
+    "15": "unconnected-(J1-Pin_16-Pad16)",
+    "16": "unconnected-(J1-Pin_17-Pad17)",
+    "17": "unconnected-(J1-Pin_18-Pad18)",
+    "18": "unconnected-(J1-Pin_19-Pad19)",
+    "19": "unconnected-(J1-Pin_3-Pad3)",
+    "20": "unconnected-(J1-Pin_4-Pad4)",
+    "21": "unconnected-(J1-Pin_5-Pad5)",
+    "22": "unconnected-(J1-Pin_6-Pad6)",
+    "23": "unconnected-(J1-Pin_7-Pad7)",
+    "24": "unconnected-(J1-Pin_8-Pad8)",
+    "25": "unconnected-(J2-Pin_10-Pad10)",
+    "26": "unconnected-(J2-Pin_11-Pad11)",
+    "27": "unconnected-(J2-Pin_12-Pad12)",
+    "28": "unconnected-(J2-Pin_13-Pad13)",
+    "29": "unconnected-(J2-Pin_15-Pad15)",
+    "30": "unconnected-(J2-Pin_16-Pad16)",
+    "31": "unconnected-(J2-Pin_17-Pad17)",
+    "32": "unconnected-(J2-Pin_18-Pad18)",
+    "33": "unconnected-(J2-Pin_19-Pad19)",
+    "34": "unconnected-(J2-Pin_2-Pad2)",
+    "35": "unconnected-(J2-Pin_4-Pad4)",
+    "36": "unconnected-(J2-Pin_5-Pad5)",
+    "37": "unconnected-(J2-Pin_7-Pad7)",
+    "38": "unconnected-(J2-Pin_8-Pad8)",
+    "39": "unconnected-(J2-Pin_9-Pad9)"
+  },
+  "net_name_to_id": {
+    "/BOOT_IO0": 1,
+    "/GND": 2,
+    "/MODE_IO26": 3,
+    "/OLED_SCL": 4,
+    "/OLED_SDA": 5,
+    "/PWR_LED_A": 6,
+    "/RESET_EN": 7,
+    "/STATUS_IO27": 8,
+    "/STATUS_LED_A": 9,
+    "/USER_IO25": 10,
+    "/V3V3": 11,
+    "unconnected-(J1-Pin_12-Pad12)": 12,
+    "unconnected-(J1-Pin_13-Pad13)": 13,
+    "unconnected-(J1-Pin_15-Pad15)": 14,
+    "unconnected-(J1-Pin_16-Pad16)": 15,
+    "unconnected-(J1-Pin_17-Pad17)": 16,
+    "unconnected-(J1-Pin_18-Pad18)": 17,
+    "unconnected-(J1-Pin_19-Pad19)": 18,
+    "unconnected-(J1-Pin_3-Pad3)": 19,
+    "unconnected-(J1-Pin_4-Pad4)": 20,
+    "unconnected-(J1-Pin_5-Pad5)": 21,
+    "unconnected-(J1-Pin_6-Pad6)": 22,
+    "unconnected-(J1-Pin_7-Pad7)": 23,
+    "unconnected-(J1-Pin_8-Pad8)": 24,
+    "unconnected-(J2-Pin_10-Pad10)": 25,
+    "unconnected-(J2-Pin_11-Pad11)": 26,
+    "unconnected-(J2-Pin_12-Pad12)": 27,
+    "unconnected-(J2-Pin_13-Pad13)": 28,
+    "unconnected-(J2-Pin_15-Pad15)": 29,
+    "unconnected-(J2-Pin_16-Pad16)": 30,
+    "unconnected-(J2-Pin_17-Pad17)": 31,
+    "unconnected-(J2-Pin_18-Pad18)": 32,
+    "unconnected-(J2-Pin_19-Pad19)": 33,
+    "unconnected-(J2-Pin_2-Pad2)": 34,
+    "unconnected-(J2-Pin_4-Pad4)": 35,
+    "unconnected-(J2-Pin_5-Pad5)": 36,
+    "unconnected-(J2-Pin_7-Pad7)": 37,
+    "unconnected-(J2-Pin_8-Pad8)": 38,
+    "unconnected-(J2-Pin_9-Pad9)": 39
+  },
+  "board_outline": {
+    "edge_count": 4,
+    "edges": [
+      {
+        "type": "line",
+        "start": [
+          100.85,
+          100.8
+        ],
+        "end": [
+          149.15,
+          100.8
+        ]
+      },
+      {
+        "type": "line",
+        "start": [
+          100.85,
+          162.0
+        ],
+        "end": [
+          100.85,
+          100.8
+        ]
+      },
+      {
+        "type": "line",
+        "start": [
+          149.15,
+          100.8
+        ],
+        "end": [
+          149.15,
+          162.0
+        ]
+      },
+      {
+        "type": "line",
+        "start": [
+          149.15,
+          162.0
+        ],
+        "end": [
+          100.85,
+          162.0
+        ]
+      }
+    ],
+    "bounding_box": {
+      "min_x": 100.85,
+      "min_y": 100.8,
+      "max_x": 149.15,
+      "max_y": 162.0,
+      "width": 48.3,
+      "height": 61.2
+    },
+    "width_mm": 48.3,
+    "height_mm": 61.2
+  },
+  "component_groups": {
+    "D": {
+      "count": 2,
+      "references": [
+        "D1",
+        "D2"
+      ]
+    },
+    "H": {
+      "count": 6,
+      "references": [
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6"
+      ]
+    },
+    "J": {
+      "count": 5,
+      "references": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5"
+      ]
+    },
+    "R": {
+      "count": 6,
+      "references": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R7",
+        "R8"
+      ]
+    },
+    "SW": {
+      "count": 1,
+      "references": [
+        "SW2"
+      ]
+    }
+  },
+  "footprints": [
+    {
+      "library": "Resistor_SMD:R_0805_2012Metric",
+      "reference": "R4",
+      "value": "4.7k",
+      "mpn": "",
+      "x": 144.0,
+      "y": 139.0,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "smd",
+      "pad_count": 2,
+      "sch_path": "/04e50d54-fe46-4358-811f-66ca308bcd7f",
+      "models_3d": [
+        "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+      ],
+      "courtyard": {
+        "min_x": 142.32,
+        "min_y": 138.05,
+        "max_x": 145.68,
+        "max_y": 139.95
+      },
+      "courtyard_poly": [
+        [
+          [
+            142.32,
+            138.05
+          ],
+          [
+            145.68,
+            138.05
+          ],
+          [
+            145.68,
+            139.95
+          ],
+          [
+            142.32,
+            139.95
+          ]
+        ]
+      ],
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pad_nets": {
+        "1": {
+          "net": "/V3V3"
+        },
+        "2": {
+          "net": "/OLED_SDA"
+        }
+      },
+      "connected_nets": [
+        "/OLED_SDA",
+        "/V3V3"
+      ]
+    },
+    {
+      "library": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "reference": "J5",
+      "value": "BOOT / RESET CABLE",
+      "mpn": "",
+      "x": 140.0,
+      "y": 131.1,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "through_hole",
+      "pad_count": 3,
+      "sch_path": "/bc2aaa4b-0484-4892-a500-e3c2ae9b2701",
+      "models_3d": [
+        "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step"
+      ],
+      "courtyard": {
+        "min_x": 138.23,
+        "min_y": 129.33,
+        "max_x": 141.77,
+        "max_y": 137.95
+      },
+      "courtyard_poly": [
+        [
+          [
+            138.23,
+            129.33
+          ],
+          [
+            141.77,
+            129.33
+          ],
+          [
+            141.77,
+            137.95
+          ],
+          [
+            138.23,
+            137.95
+          ]
+        ]
+      ],
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "pad_nets": {
+        "1": {
+          "net": "/GND"
+        },
+        "2": {
+          "net": "/RESET_EN"
+        },
+        "3": {
+          "net": "/BOOT_IO0"
+        }
+      },
+      "connected_nets": [
+        "/BOOT_IO0",
+        "/GND",
+        "/RESET_EN"
+      ]
+    },
+    {
+      "library": "MountingHole:MountingHole_2.2mm_M2",
+      "reference": "H3",
+      "value": "M2 PROVISIONAL",
+      "mpn": "",
+      "x": 104.0,
+      "y": 159.0,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "unspecified",
+      "pad_count": 1,
+      "board_only": true,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "courtyard": {
+        "min_x": 101.55,
+        "min_y": 156.55,
+        "max_x": 106.45,
+        "max_y": 161.45
+      },
+      "courtyard_poly": [
+        [
+          [
+            106.45,
+            159.0
+          ],
+          [
+            106.403,
+            159.478
+          ],
+          [
+            106.264,
+            159.938
+          ],
+          [
+            106.037,
+            160.361
+          ],
+          [
+            105.732,
+            160.732
+          ],
+          [
+            105.361,
+            161.037
+          ],
+          [
+            104.938,
+            161.264
+          ],
+          [
+            104.478,
+            161.403
+          ],
+          [
+            104.0,
+            161.45
+          ],
+          [
+            103.522,
+            161.403
+          ],
+          [
+            103.062,
+            161.264
+          ],
+          [
+            102.639,
+            161.037
+          ],
+          [
+            102.268,
+            160.732
+          ],
+          [
+            101.963,
+            160.361
+          ],
+          [
+            101.736,
+            159.938
+          ],
+          [
+            101.597,
+            159.478
+          ],
+          [
+            101.55,
+            159.0
+          ],
+          [
+            101.597,
+            158.522
+          ],
+          [
+            101.736,
+            158.062
+          ],
+          [
+            101.963,
+            157.639
+          ],
+          [
+            102.268,
+            157.268
+          ],
+          [
+            102.639,
+            156.963
+          ],
+          [
+            103.062,
+            156.736
+          ],
+          [
+            103.522,
+            156.597
+          ],
+          [
+            104.0,
+            156.55
+          ],
+          [
+            104.478,
+            156.597
+          ],
+          [
+            104.938,
+            156.736
+          ],
+          [
+            105.361,
+            156.963
+          ],
+          [
+            105.732,
+            157.268
+          ],
+          [
+            106.037,
+            157.639
+          ],
+          [
+            106.264,
+            158.062
+          ],
+          [
+            106.403,
+            158.522
+          ]
+        ]
+      ],
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "pad_nets": {},
+      "connected_nets": []
+    },
+    {
+      "library": "LED_SMD:LED_0805_2012Metric",
+      "reference": "D2",
+      "value": "STATUS",
+      "mpn": "",
+      "x": 108.35,
+      "y": 157.5,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "smd",
+      "pad_count": 2,
+      "sch_path": "/606ca978-4af2-4e34-9fb0-9b2cfd4bb475",
+      "models_3d": [
+        "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
+      ],
+      "courtyard": {
+        "min_x": 106.67,
+        "min_y": 156.55,
+        "max_x": 110.03,
+        "max_y": 158.45
+      },
+      "courtyard_poly": [
+        [
+          [
+            106.67,
+            156.55
+          ],
+          [
+            110.03,
+            156.55
+          ],
+          [
+            110.03,
+            158.45
+          ],
+          [
+            106.67,
+            158.45
+          ]
+        ]
+      ],
+      "footprint": "LED_SMD:LED_0805_2012Metric",
+      "pad_nets": {
+        "1": {
+          "net": "/GND"
+        },
+        "2": {
+          "net": "/STATUS_LED_A"
+        }
+      },
+      "connected_nets": [
+        "/GND",
+        "/STATUS_LED_A"
+      ]
+    },
+    {
+      "library": "MountingHole:MountingHole_2.2mm_M2",
+      "reference": "H6",
+      "value": "M2 ALTERNATIVE",
+      "mpn": "",
+      "x": 129.5,
+      "y": 159.0,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "unspecified",
+      "pad_count": 1,
+      "board_only": true,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "courtyard": {
+        "min_x": 127.05,
+        "min_y": 156.55,
+        "max_x": 131.95,
+        "max_y": 161.45
+      },
+      "courtyard_poly": [
+        [
+          [
+            131.95,
+            159.0
+          ],
+          [
+            131.903,
+            159.478
+          ],
+          [
+            131.764,
+            159.938
+          ],
+          [
+            131.537,
+            160.361
+          ],
+          [
+            131.232,
+            160.732
+          ],
+          [
+            130.861,
+            161.037
+          ],
+          [
+            130.438,
+            161.264
+          ],
+          [
+            129.978,
+            161.403
+          ],
+          [
+            129.5,
+            161.45
+          ],
+          [
+            129.022,
+            161.403
+          ],
+          [
+            128.562,
+            161.264
+          ],
+          [
+            128.139,
+            161.037
+          ],
+          [
+            127.768,
+            160.732
+          ],
+          [
+            127.463,
+            160.361
+          ],
+          [
+            127.236,
+            159.938
+          ],
+          [
+            127.097,
+            159.478
+          ],
+          [
+            127.05,
+            159.0
+          ],
+          [
+            127.097,
+            158.522
+          ],
+          [
+            127.236,
+            158.062
+          ],
+          [
+            127.463,
+            157.639
+          ],
+          [
+            127.768,
+            157.268
+          ],
+          [
+            128.139,
+            156.963
+          ],
+          [
+            128.562,
+            156.736
+          ],
+          [
+            129.022,
+            156.597
+          ],
+          [
+            129.5,
+            156.55
+          ],
+          [
+            129.978,
+            156.597
+          ],
+          [
+            130.438,
+            156.736
+          ],
+          [
+            130.861,
+            156.963
+          ],
+          [
+            131.232,
+            157.268
+          ],
+          [
+            131.537,
+            157.639
+          ],
+          [
+            131.764,
+            158.062
+          ],
+          [
+            131.903,
+            158.522
+          ]
+        ]
+      ],
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "pad_nets": {},
+      "connected_nets": []
+    },
+    {
+      "library": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "reference": "J3",
+      "value": "WPI438 OLED cable",
+      "mpn": "",
+      "x": 121.5,
+      "y": 131.5,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "through_hole",
+      "pad_count": 4,
+      "sch_path": "/9fe145af-c3cb-460e-ae08-3193d0c8a370",
+      "models_3d": [
+        "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Vertical.step"
+      ],
+      "courtyard": {
+        "min_x": 119.73,
+        "min_y": 129.73,
+        "max_x": 123.27,
+        "max_y": 140.89
+      },
+      "courtyard_poly": [
+        [
+          [
+            119.73,
+            129.73
+          ],
+          [
+            123.27,
+            129.73
+          ],
+          [
+            123.27,
+            140.89
+          ],
+          [
+            119.73,
+            140.89
+          ]
+        ]
+      ],
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "pad_nets": {
+        "1": {
+          "net": "/V3V3"
+        },
+        "2": {
+          "net": "/GND"
+        },
+        "3": {
+          "net": "/OLED_SCL"
+        },
+        "4": {
+          "net": "/OLED_SDA"
+        }
+      },
+      "connected_nets": [
+        "/GND",
+        "/OLED_SCL",
+        "/OLED_SDA",
+        "/V3V3"
+      ]
+    },
+    {
+      "library": "MountingHole:MountingHole_2.2mm_M2",
+      "reference": "H1",
+      "value": "M2 PROVISIONAL",
+      "mpn": "",
+      "x": 104.0,
+      "y": 132.5,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "unspecified",
+      "pad_count": 1,
+      "board_only": true,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "courtyard": {
+        "min_x": 101.55,
+        "min_y": 130.05,
+        "max_x": 106.45,
+        "max_y": 134.95
+      },
+      "courtyard_poly": [
+        [
+          [
+            106.45,
+            132.5
+          ],
+          [
+            106.403,
+            132.978
+          ],
+          [
+            106.264,
+            133.438
+          ],
+          [
+            106.037,
+            133.861
+          ],
+          [
+            105.732,
+            134.232
+          ],
+          [
+            105.361,
+            134.537
+          ],
+          [
+            104.938,
+            134.764
+          ],
+          [
+            104.478,
+            134.903
+          ],
+          [
+            104.0,
+            134.95
+          ],
+          [
+            103.522,
+            134.903
+          ],
+          [
+            103.062,
+            134.764
+          ],
+          [
+            102.639,
+            134.537
+          ],
+          [
+            102.268,
+            134.232
+          ],
+          [
+            101.963,
+            133.861
+          ],
+          [
+            101.736,
+            133.438
+          ],
+          [
+            101.597,
+            132.978
+          ],
+          [
+            101.55,
+            132.5
+          ],
+          [
+            101.597,
+            132.022
+          ],
+          [
+            101.736,
+            131.562
+          ],
+          [
+            101.963,
+            131.139
+          ],
+          [
+            102.268,
+            130.768
+          ],
+          [
+            102.639,
+            130.463
+          ],
+          [
+            103.062,
+            130.236
+          ],
+          [
+            103.522,
+            130.097
+          ],
+          [
+            104.0,
+            130.05
+          ],
+          [
+            104.478,
+            130.097
+          ],
+          [
+            104.938,
+            130.236
+          ],
+          [
+            105.361,
+            130.463
+          ],
+          [
+            105.732,
+            130.768
+          ],
+          [
+            106.037,
+            131.139
+          ],
+          [
+            106.264,
+            131.562
+          ],
+          [
+            106.403,
+            132.022
+          ]
+        ]
+      ],
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "pad_nets": {},
+      "connected_nets": []
+    },
+    {
+      "library": "LED_SMD:LED_0805_2012Metric",
+      "reference": "D1",
+      "value": "POWER",
+      "mpn": "",
+      "x": 108.35,
+      "y": 150.5,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "smd",
+      "pad_count": 2,
+      "sch_path": "/32514645-78b8-4c67-a7c5-1f6a30968a24",
+      "models_3d": [
+        "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
+      ],
+      "courtyard": {
+        "min_x": 106.67,
+        "min_y": 149.55,
+        "max_x": 110.03,
+        "max_y": 151.45
+      },
+      "courtyard_poly": [
+        [
+          [
+            106.67,
+            149.55
+          ],
+          [
+            110.03,
+            149.55
+          ],
+          [
+            110.03,
+            151.45
+          ],
+          [
+            106.67,
+            151.45
+          ]
+        ]
+      ],
+      "footprint": "LED_SMD:LED_0805_2012Metric",
+      "pad_nets": {
+        "1": {
+          "net": "/GND"
+        },
+        "2": {
+          "net": "/PWR_LED_A"
+        }
+      },
+      "connected_nets": [
+        "/GND",
+        "/PWR_LED_A"
+      ]
+    },
+    {
+      "library": "MountingHole:MountingHole_2.2mm_M2",
+      "reference": "H4",
+      "value": "M2 PROVISIONAL",
+      "mpn": "",
+      "x": 146.0,
+      "y": 159.0,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "unspecified",
+      "pad_count": 1,
+      "board_only": true,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "courtyard": {
+        "min_x": 143.55,
+        "min_y": 156.55,
+        "max_x": 148.45,
+        "max_y": 161.45
+      },
+      "courtyard_poly": [
+        [
+          [
+            148.45,
+            159.0
+          ],
+          [
+            148.403,
+            159.478
+          ],
+          [
+            148.264,
+            159.938
+          ],
+          [
+            148.037,
+            160.361
+          ],
+          [
+            147.732,
+            160.732
+          ],
+          [
+            147.361,
+            161.037
+          ],
+          [
+            146.938,
+            161.264
+          ],
+          [
+            146.478,
+            161.403
+          ],
+          [
+            146.0,
+            161.45
+          ],
+          [
+            145.522,
+            161.403
+          ],
+          [
+            145.062,
+            161.264
+          ],
+          [
+            144.639,
+            161.037
+          ],
+          [
+            144.268,
+            160.732
+          ],
+          [
+            143.963,
+            160.361
+          ],
+          [
+            143.736,
+            159.938
+          ],
+          [
+            143.597,
+            159.478
+          ],
+          [
+            143.55,
+            159.0
+          ],
+          [
+            143.597,
+            158.522
+          ],
+          [
+            143.736,
+            158.062
+          ],
+          [
+            143.963,
+            157.639
+          ],
+          [
+            144.268,
+            157.268
+          ],
+          [
+            144.639,
+            156.963
+          ],
+          [
+            145.062,
+            156.736
+          ],
+          [
+            145.522,
+            156.597
+          ],
+          [
+            146.0,
+            156.55
+          ],
+          [
+            146.478,
+            156.597
+          ],
+          [
+            146.938,
+            156.736
+          ],
+          [
+            147.361,
+            156.963
+          ],
+          [
+            147.732,
+            157.268
+          ],
+          [
+            148.037,
+            157.639
+          ],
+          [
+            148.264,
+            158.062
+          ],
+          [
+            148.403,
+            158.522
+          ]
+        ]
+      ],
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "pad_nets": {},
+      "connected_nets": []
+    },
+    {
+      "library": "MountingHole:MountingHole_2.2mm_M2",
+      "reference": "H5",
+      "value": "M2 ALTERNATIVE",
+      "mpn": "",
+      "x": 120.5,
+      "y": 159.0,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "unspecified",
+      "pad_count": 1,
+      "board_only": true,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "courtyard": {
+        "min_x": 118.05,
+        "min_y": 156.55,
+        "max_x": 122.95,
+        "max_y": 161.45
+      },
+      "courtyard_poly": [
+        [
+          [
+            122.95,
+            159.0
+          ],
+          [
+            122.903,
+            159.478
+          ],
+          [
+            122.764,
+            159.938
+          ],
+          [
+            122.537,
+            160.361
+          ],
+          [
+            122.232,
+            160.732
+          ],
+          [
+            121.861,
+            161.037
+          ],
+          [
+            121.438,
+            161.264
+          ],
+          [
+            120.978,
+            161.403
+          ],
+          [
+            120.5,
+            161.45
+          ],
+          [
+            120.022,
+            161.403
+          ],
+          [
+            119.562,
+            161.264
+          ],
+          [
+            119.139,
+            161.037
+          ],
+          [
+            118.768,
+            160.732
+          ],
+          [
+            118.463,
+            160.361
+          ],
+          [
+            118.236,
+            159.938
+          ],
+          [
+            118.097,
+            159.478
+          ],
+          [
+            118.05,
+            159.0
+          ],
+          [
+            118.097,
+            158.522
+          ],
+          [
+            118.236,
+            158.062
+          ],
+          [
+            118.463,
+            157.639
+          ],
+          [
+            118.768,
+            157.268
+          ],
+          [
+            119.139,
+            156.963
+          ],
+          [
+            119.562,
+            156.736
+          ],
+          [
+            120.022,
+            156.597
+          ],
+          [
+            120.5,
+            156.55
+          ],
+          [
+            120.978,
+            156.597
+          ],
+          [
+            121.438,
+            156.736
+          ],
+          [
+            121.861,
+            156.963
+          ],
+          [
+            122.232,
+            157.268
+          ],
+          [
+            122.537,
+            157.639
+          ],
+          [
+            122.764,
+            158.062
+          ],
+          [
+            122.903,
+            158.522
+          ]
+        ]
+      ],
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "pad_nets": {},
+      "connected_nets": []
+    },
+    {
+      "library": "Resistor_SMD:R_0805_2012Metric",
+      "reference": "R3",
+      "value": "4.7k",
+      "mpn": "",
+      "x": 139.0,
+      "y": 139.0,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "smd",
+      "pad_count": 2,
+      "sch_path": "/ef04a897-87b9-4637-8ba7-c1ef33b1009f",
+      "models_3d": [
+        "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+      ],
+      "courtyard": {
+        "min_x": 137.32,
+        "min_y": 138.05,
+        "max_x": 140.68,
+        "max_y": 139.95
+      },
+      "courtyard_poly": [
+        [
+          [
+            137.32,
+            138.05
+          ],
+          [
+            140.68,
+            138.05
+          ],
+          [
+            140.68,
+            139.95
+          ],
+          [
+            137.32,
+            139.95
+          ]
+        ]
+      ],
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pad_nets": {
+        "1": {
+          "net": "/V3V3"
+        },
+        "2": {
+          "net": "/OLED_SCL"
+        }
+      },
+      "connected_nets": [
+        "/OLED_SCL",
+        "/V3V3"
+      ]
+    },
+    {
+      "library": "Resistor_SMD:R_0805_2012Metric",
+      "reference": "R1",
+      "value": "1k",
+      "mpn": "",
+      "x": 112.35,
+      "y": 150.5,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "smd",
+      "pad_count": 2,
+      "sch_path": "/2e00a6a7-567c-43f9-8546-6600e1fe3b60",
+      "models_3d": [
+        "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+      ],
+      "courtyard": {
+        "min_x": 110.67,
+        "min_y": 149.55,
+        "max_x": 114.03,
+        "max_y": 151.45
+      },
+      "courtyard_poly": [
+        [
+          [
+            110.67,
+            149.55
+          ],
+          [
+            114.03,
+            149.55
+          ],
+          [
+            114.03,
+            151.45
+          ],
+          [
+            110.67,
+            151.45
+          ]
+        ]
+      ],
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pad_nets": {
+        "1": {
+          "net": "/V3V3"
+        },
+        "2": {
+          "net": "/PWR_LED_A"
+        }
+      },
+      "connected_nets": [
+        "/PWR_LED_A",
+        "/V3V3"
+      ]
+    },
+    {
+      "library": "CarrierLocal:DevKit_PinSocket_1x19",
+      "reference": "J1",
+      "value": "32U CP2102 USB-C left socket",
+      "mpn": "",
+      "x": 147.86,
+      "y": 102.1,
+      "angle": -90.0,
+      "layer": "F.Cu",
+      "type": "through_hole",
+      "pad_count": 19,
+      "sch_path": "/14375dfa-8aee-414f-9f1e-912dd4976e56",
+      "models_3d": [
+        "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x19_P2.54mm_Vertical.step"
+      ],
+      "courtyard": {
+        "min_x": 100.37,
+        "min_y": 100.33,
+        "max_x": 149.63,
+        "max_y": 103.87
+      },
+      "courtyard_poly": [
+        [
+          [
+            149.63,
+            103.87
+          ],
+          [
+            100.37,
+            103.87
+          ],
+          [
+            100.37,
+            100.33
+          ],
+          [
+            149.63,
+            100.33
+          ]
+        ]
+      ],
+      "footprint": "CarrierLocal:DevKit_PinSocket_1x19",
+      "pad_nets": {
+        "1": {
+          "net": "/V3V3"
+        },
+        "2": {
+          "net": "/RESET_EN"
+        },
+        "3": {
+          "net": "unconnected-(J1-Pin_3-Pad3)"
+        },
+        "4": {
+          "net": "unconnected-(J1-Pin_4-Pad4)"
+        },
+        "5": {
+          "net": "unconnected-(J1-Pin_5-Pad5)"
+        },
+        "6": {
+          "net": "unconnected-(J1-Pin_6-Pad6)"
+        },
+        "7": {
+          "net": "unconnected-(J1-Pin_7-Pad7)"
+        },
+        "8": {
+          "net": "unconnected-(J1-Pin_8-Pad8)"
+        },
+        "9": {
+          "net": "/USER_IO25"
+        },
+        "10": {
+          "net": "/MODE_IO26"
+        },
+        "11": {
+          "net": "/STATUS_IO27"
+        },
+        "12": {
+          "net": "unconnected-(J1-Pin_12-Pad12)"
+        },
+        "13": {
+          "net": "unconnected-(J1-Pin_13-Pad13)"
+        },
+        "14": {
+          "net": "/GND"
+        },
+        "15": {
+          "net": "unconnected-(J1-Pin_15-Pad15)"
+        },
+        "16": {
+          "net": "unconnected-(J1-Pin_16-Pad16)"
+        },
+        "17": {
+          "net": "unconnected-(J1-Pin_17-Pad17)"
+        },
+        "18": {
+          "net": "unconnected-(J1-Pin_18-Pad18)"
+        },
+        "19": {
+          "net": "unconnected-(J1-Pin_19-Pad19)"
+        }
+      },
+      "connected_nets": [
+        "/GND",
+        "/MODE_IO26",
+        "/RESET_EN",
+        "/STATUS_IO27",
+        "/USER_IO25",
+        "/V3V3",
+        "unconnected-(J1-Pin_12-Pad12)",
+        "unconnected-(J1-Pin_13-Pad13)",
+        "unconnected-(J1-Pin_15-Pad15)",
+        "unconnected-(J1-Pin_16-Pad16)",
+        "unconnected-(J1-Pin_17-Pad17)",
+        "unconnected-(J1-Pin_18-Pad18)",
+        "unconnected-(J1-Pin_19-Pad19)",
+        "unconnected-(J1-Pin_3-Pad3)",
+        "unconnected-(J1-Pin_4-Pad4)",
+        "unconnected-(J1-Pin_5-Pad5)",
+        "unconnected-(J1-Pin_6-Pad6)",
+        "unconnected-(J1-Pin_7-Pad7)",
+        "unconnected-(J1-Pin_8-Pad8)"
+      ]
+    },
+    {
+      "library": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "reference": "J4",
+      "value": "MODE SWITCH CABLE",
+      "mpn": "",
+      "x": 115.0,
+      "y": 132.0,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "through_hole",
+      "pad_count": 2,
+      "sch_path": "/17383368-b05e-4fa6-85a2-46ecb2fba3f7",
+      "models_3d": [
+        "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
+      ],
+      "courtyard": {
+        "min_x": 113.23,
+        "min_y": 130.23,
+        "max_x": 116.77,
+        "max_y": 136.32
+      },
+      "courtyard_poly": [
+        [
+          [
+            113.23,
+            130.23
+          ],
+          [
+            116.77,
+            130.23
+          ],
+          [
+            116.77,
+            136.32
+          ],
+          [
+            113.23,
+            136.32
+          ]
+        ]
+      ],
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "pad_nets": {
+        "1": {
+          "net": "/GND"
+        },
+        "2": {
+          "net": "/MODE_IO26"
+        }
+      },
+      "connected_nets": [
+        "/GND",
+        "/MODE_IO26"
+      ]
+    },
+    {
+      "library": "Button_Switch_THT:SW_PUSH_6mm_H13mm",
+      "reference": "SW2",
+      "value": "USER BUTTON",
+      "mpn": "",
+      "x": 129.65,
+      "y": 130.9,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "through_hole",
+      "pad_count": 4,
+      "sch_path": "/12fc9ba3-23a0-4c59-895a-6dbb9eee4208",
+      "models_3d": [
+        "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H13mm.step"
+      ],
+      "courtyard": {
+        "min_x": 128.15,
+        "min_y": 129.4,
+        "max_x": 137.65,
+        "max_y": 136.9
+      },
+      "courtyard_poly": [
+        [
+          [
+            137.65,
+            136.9
+          ],
+          [
+            137.65,
+            136.65
+          ],
+          [
+            137.65,
+            129.65
+          ],
+          [
+            137.65,
+            129.4
+          ],
+          [
+            137.4,
+            129.4
+          ],
+          [
+            128.4,
+            129.4
+          ],
+          [
+            128.15,
+            129.4
+          ],
+          [
+            128.15,
+            129.65
+          ],
+          [
+            128.15,
+            136.65
+          ],
+          [
+            128.15,
+            136.9
+          ],
+          [
+            128.4,
+            136.9
+          ],
+          [
+            137.4,
+            136.9
+          ]
+        ]
+      ],
+      "footprint": "Button_Switch_THT:SW_PUSH_6mm_H13mm",
+      "pad_nets": {
+        "1": {
+          "net": "/USER_IO25"
+        },
+        "2": {
+          "net": "/GND"
+        }
+      },
+      "connected_nets": [
+        "/GND",
+        "/USER_IO25"
+      ]
+    },
+    {
+      "library": "Resistor_SMD:R_0805_2012Metric",
+      "reference": "R2",
+      "value": "1k",
+      "mpn": "",
+      "x": 112.35,
+      "y": 157.5,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "smd",
+      "pad_count": 2,
+      "sch_path": "/bfe01724-21d2-4371-a274-7a219be04664",
+      "models_3d": [
+        "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+      ],
+      "courtyard": {
+        "min_x": 110.67,
+        "min_y": 156.55,
+        "max_x": 114.03,
+        "max_y": 158.45
+      },
+      "courtyard_poly": [
+        [
+          [
+            110.67,
+            156.55
+          ],
+          [
+            114.03,
+            156.55
+          ],
+          [
+            114.03,
+            158.45
+          ],
+          [
+            110.67,
+            158.45
+          ]
+        ]
+      ],
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pad_nets": {
+        "1": {
+          "net": "/STATUS_IO27"
+        },
+        "2": {
+          "net": "/STATUS_LED_A"
+        }
+      },
+      "connected_nets": [
+        "/STATUS_IO27",
+        "/STATUS_LED_A"
+      ]
+    },
+    {
+      "library": "MountingHole:MountingHole_2.2mm_M2",
+      "reference": "H2",
+      "value": "M2 PROVISIONAL",
+      "mpn": "",
+      "x": 146.0,
+      "y": 132.5,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "unspecified",
+      "pad_count": 1,
+      "board_only": true,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "courtyard": {
+        "min_x": 143.55,
+        "min_y": 130.05,
+        "max_x": 148.45,
+        "max_y": 134.95
+      },
+      "courtyard_poly": [
+        [
+          [
+            148.45,
+            132.5
+          ],
+          [
+            148.403,
+            132.978
+          ],
+          [
+            148.264,
+            133.438
+          ],
+          [
+            148.037,
+            133.861
+          ],
+          [
+            147.732,
+            134.232
+          ],
+          [
+            147.361,
+            134.537
+          ],
+          [
+            146.938,
+            134.764
+          ],
+          [
+            146.478,
+            134.903
+          ],
+          [
+            146.0,
+            134.95
+          ],
+          [
+            145.522,
+            134.903
+          ],
+          [
+            145.062,
+            134.764
+          ],
+          [
+            144.639,
+            134.537
+          ],
+          [
+            144.268,
+            134.232
+          ],
+          [
+            143.963,
+            133.861
+          ],
+          [
+            143.736,
+            133.438
+          ],
+          [
+            143.597,
+            132.978
+          ],
+          [
+            143.55,
+            132.5
+          ],
+          [
+            143.597,
+            132.022
+          ],
+          [
+            143.736,
+            131.562
+          ],
+          [
+            143.963,
+            131.139
+          ],
+          [
+            144.268,
+            130.768
+          ],
+          [
+            144.639,
+            130.463
+          ],
+          [
+            145.062,
+            130.236
+          ],
+          [
+            145.522,
+            130.097
+          ],
+          [
+            146.0,
+            130.05
+          ],
+          [
+            146.478,
+            130.097
+          ],
+          [
+            146.938,
+            130.236
+          ],
+          [
+            147.361,
+            130.463
+          ],
+          [
+            147.732,
+            130.768
+          ],
+          [
+            148.037,
+            131.139
+          ],
+          [
+            148.264,
+            131.562
+          ],
+          [
+            148.403,
+            132.022
+          ]
+        ]
+      ],
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "pad_nets": {},
+      "connected_nets": []
+    },
+    {
+      "library": "CarrierLocal:DevKit_PinSocket_1x19",
+      "reference": "J2",
+      "value": "32U CP2102 USB-C right socket",
+      "mpn": "",
+      "x": 147.86,
+      "y": 127.5,
+      "angle": -90.0,
+      "layer": "F.Cu",
+      "type": "through_hole",
+      "pad_count": 19,
+      "sch_path": "/b0fc2939-4428-4362-8f7d-a01dcca5e04e",
+      "models_3d": [
+        "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x19_P2.54mm_Vertical.step"
+      ],
+      "courtyard": {
+        "min_x": 100.37,
+        "min_y": 125.73,
+        "max_x": 149.63,
+        "max_y": 129.27
+      },
+      "courtyard_poly": [
+        [
+          [
+            149.63,
+            129.27
+          ],
+          [
+            100.37,
+            129.27
+          ],
+          [
+            100.37,
+            125.73
+          ],
+          [
+            149.63,
+            125.73
+          ]
+        ]
+      ],
+      "footprint": "CarrierLocal:DevKit_PinSocket_1x19",
+      "pad_nets": {
+        "1": {
+          "net": "/GND"
+        },
+        "2": {
+          "net": "unconnected-(J2-Pin_2-Pad2)"
+        },
+        "3": {
+          "net": "/OLED_SCL"
+        },
+        "4": {
+          "net": "unconnected-(J2-Pin_4-Pad4)"
+        },
+        "5": {
+          "net": "unconnected-(J2-Pin_5-Pad5)"
+        },
+        "6": {
+          "net": "/OLED_SDA"
+        },
+        "7": {
+          "net": "unconnected-(J2-Pin_7-Pad7)"
+        },
+        "8": {
+          "net": "unconnected-(J2-Pin_8-Pad8)"
+        },
+        "9": {
+          "net": "unconnected-(J2-Pin_9-Pad9)"
+        },
+        "10": {
+          "net": "unconnected-(J2-Pin_10-Pad10)"
+        },
+        "11": {
+          "net": "unconnected-(J2-Pin_11-Pad11)"
+        },
+        "12": {
+          "net": "unconnected-(J2-Pin_12-Pad12)"
+        },
+        "13": {
+          "net": "unconnected-(J2-Pin_13-Pad13)"
+        },
+        "14": {
+          "net": "/BOOT_IO0"
+        },
+        "15": {
+          "net": "unconnected-(J2-Pin_15-Pad15)"
+        },
+        "16": {
+          "net": "unconnected-(J2-Pin_16-Pad16)"
+        },
+        "17": {
+          "net": "unconnected-(J2-Pin_17-Pad17)"
+        },
+        "18": {
+          "net": "unconnected-(J2-Pin_18-Pad18)"
+        },
+        "19": {
+          "net": "unconnected-(J2-Pin_19-Pad19)"
+        }
+      },
+      "connected_nets": [
+        "/BOOT_IO0",
+        "/GND",
+        "/OLED_SCL",
+        "/OLED_SDA",
+        "unconnected-(J2-Pin_10-Pad10)",
+        "unconnected-(J2-Pin_11-Pad11)",
+        "unconnected-(J2-Pin_12-Pad12)",
+        "unconnected-(J2-Pin_13-Pad13)",
+        "unconnected-(J2-Pin_15-Pad15)",
+        "unconnected-(J2-Pin_16-Pad16)",
+        "unconnected-(J2-Pin_17-Pad17)",
+        "unconnected-(J2-Pin_18-Pad18)",
+        "unconnected-(J2-Pin_19-Pad19)",
+        "unconnected-(J2-Pin_2-Pad2)",
+        "unconnected-(J2-Pin_4-Pad4)",
+        "unconnected-(J2-Pin_5-Pad5)",
+        "unconnected-(J2-Pin_7-Pad7)",
+        "unconnected-(J2-Pin_8-Pad8)",
+        "unconnected-(J2-Pin_9-Pad9)"
+      ]
+    },
+    {
+      "library": "Resistor_SMD:R_0805_2012Metric",
+      "reference": "R8",
+      "value": "10k",
+      "mpn": "",
+      "x": 118.0,
+      "y": 138.0,
+      "angle": 180.0,
+      "layer": "B.Cu",
+      "type": "smd",
+      "pad_count": 2,
+      "sch_path": "/c29cc970-98c2-4216-8b66-15bad1098b10",
+      "models_3d": [
+        "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+      ],
+      "courtyard": {
+        "min_x": 116.32,
+        "min_y": 137.05,
+        "max_x": 119.68,
+        "max_y": 138.95
+      },
+      "courtyard_poly": [
+        [
+          [
+            119.68,
+            137.05
+          ],
+          [
+            116.32,
+            137.05
+          ],
+          [
+            116.32,
+            138.95
+          ],
+          [
+            119.68,
+            138.95
+          ]
+        ]
+      ],
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pad_nets": {
+        "1": {
+          "net": "/V3V3"
+        },
+        "2": {
+          "net": "/MODE_IO26"
+        }
+      },
+      "connected_nets": [
+        "/MODE_IO26",
+        "/V3V3"
+      ]
+    },
+    {
+      "library": "Resistor_SMD:R_0805_2012Metric",
+      "reference": "R7",
+      "value": "10k",
+      "mpn": "",
+      "x": 125.0,
+      "y": 138.0,
+      "angle": 180.0,
+      "layer": "B.Cu",
+      "type": "smd",
+      "pad_count": 2,
+      "sch_path": "/dd910b85-3cf0-4814-a834-30904c7b83f3",
+      "models_3d": [
+        "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+      ],
+      "courtyard": {
+        "min_x": 123.32,
+        "min_y": 137.05,
+        "max_x": 126.68,
+        "max_y": 138.95
+      },
+      "courtyard_poly": [
+        [
+          [
+            126.68,
+            137.05
+          ],
+          [
+            123.32,
+            137.05
+          ],
+          [
+            123.32,
+            138.95
+          ],
+          [
+            126.68,
+            138.95
+          ]
+        ]
+      ],
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pad_nets": {
+        "1": {
+          "net": "/V3V3"
+        },
+        "2": {
+          "net": "/USER_IO25"
+        }
+      },
+      "connected_nets": [
+        "/USER_IO25",
+        "/V3V3"
+      ]
+    }
+  ],
+  "tracks": {
+    "segment_count": 238,
+    "arc_count": 0,
+    "width_distribution": {
+      "0.25": 238
+    },
+    "layer_distribution": {
+      "F.Cu": 134,
+      "B.Cu": 104
+    },
+    "segments": [
+      {
+        "x1": 143.6,
+        "y1": 138.3,
+        "x2": 143.6,
+        "y2": 132.9,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 131.8,
+        "y1": 138.7,
+        "x2": 131.5,
+        "y2": 138.4,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 144.0,
+        "y1": 113.9,
+        "x2": 144.1,
+        "y2": 113.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 127.4,
+        "y1": 138.4,
+        "x2": 127.2,
+        "y2": 138.2,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 112.1,
+        "y1": 149.8,
+        "x2": 111.4375,
+        "y2": 150.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 141.9,
+        "y1": 139.0,
+        "x2": 140.8,
+        "y2": 140.1,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 131.5,
+        "y1": 138.4,
+        "x2": 127.4,
+        "y2": 138.4,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 137.9,
+        "y1": 138.8,
+        "x2": 137.8,
+        "y2": 138.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 143.5,
+        "y1": 138.4,
+        "x2": 143.6,
+        "y2": 138.3,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 112.1,
+        "y1": 149.1,
+        "x2": 112.1,
+        "y2": 149.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 137.8,
+        "y1": 138.8,
+        "x2": 137.7,
+        "y2": 138.7,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 143.7,
+        "y1": 132.8,
+        "x2": 143.7,
+        "y2": 129.0,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 143.0875,
+        "y1": 139.0,
+        "x2": 143.5,
+        "y2": 138.6,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 138.9,
+        "y1": 140.1,
+        "x2": 138.9,
+        "y2": 139.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 138.9,
+        "y1": 139.8,
+        "x2": 138.0875,
+        "y2": 139.0,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 138.0875,
+        "y1": 139.0,
+        "x2": 137.9,
+        "y2": 138.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 143.6,
+        "y1": 132.9,
+        "x2": 143.7,
+        "y2": 132.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 137.7,
+        "y1": 138.7,
+        "x2": 131.8,
+        "y2": 138.7,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 144.1,
+        "y1": 113.8,
+        "x2": 144.1,
+        "y2": 105.9,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 143.7,
+        "y1": 129.0,
+        "x2": 144.0,
+        "y2": 128.699999,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 143.0875,
+        "y1": 139.0,
+        "x2": 141.9,
+        "y2": 139.0,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 144.0,
+        "y1": 128.699999,
+        "x2": 144.0,
+        "y2": 113.9,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 143.5,
+        "y1": 138.6,
+        "x2": 143.5,
+        "y2": 138.4,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 140.8,
+        "y1": 140.1,
+        "x2": 138.9,
+        "y2": 140.1,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 144.1,
+        "y1": 105.9,
+        "x2": 147.86,
+        "y2": 102.1,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 11
+      },
+      {
+        "x1": 120.2,
+        "y1": 137.8,
+        "x2": 120.1,
+        "y2": 137.9,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 112.1,
+        "y1": 148.1,
+        "x2": 112.1,
+        "y2": 149.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 127.0,
+        "y1": 138.0,
+        "x2": 125.9125,
+        "y2": 138.0,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 127.2,
+        "y1": 138.2,
+        "x2": 127.0,
+        "y2": 138.0,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 118.9,
+        "y1": 134.1,
+        "x2": 120.2,
+        "y2": 132.8,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 120.1,
+        "y1": 137.9,
+        "x2": 119.0,
+        "y2": 137.9,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 118.3,
+        "y1": 138.8,
+        "x2": 117.5,
+        "y2": 139.6,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 125.0,
+        "y1": 136.8,
+        "x2": 123.1,
+        "y2": 136.8,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 121.4,
+        "y1": 131.6,
+        "x2": 121.5,
+        "y2": 131.5,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 117.1,
+        "y1": 143.1,
+        "x2": 112.1,
+        "y2": 148.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 117.1,
+        "y1": 141.0,
+        "x2": 117.1,
+        "y2": 143.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 122.7,
+        "y1": 137.2,
+        "x2": 122.7,
+        "y2": 137.8,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 122.7,
+        "y1": 137.8,
+        "x2": 120.2,
+        "y2": 137.8,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 125.9125,
+        "y1": 138.0,
+        "x2": 125.0,
+        "y2": 137.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 120.2,
+        "y1": 132.699999,
+        "x2": 121.3,
+        "y2": 131.6,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 120.2,
+        "y1": 132.8,
+        "x2": 120.2,
+        "y2": 132.699999,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 118.9125,
+        "y1": 138.0,
+        "x2": 118.3,
+        "y2": 138.6,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 117.5,
+        "y1": 139.6,
+        "x2": 117.5,
+        "y2": 140.6,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 121.3,
+        "y1": 131.6,
+        "x2": 121.4,
+        "y2": 131.6,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 118.9125,
+        "y1": 138.0,
+        "x2": 118.9,
+        "y2": 134.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 117.5,
+        "y1": 140.6,
+        "x2": 117.1,
+        "y2": 141.0,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 125.0,
+        "y1": 137.1,
+        "x2": 125.0,
+        "y2": 136.8,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 119.0,
+        "y1": 137.9,
+        "x2": 118.9125,
+        "y2": 138.0,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 118.3,
+        "y1": 138.6,
+        "x2": 118.3,
+        "y2": 138.8,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 123.1,
+        "y1": 136.8,
+        "x2": 122.7,
+        "y2": 137.2,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 11
+      },
+      {
+        "x1": 144.3,
+        "y1": 138.4,
+        "x2": 144.3,
+        "y2": 137.6,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 5
+      },
+      {
+        "x1": 135.16,
+        "y1": 127.5,
+        "x2": 132.6,
+        "y2": 130.1,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 5
+      },
+      {
+        "x1": 131.6,
+        "y1": 130.199999,
+        "x2": 132.5,
+        "y2": 130.199999,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 5
+      },
+      {
+        "x1": 132.6,
+        "y1": 130.1,
+        "x2": 131.699999,
+        "y2": 130.1,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 5
+      },
+      {
+        "x1": 132.5,
+        "y1": 130.199999,
+        "x2": 135.16,
+        "y2": 127.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 5
+      },
+      {
+        "x1": 131.699999,
+        "y1": 130.1,
+        "x2": 131.6,
+        "y2": 130.199999,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 5
+      },
+      {
+        "x1": 144.9125,
+        "y1": 139.0,
+        "x2": 144.3,
+        "y2": 138.4,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 5
+      },
+      {
+        "x1": 131.9,
+        "y1": 134.4,
+        "x2": 131.9,
+        "y2": 141.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 134.1,
+        "y1": 136.9,
+        "x2": 134.1,
+        "y2": 132.699999,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 123.5,
+        "y1": 141.1,
+        "x2": 121.5,
+        "y2": 139.12,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 134.4,
+        "y1": 137.2,
+        "x2": 134.3,
+        "y2": 137.2,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 137.6,
+        "y1": 137.5,
+        "x2": 137.5,
+        "y2": 137.4,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 134.1,
+        "y1": 132.699999,
+        "x2": 131.6,
+        "y2": 130.199999,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 131.9,
+        "y1": 141.1,
+        "x2": 123.5,
+        "y2": 141.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 137.5,
+        "y1": 137.4,
+        "x2": 137.4,
+        "y2": 137.4,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 137.3,
+        "y1": 137.3,
+        "x2": 134.5,
+        "y2": 137.3,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 134.3,
+        "y1": 137.1,
+        "x2": 134.1,
+        "y2": 136.9,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 144.2,
+        "y1": 137.5,
+        "x2": 137.6,
+        "y2": 137.5,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 131.6,
+        "y1": 134.1,
+        "x2": 131.9,
+        "y2": 134.4,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 134.5,
+        "y1": 137.3,
+        "x2": 134.4,
+        "y2": 137.2,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 131.6,
+        "y1": 130.199999,
+        "x2": 131.6,
+        "y2": 134.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 134.3,
+        "y1": 137.2,
+        "x2": 134.3,
+        "y2": 137.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 144.3,
+        "y1": 137.6,
+        "x2": 144.2,
+        "y2": 137.5,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 137.4,
+        "y1": 137.4,
+        "x2": 137.3,
+        "y2": 137.3,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 5
+      },
+      {
+        "x1": 121.6,
+        "y1": 134.1,
+        "x2": 121.5,
+        "y2": 134.039999,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 118.6,
+        "y1": 133.4,
+        "x2": 118.5,
+        "y2": 133.3,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 110.0,
+        "y1": 142.5,
+        "x2": 109.8,
+        "y2": 142.7,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 121.0,
+        "y1": 133.699999,
+        "x2": 120.8,
+        "y2": 133.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 120.8,
+        "y1": 133.5,
+        "x2": 120.2,
+        "y2": 133.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 118.5,
+        "y1": 133.3,
+        "x2": 116.6,
+        "y2": 133.3,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 113.1,
+        "y1": 137.3,
+        "x2": 112.6,
+        "y2": 137.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 108.3,
+        "y1": 149.6,
+        "x2": 107.4125,
+        "y2": 150.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 140.0,
+        "y1": 131.1,
+        "x2": 138.8,
+        "y2": 132.3,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 115.0,
+        "y1": 132.0,
+        "x2": 113.8,
+        "y2": 133.199999,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 142.3,
+        "y1": 131.1,
+        "x2": 142.9,
+        "y2": 131.699999,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 115.3,
+        "y1": 132.1,
+        "x2": 115.1,
+        "y2": 132.1,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 112.6,
+        "y1": 137.8,
+        "x2": 112.6,
+        "y2": 139.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 136.15,
+        "y1": 135.4,
+        "x2": 129.65,
+        "y2": 135.4,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 124.0,
+        "y1": 135.4,
+        "x2": 122.7,
+        "y2": 134.1,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 121.5,
+        "y1": 134.039999,
+        "x2": 121.2,
+        "y2": 133.699999,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 114.6,
+        "y1": 102.3,
+        "x2": 114.84,
+        "y2": 102.1,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 120.2,
+        "y1": 133.5,
+        "x2": 120.1,
+        "y2": 133.4,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 107.4125,
+        "y1": 150.5,
+        "x2": 107.4125,
+        "y2": 157.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 109.8,
+        "y1": 147.8,
+        "x2": 108.3,
+        "y2": 149.3,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 137.7,
+        "y1": 133.3,
+        "x2": 137.7,
+        "y2": 133.9,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 121.2,
+        "y1": 133.699999,
+        "x2": 121.0,
+        "y2": 133.699999,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 114.4,
+        "y1": 125.3,
+        "x2": 114.4,
+        "y2": 120.2,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 138.8,
+        "y1": 132.3,
+        "x2": 138.7,
+        "y2": 132.3,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 137.7,
+        "y1": 133.9,
+        "x2": 136.15,
+        "y2": 135.4,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 120.1,
+        "y1": 133.4,
+        "x2": 118.6,
+        "y2": 133.4,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 115.0,
+        "y1": 130.199999,
+        "x2": 113.5,
+        "y2": 128.699999,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 114.6,
+        "y1": 107.4,
+        "x2": 114.6,
+        "y2": 102.3,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 113.5,
+        "y1": 128.699999,
+        "x2": 113.5,
+        "y2": 126.2,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 138.7,
+        "y1": 132.3,
+        "x2": 137.7,
+        "y2": 133.3,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 113.1,
+        "y1": 134.9,
+        "x2": 113.1,
+        "y2": 137.3,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 108.3,
+        "y1": 149.3,
+        "x2": 108.3,
+        "y2": 149.6,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 113.8,
+        "y1": 133.199999,
+        "x2": 113.7,
+        "y2": 133.199999,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 116.6,
+        "y1": 133.3,
+        "x2": 115.6,
+        "y2": 132.3,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 113.5,
+        "y1": 133.4,
+        "x2": 113.5,
+        "y2": 134.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 113.7,
+        "y1": 133.199999,
+        "x2": 113.5,
+        "y2": 133.4,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 110.0,
+        "y1": 142.4,
+        "x2": 110.0,
+        "y2": 142.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 115.1,
+        "y1": 132.1,
+        "x2": 115.0,
+        "y2": 132.0,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 129.65,
+        "y1": 135.4,
+        "x2": 124.0,
+        "y2": 135.4,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 114.4,
+        "y1": 120.2,
+        "x2": 114.5,
+        "y2": 120.1,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 109.8,
+        "y1": 142.7,
+        "x2": 109.8,
+        "y2": 147.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 115.5,
+        "y1": 132.3,
+        "x2": 115.3,
+        "y2": 132.1,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 115.6,
+        "y1": 132.3,
+        "x2": 115.5,
+        "y2": 132.3,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 115.0,
+        "y1": 132.0,
+        "x2": 115.0,
+        "y2": 130.199999,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 114.5,
+        "y1": 107.5,
+        "x2": 114.6,
+        "y2": 107.4,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 113.5,
+        "y1": 126.2,
+        "x2": 114.4,
+        "y2": 125.3,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 113.5,
+        "y1": 134.5,
+        "x2": 113.1,
+        "y2": 134.9,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 122.7,
+        "y1": 134.1,
+        "x2": 121.6,
+        "y2": 134.1,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 112.6,
+        "y1": 139.8,
+        "x2": 110.0,
+        "y2": 142.4,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 140.0,
+        "y1": 131.1,
+        "x2": 142.3,
+        "y2": 131.1,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 114.5,
+        "y1": 120.1,
+        "x2": 114.5,
+        "y2": 107.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 2
+      },
+      {
+        "x1": 142.9,
+        "y1": 131.699999,
+        "x2": 145.9,
+        "y2": 128.699999,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 2
+      },
+      {
+        "x1": 147.6,
+        "y1": 127.8,
+        "x2": 147.86,
+        "y2": 127.5,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 2
+      },
+      {
+        "x1": 145.9,
+        "y1": 128.699999,
+        "x2": 146.6,
+        "y2": 128.699999,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 2
+      },
+      {
+        "x1": 146.6,
+        "y1": 128.699999,
+        "x2": 147.5,
+        "y2": 127.8,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 2
+      },
+      {
+        "x1": 147.5,
+        "y1": 127.8,
+        "x2": 147.6,
+        "y2": 127.8,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 2
+      },
+      {
+        "x1": 143.5,
+        "y1": 107.8,
+        "x2": 140.4,
+        "y2": 110.9,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 140.3,
+        "y1": 112.9,
+        "x2": 140.3,
+        "y2": 124.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 144.0,
+        "y1": 103.4,
+        "x2": 144.0,
+        "y2": 105.1,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 145.32,
+        "y1": 102.1,
+        "x2": 144.0,
+        "y2": 103.4,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 139.3,
+        "y1": 132.9,
+        "x2": 140.0,
+        "y2": 133.639999,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 138.9,
+        "y1": 128.699999,
+        "x2": 138.1,
+        "y2": 129.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 140.3,
+        "y1": 124.8,
+        "x2": 138.9,
+        "y2": 126.2,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 140.4,
+        "y1": 112.8,
+        "x2": 140.3,
+        "y2": 112.9,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 140.4,
+        "y1": 110.9,
+        "x2": 140.4,
+        "y2": 112.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 138.1,
+        "y1": 130.699999,
+        "x2": 137.9,
+        "y2": 130.9,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 143.5,
+        "y1": 105.6,
+        "x2": 143.5,
+        "y2": 107.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 138.9,
+        "y1": 126.2,
+        "x2": 138.9,
+        "y2": 128.699999,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 138.1,
+        "y1": 129.5,
+        "x2": 138.1,
+        "y2": 130.699999,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 139.3,
+        "y1": 132.8,
+        "x2": 139.3,
+        "y2": 132.9,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 144.0,
+        "y1": 105.1,
+        "x2": 143.5,
+        "y2": 105.6,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 7
+      },
+      {
+        "x1": 137.9,
+        "y1": 131.5,
+        "x2": 138.7,
+        "y2": 132.3,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 7
+      },
+      {
+        "x1": 137.9,
+        "y1": 130.9,
+        "x2": 137.9,
+        "y2": 131.5,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 7
+      },
+      {
+        "x1": 138.8,
+        "y1": 132.3,
+        "x2": 139.3,
+        "y2": 132.8,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 7
+      },
+      {
+        "x1": 138.7,
+        "y1": 132.3,
+        "x2": 138.8,
+        "y2": 132.3,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 7
+      },
+      {
+        "x1": 140.0,
+        "y1": 136.18,
+        "x2": 136.5,
+        "y2": 132.699999,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 134.8,
+        "y1": 132.4,
+        "x2": 131.4,
+        "y2": 129.0,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 131.4,
+        "y1": 129.0,
+        "x2": 116.3,
+        "y2": 129.0,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 136.5,
+        "y1": 132.699999,
+        "x2": 135.4,
+        "y2": 132.699999,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 116.3,
+        "y1": 129.0,
+        "x2": 114.84,
+        "y2": 127.5,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 135.4,
+        "y1": 132.699999,
+        "x2": 135.1,
+        "y2": 132.4,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 135.1,
+        "y1": 132.4,
+        "x2": 134.8,
+        "y2": 132.4,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 1
+      },
+      {
+        "x1": 109.2875,
+        "y1": 157.5,
+        "x2": 110.4,
+        "y2": 158.6,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 9
+      },
+      {
+        "x1": 110.4,
+        "y1": 158.6,
+        "x2": 112.3,
+        "y2": 158.6,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 9
+      },
+      {
+        "x1": 112.3,
+        "y1": 158.6,
+        "x2": 112.3,
+        "y2": 158.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 9
+      },
+      {
+        "x1": 112.3,
+        "y1": 158.5,
+        "x2": 113.2625,
+        "y2": 157.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 9
+      },
+      {
+        "x1": 136.3,
+        "y1": 133.5,
+        "x2": 138.7,
+        "y2": 131.1,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 139.9125,
+        "y1": 139.0,
+        "x2": 139.9,
+        "y2": 138.7,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 141.2,
+        "y1": 128.699999,
+        "x2": 141.6,
+        "y2": 128.699999,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 139.9,
+        "y1": 138.7,
+        "x2": 138.0,
+        "y2": 136.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 138.7,
+        "y1": 129.8,
+        "x2": 140.1,
+        "y2": 129.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 139.0,
+        "y1": 138.1,
+        "x2": 139.9125,
+        "y2": 139.0,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 121.7,
+        "y1": 136.8,
+        "x2": 121.8,
+        "y2": 136.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 138.7,
+        "y1": 137.8,
+        "x2": 139.0,
+        "y2": 137.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 127.5,
+        "y1": 136.9,
+        "x2": 128.1,
+        "y2": 137.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 138.0,
+        "y1": 136.8,
+        "x2": 137.9,
+        "y2": 136.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 121.5,
+        "y1": 136.58,
+        "x2": 121.7,
+        "y2": 136.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 121.9,
+        "y1": 136.9,
+        "x2": 127.5,
+        "y2": 136.9,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 141.6,
+        "y1": 128.699999,
+        "x2": 142.78,
+        "y2": 127.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 138.7,
+        "y1": 131.1,
+        "x2": 138.7,
+        "y2": 129.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 139.0,
+        "y1": 137.8,
+        "x2": 139.0,
+        "y2": 138.1,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 138.4,
+        "y1": 137.5,
+        "x2": 138.7,
+        "y2": 137.8,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 128.1,
+        "y1": 137.5,
+        "x2": 138.4,
+        "y2": 137.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 140.1,
+        "y1": 129.8,
+        "x2": 141.2,
+        "y2": 128.699999,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 121.8,
+        "y1": 136.8,
+        "x2": 121.9,
+        "y2": 136.9,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 4
+      },
+      {
+        "x1": 134.7,
+        "y1": 136.8,
+        "x2": 134.7,
+        "y2": 133.9,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 4
+      },
+      {
+        "x1": 135.9,
+        "y1": 133.9,
+        "x2": 136.3,
+        "y2": 133.5,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 4
+      },
+      {
+        "x1": 137.9,
+        "y1": 136.8,
+        "x2": 134.7,
+        "y2": 136.8,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 4
+      },
+      {
+        "x1": 134.7,
+        "y1": 133.9,
+        "x2": 135.9,
+        "y2": 133.9,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 4
+      },
+      {
+        "x1": 112.3,
+        "y1": 151.6,
+        "x2": 112.3,
+        "y2": 151.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 6
+      },
+      {
+        "x1": 110.4,
+        "y1": 151.6,
+        "x2": 112.3,
+        "y2": 151.6,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 6
+      },
+      {
+        "x1": 112.3,
+        "y1": 151.5,
+        "x2": 113.2625,
+        "y2": 150.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 6
+      },
+      {
+        "x1": 109.2875,
+        "y1": 150.5,
+        "x2": 110.4,
+        "y2": 151.6,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 6
+      },
+      {
+        "x1": 127.54,
+        "y1": 102.1,
+        "x2": 127.5,
+        "y2": 106.1,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 10
+      },
+      {
+        "x1": 127.5,
+        "y1": 106.1,
+        "x2": 129.699999,
+        "y2": 108.3,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 10
+      },
+      {
+        "x1": 131.3,
+        "y1": 129.3,
+        "x2": 129.65,
+        "y2": 130.9,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 10
+      },
+      {
+        "x1": 129.699999,
+        "y1": 108.3,
+        "x2": 129.699999,
+        "y2": 124.6,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 10
+      },
+      {
+        "x1": 129.65,
+        "y1": 130.9,
+        "x2": 136.15,
+        "y2": 130.9,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 10
+      },
+      {
+        "x1": 129.699999,
+        "y1": 124.6,
+        "x2": 131.3,
+        "y2": 126.2,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 10
+      },
+      {
+        "x1": 131.3,
+        "y1": 126.2,
+        "x2": 131.3,
+        "y2": 129.3,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 10
+      },
+      {
+        "x1": 128.199999,
+        "y1": 132.4,
+        "x2": 128.199999,
+        "y2": 133.199999,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 127.9,
+        "y1": 134.199999,
+        "x2": 127.9,
+        "y2": 138.4,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 127.6,
+        "y1": 138.8,
+        "x2": 127.5,
+        "y2": 138.8,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 127.0,
+        "y1": 138.9,
+        "x2": 126.8,
+        "y2": 139.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 124.3,
+        "y1": 138.5,
+        "x2": 124.3,
+        "y2": 138.3,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 128.0,
+        "y1": 133.4,
+        "x2": 128.0,
+        "y2": 134.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 128.0,
+        "y1": 134.1,
+        "x2": 127.9,
+        "y2": 134.199999,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 127.8,
+        "y1": 138.6,
+        "x2": 127.6,
+        "y2": 138.8,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 127.9,
+        "y1": 138.4,
+        "x2": 127.8,
+        "y2": 138.5,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 129.65,
+        "y1": 130.9,
+        "x2": 128.199999,
+        "y2": 132.4,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 127.5,
+        "y1": 138.8,
+        "x2": 127.4,
+        "y2": 138.9,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 128.199999,
+        "y1": 133.199999,
+        "x2": 128.0,
+        "y2": 133.4,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 127.4,
+        "y1": 138.9,
+        "x2": 127.0,
+        "y2": 138.9,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 124.1,
+        "y1": 138.1,
+        "x2": 124.0875,
+        "y2": 138.0,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 127.8,
+        "y1": 138.5,
+        "x2": 127.8,
+        "y2": 138.6,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 124.3,
+        "y1": 138.3,
+        "x2": 124.1,
+        "y2": 138.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 126.8,
+        "y1": 139.1,
+        "x2": 124.9,
+        "y2": 139.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 124.9,
+        "y1": 139.1,
+        "x2": 124.3,
+        "y2": 138.5,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 10
+      },
+      {
+        "x1": 118.7,
+        "y1": 110.1,
+        "x2": 118.0,
+        "y2": 110.8,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 116.7,
+        "y1": 137.1,
+        "x2": 116.7,
+        "y2": 137.6,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 125.0,
+        "y1": 102.1,
+        "x2": 122.3,
+        "y2": 104.8,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 118.7,
+        "y1": 110.0,
+        "x2": 118.7,
+        "y2": 110.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 115.0,
+        "y1": 134.54,
+        "x2": 116.6,
+        "y2": 136.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 116.6,
+        "y1": 137.0,
+        "x2": 116.7,
+        "y2": 137.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 118.0,
+        "y1": 110.8,
+        "x2": 118.0,
+        "y2": 111.0,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 122.3,
+        "y1": 104.8,
+        "x2": 122.3,
+        "y2": 106.4,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 116.6,
+        "y1": 123.1,
+        "x2": 113.5,
+        "y2": 126.2,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 116.6,
+        "y1": 112.4,
+        "x2": 116.6,
+        "y2": 123.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 116.6,
+        "y1": 136.1,
+        "x2": 116.6,
+        "y2": 137.0,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 113.5,
+        "y1": 133.0,
+        "x2": 115.0,
+        "y2": 134.54,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 118.0,
+        "y1": 111.0,
+        "x2": 116.6,
+        "y2": 112.4,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 122.3,
+        "y1": 106.4,
+        "x2": 118.7,
+        "y2": 110.0,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 116.7,
+        "y1": 137.6,
+        "x2": 117.0875,
+        "y2": 138.0,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 113.5,
+        "y1": 126.2,
+        "x2": 113.5,
+        "y2": 133.0,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 3
+      },
+      {
+        "x1": 111.1,
+        "y1": 157.2,
+        "x2": 111.4375,
+        "y2": 157.5,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 8
+      },
+      {
+        "x1": 111.1,
+        "y1": 156.1,
+        "x2": 111.1,
+        "y2": 157.2,
+        "width": 0.25,
+        "layer": "F.Cu",
+        "net": 8
+      },
+      {
+        "x1": 113.2,
+        "y1": 111.6,
+        "x2": 113.2,
+        "y2": 124.0,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 8
+      },
+      {
+        "x1": 111.0,
+        "y1": 126.2,
+        "x2": 111.0,
+        "y2": 148.5,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 8
+      },
+      {
+        "x1": 113.9,
+        "y1": 110.7,
+        "x2": 113.9,
+        "y2": 110.9,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 8
+      },
+      {
+        "x1": 122.46,
+        "y1": 102.1,
+        "x2": 113.9,
+        "y2": 110.7,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 8
+      },
+      {
+        "x1": 113.2,
+        "y1": 124.0,
+        "x2": 111.0,
+        "y2": 126.2,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 8
+      },
+      {
+        "x1": 113.9,
+        "y1": 110.9,
+        "x2": 113.2,
+        "y2": 111.6,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 8
+      },
+      {
+        "x1": 111.0,
+        "y1": 148.5,
+        "x2": 111.1,
+        "y2": 148.6,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 8
+      },
+      {
+        "x1": 111.1,
+        "y1": 148.6,
+        "x2": 111.1,
+        "y2": 156.1,
+        "width": 0.25,
+        "layer": "B.Cu",
+        "net": 8
+      }
+    ],
+    "arcs": []
+  },
+  "vias": {
+    "count": 12,
+    "size_distribution": {
+      "0.6/0.3": 12
+    },
+    "via_analysis": {
+      "type_breakdown": {
+        "through": {
+          "count": 12,
+          "size_distribution": {
+            "0.6/0.3": 12
+          }
+        }
+      },
+      "annular_ring": {
+        "min_mm": 0.15,
+        "max_mm": 0.15,
+        "distribution": {
+          "0.15": 12
+        }
+      },
+      "current_capacity": {
+        "drill_size_distribution": {
+          "0.3": 12
+        },
+        "min_drill_mm": 0.3,
+        "max_drill_mm": 0.3,
+        "total_vias": 12,
+        "ratings": [
+          {
+            "drill_mm": 0.3,
+            "count": 12,
+            "plating_area_mm2": 0.0236,
+            "approx_current_A": 7.9
+          }
+        ],
+        "min_pad_drill_mm": 1.0
+      }
+    },
+    "vias": [
+      {
+        "x": 112.1,
+        "y": 149.1,
+        "size": 0.6,
+        "drill": 0.3,
+        "net": 11,
+        "type": "through",
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ],
+        "tenting": [
+          "front",
+          "back"
+        ]
+      },
+      {
+        "x": 127.2,
+        "y": 138.2,
+        "size": 0.6,
+        "drill": 0.3,
+        "net": 11,
+        "type": "through",
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ],
+        "tenting": [
+          "front",
+          "back"
+        ]
+      },
+      {
+        "x": 144.3,
+        "y": 137.6,
+        "size": 0.6,
+        "drill": 0.3,
+        "net": 5,
+        "type": "through",
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ],
+        "tenting": [
+          "front",
+          "back"
+        ]
+      },
+      {
+        "x": 131.6,
+        "y": 130.199999,
+        "size": 0.6,
+        "drill": 0.3,
+        "net": 5,
+        "type": "through",
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ],
+        "tenting": [
+          "front",
+          "back"
+        ]
+      },
+      {
+        "x": 134.0,
+        "y": 115.0,
+        "size": 0.6,
+        "drill": 0.3,
+        "net": 2,
+        "type": "through",
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ],
+        "tenting": [
+          "front",
+          "back"
+        ]
+      },
+      {
+        "x": 138.1,
+        "y": 132.699999,
+        "size": 0.6,
+        "drill": 0.3,
+        "net": 2,
+        "type": "through",
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ],
+        "tenting": [
+          "front",
+          "back"
+        ]
+      },
+      {
+        "x": 142.9,
+        "y": 131.699999,
+        "size": 0.6,
+        "drill": 0.3,
+        "net": 2,
+        "type": "through",
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ],
+        "tenting": [
+          "front",
+          "back"
+        ]
+      },
+      {
+        "x": 137.9,
+        "y": 130.9,
+        "size": 0.6,
+        "drill": 0.3,
+        "net": 7,
+        "type": "through",
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ],
+        "tenting": [
+          "front",
+          "back"
+        ]
+      },
+      {
+        "x": 139.3,
+        "y": 132.8,
+        "size": 0.6,
+        "drill": 0.3,
+        "net": 7,
+        "type": "through",
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ],
+        "tenting": [
+          "front",
+          "back"
+        ]
+      },
+      {
+        "x": 137.9,
+        "y": 136.8,
+        "size": 0.6,
+        "drill": 0.3,
+        "net": 4,
+        "type": "through",
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ],
+        "tenting": [
+          "front",
+          "back"
+        ]
+      },
+      {
+        "x": 136.3,
+        "y": 133.5,
+        "size": 0.6,
+        "drill": 0.3,
+        "net": 4,
+        "type": "through",
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ],
+        "tenting": [
+          "front",
+          "back"
+        ]
+      },
+      {
+        "x": 111.1,
+        "y": 156.1,
+        "size": 0.6,
+        "drill": 0.3,
+        "net": 8,
+        "type": "through",
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ],
+        "tenting": [
+          "front",
+          "back"
+        ]
+      }
+    ]
+  },
+  "zones": [
+    {
+      "net": 2,
+      "net_name": "/GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "clearance": 0.25,
+      "min_thickness": 0.2,
+      "thermal_gap": 0.3,
+      "thermal_bridge_width": 0.3,
+      "outline_points": 6,
+      "outline_area_mm2": 2660.96,
+      "is_filled": true,
+      "outline_bbox": [
+        100.85,
+        100.8,
+        149.15,
+        162.0
+      ],
+      "filled_area_mm2": 2295.78,
+      "fill_region_count": 2,
+      "filled_bbox": [
+        101.15,
+        101.1,
+        148.85,
+        161.7
+      ],
+      "fill_ratio": 0.863
+    },
+    {
+      "net": 2,
+      "net_name": "/GND",
+      "layers": [
+        "B.Cu"
+      ],
+      "clearance": 0.25,
+      "min_thickness": 0.2,
+      "thermal_gap": 0.3,
+      "thermal_bridge_width": 0.3,
+      "outline_points": 4,
+      "outline_area_mm2": 2955.96,
+      "is_filled": true,
+      "outline_bbox": [
+        100.85,
+        100.8,
+        149.15,
+        162.0
+      ],
+      "filled_area_mm2": 2360.1,
+      "fill_region_count": 4,
+      "filled_bbox": [
+        101.15,
+        101.1,
+        148.85,
+        161.7
+      ],
+      "fill_ratio": 0.798
+    }
+  ],
+  "keepout_zones": [],
+  "connectivity": {
+    "total_nets_with_pads": 39,
+    "routed_nets": 11,
+    "unrouted_count": 0,
+    "routing_complete": true
+  },
+  "net_lengths": [
+    {
+      "net": "/GND",
+      "net_number": 2,
+      "total_length_mm": 98.179,
+      "segment_count": 56,
+      "via_count": 3,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 6.712,
+          "segments": 5
+        },
+        "F.Cu": {
+          "length_mm": 91.467,
+          "segments": 51
+        }
+      },
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.117,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.6,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.9,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.707,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.264,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.697,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.697,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.849,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.0,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 6.5,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.838,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.453,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.312,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 7.0,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.121,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.6,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.157,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.5,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.121,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.5,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.414,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.4,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.3,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.414,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.65,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.8,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.273,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.566,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.677,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.3,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 12.6,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 4.243,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.397,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.7,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.273,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        }
+      ],
+      "via_details": [
+        {
+          "drill_mm": 0.3,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "drill_mm": 0.3,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "drill_mm": 0.3,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "net": "/V3V3",
+      "net_number": 11,
+      "total_length_mm": 89.292,
+      "segment_count": 50,
+      "via_count": 2,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 31.453,
+          "segments": 25
+        },
+        "F.Cu": {
+          "length_mm": 57.839,
+          "segments": 25
+        }
+      },
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.4,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.424,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.964,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.556,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.7,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.8,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.575,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.3,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.14,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.274,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.9,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 7.9,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.424,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.188,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 14.8,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.9,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.346,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.0,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.088,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.838,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.131,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.9,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 7.071,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 2.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.6,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 2.5,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.282,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.556,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.857,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.0,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 3.9,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.566,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.3,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.133,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.2,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.566,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        }
+      ],
+      "via_details": [
+        {
+          "drill_mm": 0.3,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "drill_mm": 0.3,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "net": "/STATUS_IO27",
+      "net_number": 8,
+      "total_length_mm": 60.328,
+      "segment_count": 10,
+      "via_count": 1,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 58.777,
+          "segments": 8
+        },
+        "F.Cu": {
+          "length_mm": 1.552,
+          "segments": 2
+        }
+      },
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.452,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 12.4,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 22.3,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.2,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 12.134,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 3.111,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.99,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 7.5,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        }
+      ],
+      "via_details": [
+        {
+          "drill_mm": 0.3,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "net": "/OLED_SDA",
+      "net_number": 5,
+      "total_length_mm": 51.56,
+      "segment_count": 24,
+      "via_count": 2,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 40.523,
+          "segments": 17
+        },
+        "F.Cu": {
+          "length_mm": 11.038,
+          "segments": 7
+        }
+      },
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.8,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.649,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.9,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.9,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.79,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.857,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 6.7,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 4.2,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 2.814,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 3.536,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 8.4,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 2.8,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 6.6,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.424,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 3.9,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        }
+      ],
+      "via_details": [
+        {
+          "drill_mm": 0.3,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "drill_mm": 0.3,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "net": "/USER_IO25",
+      "net_number": 10,
+      "total_length_mm": 50.564,
+      "segment_count": 25,
+      "via_count": 0,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 12.991,
+          "segments": 18
+        },
+        "F.Cu": {
+          "length_mm": 37.573,
+          "segments": 7
+        }
+      },
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.0,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.111,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.298,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 16.3,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 6.5,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.263,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.8,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 4.2,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.2,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.7,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 2.086,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.4,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.101,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.9,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.849,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        }
+      ]
+    },
+    {
+      "net": "/MODE_IO26",
+      "net_number": 3,
+      "total_length_mm": 42.146,
+      "segment_count": 16,
+      "via_count": 0,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 42.146,
+          "segments": 16
+        }
+      },
+      "trace_segments": [
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.99,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.5,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 3.818,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 2.235,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.2,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.6,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 4.384,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 10.7,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.9,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 2.15,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.98,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 5.091,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.557,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 6.8,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        }
+      ]
+    },
+    {
+      "net": "/OLED_SCL",
+      "net_number": 4,
+      "total_length_mm": 40.279,
+      "segment_count": 23,
+      "via_count": 2,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 7.866,
+          "segments": 4
+        },
+        "F.Cu": {
+          "length_mm": 32.413,
+          "segments": 19
+        }
+      },
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 3.394,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.3,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.4,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.687,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.4,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.282,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.3,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.849,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.297,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 5.6,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.683,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.3,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.3,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.424,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 10.3,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.556,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 2.9,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.566,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 3.2,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.2,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        }
+      ],
+      "via_details": [
+        {
+          "drill_mm": 0.3,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "drill_mm": 0.3,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "net": "/RESET_EN",
+      "net_number": 7,
+      "total_length_mm": 35.536,
+      "segment_count": 19,
+      "via_count": 2,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 2.538,
+          "segments": 4
+        },
+        "F.Cu": {
+          "length_mm": 32.998,
+          "segments": 15
+        }
+      },
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.384,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 11.9,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.7,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.853,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.019,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.131,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.98,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.141,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.9,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.283,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.2,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.5,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.2,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.707,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.131,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.6,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.707,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        }
+      ],
+      "via_details": [
+        {
+          "drill_mm": 0.3,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "drill_mm": 0.3,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "net": "/BOOT_IO0",
+      "net_number": 1,
+      "total_length_mm": 28.761,
+      "segment_count": 7,
+      "via_count": 0,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 28.761,
+          "segments": 7
+        }
+      },
+      "trace_segments": [
+        {
+          "layer": "B.Cu",
+          "length_mm": 4.936,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 4.808,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 15.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 1.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 2.093,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.424,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.3,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        }
+      ]
+    },
+    {
+      "net": "/STATUS_LED_A",
+      "net_number": 9,
+      "total_length_mm": 4.952,
+      "segment_count": 4,
+      "via_count": 0,
+      "layers": {
+        "F.Cu": {
+          "length_mm": 4.952,
+          "segments": 4
+        }
+      },
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.564,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.9,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.388,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        }
+      ]
+    },
+    {
+      "net": "/PWR_LED_A",
+      "net_number": 6,
+      "total_length_mm": 4.952,
+      "segment_count": 4,
+      "via_count": 0,
+      "layers": {
+        "F.Cu": {
+          "length_mm": 4.952,
+          "segments": 4
+        }
+      },
+      "trace_segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.9,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.388,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.564,
+          "width_mm": 0.25,
+          "impedance_ohm": 126.4
+        }
+      ]
+    }
+  ],
+  "pad_to_pad_distances": {
+    "R4.1-J3.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 34.834,
+      "euclidean_distance_mm": 22.853,
+      "ratio": 1.52,
+      "min_width_mm": 0.25
+    },
+    "R4.1-R3.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 6.083,
+      "euclidean_distance_mm": 5.0,
+      "ratio": 1.22,
+      "min_width_mm": 0.25
+    },
+    "R4.1-R1.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 42.787,
+      "euclidean_distance_mm": 33.675,
+      "ratio": 1.27,
+      "min_width_mm": 0.25
+    },
+    "R4.1-J1.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 38.869,
+      "euclidean_distance_mm": 37.207,
+      "ratio": 1.04,
+      "min_width_mm": 0.25
+    },
+    "R4.1-R8.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 27.198,
+      "euclidean_distance_mm": 24.196,
+      "ratio": 1.12,
+      "min_width_mm": 0.25
+    },
+    "R4.1-R7.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 18.676,
+      "euclidean_distance_mm": 17.204,
+      "ratio": 1.09,
+      "min_width_mm": 0.25
+    },
+    "J3.1-R3.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 28.75,
+      "euclidean_distance_mm": 18.204,
+      "ratio": 1.58,
+      "min_width_mm": 0.25
+    },
+    "J3.1-R1.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 23.225,
+      "euclidean_distance_mm": 21.5,
+      "ratio": 1.08,
+      "min_width_mm": 0.25
+    },
+    "J3.1-J1.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 73.703,
+      "euclidean_distance_mm": 39.487,
+      "ratio": 1.87,
+      "min_width_mm": 0.25
+    },
+    "J3.1-R8.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 7.636,
+      "euclidean_distance_mm": 6.996,
+      "ratio": 1.09,
+      "min_width_mm": 0.25
+    },
+    "J3.1-R7.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 16.157,
+      "euclidean_distance_mm": 7.856,
+      "ratio": 2.06,
+      "min_width_mm": 0.25
+    },
+    "R3.1-R1.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 36.704,
+      "euclidean_distance_mm": 29.025,
+      "ratio": 1.26,
+      "min_width_mm": 0.25
+    },
+    "R3.1-J1.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 44.952,
+      "euclidean_distance_mm": 38.172,
+      "ratio": 1.18,
+      "min_width_mm": 0.25
+    },
+    "R3.1-R8.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 21.115,
+      "euclidean_distance_mm": 19.201,
+      "ratio": 1.1,
+      "min_width_mm": 0.25
+    },
+    "R3.1-R7.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 12.593,
+      "euclidean_distance_mm": 12.216,
+      "ratio": 1.03,
+      "min_width_mm": 0.25
+    },
+    "R1.1-J1.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 81.656,
+      "euclidean_distance_mm": 60.574,
+      "ratio": 1.35,
+      "min_width_mm": 0.25
+    },
+    "R1.1-R8.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 15.589,
+      "euclidean_distance_mm": 14.565,
+      "ratio": 1.07,
+      "min_width_mm": 0.25
+    },
+    "R1.1-R7.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 24.111,
+      "euclidean_distance_mm": 19.125,
+      "ratio": 1.26,
+      "min_width_mm": 0.25
+    },
+    "J1.1-R8.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 66.067,
+      "euclidean_distance_mm": 46.117,
+      "ratio": 1.43,
+      "min_width_mm": 0.25
+    },
+    "J1.1-R7.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 57.545,
+      "euclidean_distance_mm": 42.077,
+      "ratio": 1.37,
+      "min_width_mm": 0.25
+    },
+    "R8.1-R7.1": {
+      "net": "/V3V3",
+      "routed_distance_mm": 8.522,
+      "euclidean_distance_mm": 7.0,
+      "ratio": 1.22,
+      "min_width_mm": 0.25
+    },
+    "R4.2-J3.4": {
+      "net": "/OLED_SDA",
+      "routed_distance_mm": 42.18,
+      "euclidean_distance_mm": 23.413,
+      "ratio": 1.8,
+      "min_width_mm": 0.25
+    },
+    "R4.2-J2.6": {
+      "net": "/OLED_SDA",
+      "routed_distance_mm": 24.632,
+      "euclidean_distance_mm": 15.079,
+      "ratio": 1.63,
+      "min_width_mm": 0.25
+    },
+    "J3.4-J2.6": {
+      "net": "/OLED_SDA",
+      "routed_distance_mm": 26.929,
+      "euclidean_distance_mm": 17.934,
+      "ratio": 1.5,
+      "min_width_mm": 0.25
+    },
+    "J5.1-D2.1": {
+      "net": "/GND",
+      "routed_distance_mm": 57.229,
+      "euclidean_distance_mm": 41.939,
+      "ratio": 1.36,
+      "min_width_mm": 0.25
+    },
+    "J5.1-J3.2": {
+      "net": "/GND",
+      "routed_distance_mm": 21.173,
+      "euclidean_distance_mm": 18.732,
+      "ratio": 1.13,
+      "min_width_mm": 0.25
+    },
+    "J5.1-D1.1": {
+      "net": "/GND",
+      "routed_distance_mm": 50.229,
+      "euclidean_distance_mm": 37.925,
+      "ratio": 1.32,
+      "min_width_mm": 0.25
+    },
+    "J5.1-J1.14": {
+      "net": "/GND",
+      "routed_distance_mm": 59.62,
+      "euclidean_distance_mm": 38.393,
+      "ratio": 1.55,
+      "min_width_mm": 0.25
+    },
+    "J5.1-J4.1": {
+      "net": "/GND",
+      "routed_distance_mm": 28.531,
+      "euclidean_distance_mm": 25.016,
+      "ratio": 1.14,
+      "min_width_mm": 0.25
+    },
+    "J5.1-SW2.2": {
+      "net": "/GND",
+      "routed_distance_mm": 5.968,
+      "euclidean_distance_mm": 5.772,
+      "ratio": 1.03,
+      "min_width_mm": 0.25
+    },
+    "J5.1-J2.1": {
+      "net": "/GND",
+      "routed_distance_mm": 9.861,
+      "euclidean_distance_mm": 8.645,
+      "ratio": 1.14,
+      "min_width_mm": 0.25
+    },
+    "D2.1-J3.2": {
+      "net": "/GND",
+      "routed_distance_mm": 36.055,
+      "euclidean_distance_mm": 27.365,
+      "ratio": 1.32,
+      "min_width_mm": 0.25
+    },
+    "D2.1-D1.1": {
+      "net": "/GND",
+      "routed_distance_mm": 7.0,
+      "euclidean_distance_mm": 7.0,
+      "ratio": 1.0,
+      "min_width_mm": 0.25
+    },
+    "D2.1-J1.14": {
+      "net": "/GND",
+      "routed_distance_mm": 59.787,
+      "euclidean_distance_mm": 55.896,
+      "ratio": 1.07,
+      "min_width_mm": 0.25
+    },
+    "D2.1-J4.1": {
+      "net": "/GND",
+      "routed_distance_mm": 28.698,
+      "euclidean_distance_mm": 26.605,
+      "ratio": 1.08,
+      "min_width_mm": 0.25
+    },
+    "D2.1-SW2.2": {
+      "net": "/GND",
+      "routed_distance_mm": 51.26,
+      "euclidean_distance_mm": 36.253,
+      "ratio": 1.41,
+      "min_width_mm": 0.25
+    },
+    "D2.1-J2.1": {
+      "net": "/GND",
+      "routed_distance_mm": 67.09,
+      "euclidean_distance_mm": 50.359,
+      "ratio": 1.33,
+      "min_width_mm": 0.25
+    },
+    "J3.2-D1.1": {
+      "net": "/GND",
+      "routed_distance_mm": 29.055,
+      "euclidean_distance_mm": 21.665,
+      "ratio": 1.34,
+      "min_width_mm": 0.25
+    },
+    "J3.2-J1.14": {
+      "net": "/GND",
+      "routed_distance_mm": 38.447,
+      "euclidean_distance_mm": 32.627,
+      "ratio": 1.18,
+      "min_width_mm": 0.25
+    },
+    "J3.2-J4.1": {
+      "net": "/GND",
+      "routed_distance_mm": 7.358,
+      "euclidean_distance_mm": 6.813,
+      "ratio": 1.08,
+      "min_width_mm": 0.25
+    },
+    "J3.2-SW2.2": {
+      "net": "/GND",
+      "routed_distance_mm": 15.205,
+      "euclidean_distance_mm": 14.713,
+      "ratio": 1.03,
+      "min_width_mm": 0.25
+    },
+    "J3.2-J2.1": {
+      "net": "/GND",
+      "routed_distance_mm": 31.034,
+      "euclidean_distance_mm": 27.159,
+      "ratio": 1.14,
+      "min_width_mm": 0.25
+    },
+    "D1.1-J1.14": {
+      "net": "/GND",
+      "routed_distance_mm": 52.787,
+      "euclidean_distance_mm": 48.967,
+      "ratio": 1.08,
+      "min_width_mm": 0.25
+    },
+    "D1.1-J4.1": {
+      "net": "/GND",
+      "routed_distance_mm": 21.698,
+      "euclidean_distance_mm": 19.996,
+      "ratio": 1.09,
+      "min_width_mm": 0.25
+    },
+    "D1.1-SW2.2": {
+      "net": "/GND",
+      "routed_distance_mm": 44.26,
+      "euclidean_distance_mm": 32.463,
+      "ratio": 1.36,
+      "min_width_mm": 0.25
+    },
+    "D1.1-J2.1": {
+      "net": "/GND",
+      "routed_distance_mm": 60.09,
+      "euclidean_distance_mm": 46.53,
+      "ratio": 1.29,
+      "min_width_mm": 0.25
+    },
+    "J1.14-J4.1": {
+      "net": "/GND",
+      "routed_distance_mm": 31.089,
+      "euclidean_distance_mm": 29.9,
+      "ratio": 1.04,
+      "min_width_mm": 0.25
+    },
+    "J1.14-SW2.2": {
+      "net": "/GND",
+      "routed_distance_mm": 53.652,
+      "euclidean_distance_mm": 39.535,
+      "ratio": 1.36,
+      "min_width_mm": 0.25
+    },
+    "J1.14-J2.1": {
+      "net": "/GND",
+      "routed_distance_mm": 69.481,
+      "euclidean_distance_mm": 41.659,
+      "ratio": 1.67,
+      "min_width_mm": 0.25
+    },
+    "J4.1-SW2.2": {
+      "net": "/GND",
+      "routed_distance_mm": 22.563,
+      "euclidean_distance_mm": 21.422,
+      "ratio": 1.05,
+      "min_width_mm": 0.25
+    },
+    "J4.1-J2.1": {
+      "net": "/GND",
+      "routed_distance_mm": 38.392,
+      "euclidean_distance_mm": 33.167,
+      "ratio": 1.16,
+      "min_width_mm": 0.25
+    },
+    "SW2.2-SW2.2": {
+      "net": "/GND",
+      "routed_distance_mm": 6.5,
+      "euclidean_distance_mm": 6.5,
+      "ratio": 1.0,
+      "min_width_mm": 0.25
+    },
+    "SW2.2-J2.1": {
+      "net": "/GND",
+      "routed_distance_mm": 15.829,
+      "euclidean_distance_mm": 14.126,
+      "ratio": 1.12,
+      "min_width_mm": 0.25
+    },
+    "J5.2-J1.2": {
+      "net": "/RESET_EN",
+      "routed_distance_mm": 35.536,
+      "euclidean_distance_mm": 31.986,
+      "ratio": 1.11,
+      "min_width_mm": 0.25
+    },
+    "J5.3-J2.14": {
+      "net": "/BOOT_IO0",
+      "routed_distance_mm": 28.761,
+      "euclidean_distance_mm": 26.615,
+      "ratio": 1.08,
+      "min_width_mm": 0.25
+    },
+    "D2.2-R2.2": {
+      "net": "/STATUS_LED_A",
+      "routed_distance_mm": 4.952,
+      "euclidean_distance_mm": 3.975,
+      "ratio": 1.25,
+      "min_width_mm": 0.25
+    },
+    "J3.3-R3.2": {
+      "net": "/OLED_SCL",
+      "routed_distance_mm": 19.593,
+      "euclidean_distance_mm": 18.571,
+      "ratio": 1.06,
+      "min_width_mm": 0.25
+    },
+    "J3.3-J2.3": {
+      "net": "/OLED_SCL",
+      "routed_distance_mm": 40.279,
+      "euclidean_distance_mm": 23.136,
+      "ratio": 1.74,
+      "min_width_mm": 0.25
+    },
+    "R3.2-J2.3": {
+      "net": "/OLED_SCL",
+      "routed_distance_mm": 20.686,
+      "euclidean_distance_mm": 11.852,
+      "ratio": 1.75,
+      "min_width_mm": 0.25
+    },
+    "D1.2-R1.2": {
+      "net": "/PWR_LED_A",
+      "routed_distance_mm": 4.952,
+      "euclidean_distance_mm": 3.975,
+      "ratio": 1.25,
+      "min_width_mm": 0.25
+    },
+    "J1.9-SW2.1": {
+      "net": "/USER_IO25",
+      "routed_distance_mm": 37.573,
+      "euclidean_distance_mm": 30.059,
+      "ratio": 1.25,
+      "min_width_mm": 0.25
+    },
+    "J1.9-R7.2": {
+      "net": "/USER_IO25",
+      "routed_distance_mm": 44.064,
+      "euclidean_distance_mm": 36.066,
+      "ratio": 1.22,
+      "min_width_mm": 0.25
+    },
+    "SW2.1-SW2.1": {
+      "net": "/USER_IO25",
+      "routed_distance_mm": 6.5,
+      "euclidean_distance_mm": 6.5,
+      "ratio": 1.0,
+      "min_width_mm": 0.25
+    },
+    "SW2.1-R7.2": {
+      "net": "/USER_IO25",
+      "routed_distance_mm": 19.491,
+      "euclidean_distance_mm": 13.997,
+      "ratio": 1.39,
+      "min_width_mm": 0.25
+    },
+    "J1.10-J4.2": {
+      "net": "/MODE_IO26",
+      "routed_distance_mm": 37.813,
+      "euclidean_distance_mm": 33.946,
+      "ratio": 1.11,
+      "min_width_mm": 0.25
+    },
+    "J1.10-R8.2": {
+      "net": "/MODE_IO26",
+      "routed_distance_mm": 42.146,
+      "euclidean_distance_mm": 36.762,
+      "ratio": 1.15,
+      "min_width_mm": 0.25
+    },
+    "J4.2-R8.2": {
+      "net": "/MODE_IO26",
+      "routed_distance_mm": 4.333,
+      "euclidean_distance_mm": 4.041,
+      "ratio": 1.07,
+      "min_width_mm": 0.25
+    },
+    "J1.11-R2.1": {
+      "net": "/STATUS_IO27",
+      "routed_distance_mm": 60.328,
+      "euclidean_distance_mm": 56.486,
+      "ratio": 1.07,
+      "min_width_mm": 0.25
+    }
+  },
+  "power_net_routing": [
+    {
+      "net": "/GND",
+      "track_count": 56,
+      "total_length_mm": 98.18,
+      "min_width_mm": 0.25,
+      "max_width_mm": 0.25,
+      "widths_used": [
+        0.25
+      ]
+    },
+    {
+      "net": "/PWR_LED_A",
+      "track_count": 4,
+      "total_length_mm": 4.95,
+      "min_width_mm": 0.25,
+      "max_width_mm": 0.25,
+      "widths_used": [
+        0.25
+      ]
+    },
+    {
+      "net": "/V3V3",
+      "track_count": 50,
+      "total_length_mm": 89.29,
+      "min_width_mm": 0.25,
+      "max_width_mm": 0.25,
+      "widths_used": [
+        0.25
+      ]
+    }
+  ],
+  "power_net_resolution": {
+    "power": [
+      "/GND",
+      "/PWR_LED_A",
+      "/V3V3"
+    ],
+    "ground": [
+      "/GND"
+    ],
+    "source": "schematic"
+  },
+  "ground_domains": {
+    "domain_count": 1,
+    "domains": [
+      {
+        "net": "/GND",
+        "net_number": 2,
+        "component_count": 8,
+        "components": [
+          "D1",
+          "D2",
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5",
+          "SW2"
+        ],
+        "has_zone": true,
+        "zone_layers": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      }
+    ],
+    "multi_domain_components": []
+  },
+  "layer_transitions": [
+    {
+      "net": "/OLED_SCL",
+      "net_number": 4,
+      "copper_layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "layer_count": 2,
+      "via_count": 2,
+      "via_positions": [
+        {
+          "x": 137.9,
+          "y": 136.8,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "x": 136.3,
+          "y": 133.5,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "net": "/OLED_SDA",
+      "net_number": 5,
+      "copper_layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "layer_count": 2,
+      "via_count": 2,
+      "via_positions": [
+        {
+          "x": 144.3,
+          "y": 137.6,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "x": 131.6,
+          "y": 130.2,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "net": "/RESET_EN",
+      "net_number": 7,
+      "copper_layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "layer_count": 2,
+      "via_count": 2,
+      "via_positions": [
+        {
+          "x": 137.9,
+          "y": 130.9,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "x": 139.3,
+          "y": 132.8,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "net": "/STATUS_IO27",
+      "net_number": 8,
+      "copper_layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "layer_count": 2,
+      "via_count": 1,
+      "via_positions": [
+        {
+          "x": 111.1,
+          "y": 156.1,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "net": "/USER_IO25",
+      "net_number": 10,
+      "copper_layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "layer_count": 2,
+      "via_count": 0
+    }
+  ],
+  "silkscreen": {
+    "board_text_count": 11,
+    "refs_visible_on_silk": 7,
+    "refs_hidden_on_silk": 13,
+    "board_texts": [
+      {
+        "text": "MODE",
+        "layer": "F.SilkS",
+        "x": 115.0,
+        "y": 137.0
+      },
+      {
+        "text": "OLED",
+        "layer": "F.SilkS",
+        "x": 121.5,
+        "y": 142.0
+      },
+      {
+        "text": "FIT DRAFT - NO FAB",
+        "layer": "F.SilkS",
+        "x": 125.0,
+        "y": 121.8
+      },
+      {
+        "text": "BOOT/EN",
+        "layer": "F.SilkS",
+        "x": 145.0,
+        "y": 136.7
+      },
+      {
+        "text": "ESP32-32U USB-C",
+        "layer": "F.SilkS",
+        "x": 125.0,
+        "y": 104.7
+      },
+      {
+        "text": "Leonard van Hemert",
+        "layer": "F.SilkS",
+        "x": 125.0,
+        "y": 119.0
+      },
+      {
+        "text": "J3  1:3V3  2:GND  3:SCL  4:SDA",
+        "layer": "B.SilkS",
+        "x": 125.0,
+        "y": 112.0
+      },
+      {
+        "text": "J5  1:GND  2:EN  3:IO0",
+        "layer": "B.SilkS",
+        "x": 125.0,
+        "y": 115.0
+      },
+      {
+        "text": "J4  1:GND  2:IO26",
+        "layer": "B.SilkS",
+        "x": 125.0,
+        "y": 118.0
+      },
+      {
+        "text": "ESP32   /   USB-C   /   V1",
+        "layer": "B.SilkS",
+        "x": 125.0,
+        "y": 156.4
+      },
+      {
+        "text": "Leonard van Hemert",
+        "layer": "B.SilkS",
+        "x": 125.0,
+        "y": 153.4
+      }
+    ],
+    "hidden_refs": [
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "H6",
+      "J3",
+      "J4",
+      "J5",
+      "R3",
+      "R4",
+      "R7",
+      "R8"
+    ],
+    "documentation_warnings": [
+      {
+        "type": "missing_switch_labels",
+        "severity": "warning",
+        "components": [
+          "SW2"
+        ],
+        "message": "Switches without function labels on silkscreen: ['SW2']. Add ON/OFF, RESET, BOOT, or function description near each switch."
+      },
+      {
+        "type": "missing_connector_labels",
+        "severity": "suggestion",
+        "components": [
+          "J5",
+          "J3",
+          "J1",
+          "J2"
+        ],
+        "message": "Connectors (3+ pins) without silkscreen labels: ['J5', 'J3', 'J1', 'J2']. Consider adding pin names, signal names, or connector function labels."
+      }
+    ],
+    "fab_notes_completeness": {
+      "checks": {
+        "ipc_class": false,
+        "surface_finish": false,
+        "board_thickness": false,
+        "copper_weight": false,
+        "solder_mask": false,
+        "material": false
+      },
+      "missing": [
+        "ipc class",
+        "surface finish",
+        "board thickness",
+        "copper weight",
+        "solder mask",
+        "material"
+      ],
+      "completeness_pct": 0,
+      "status": "warning"
+    },
+    "silkscreen_completeness": {
+      "checks": {
+        "revision_marking": true,
+        "board_name": true,
+        "ref_designators_visible": false,
+        "connector_labels": false,
+        "polarity_markers": true
+      },
+      "missing": [
+        "ref designators visible",
+        "connector labels"
+      ],
+      "completeness_pct": 60,
+      "status": "warning"
+    }
+  },
+  "board_metadata": {
+    "paper": "A4"
+  },
+  "net_classes": [
+    {
+      "name": "Default",
+      "clearance": 0.2,
+      "track_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3,
+      "diff_pair_width": 0.2,
+      "diff_pair_gap": 0.25
+    }
+  ],
+  "project_settings": {
+    "source": "carrier_prototype.kicad_pro",
+    "net_classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25
+      }
+    ],
+    "design_rules": {
+      "min_clearance": 0.0,
+      "min_connection": 0.0,
+      "min_copper_edge_clearance": 0.3,
+      "min_groove_width": 0.0,
+      "min_hole_clearance": 0.25,
+      "min_hole_to_hole": 0.25,
+      "min_microvia_diameter": 0.2,
+      "min_microvia_drill": 0.1,
+      "min_resolved_spokes": 2,
+      "min_silk_clearance": 0.0,
+      "min_text_height": 0.8,
+      "min_text_thickness": 0.08,
+      "min_through_hole_diameter": 0.3,
+      "min_track_width": 0.2,
+      "min_via_annular_width": 0.1,
+      "min_via_diameter": 0.5
+    },
+    "footprint_libs": [
+      {
+        "name": "CarrierLocal",
+        "type": "KiCad",
+        "uri": "${KIPRJMOD}/CarrierLocal.pretty",
+        "descr": "Header with non-fabrication outline for the enclosure-fit prototype"
+      }
+    ]
+  },
+  "design_rule_compliance": {
+    "compliant": true,
+    "rules_checked": 3,
+    "rules_source": "carrier_prototype.kicad_pro"
+  },
+  "return_path_continuity": [
+    {
+      "net": "/OLED_SCL",
+      "total_trace_mm": 40.3,
+      "samples_checked": 47,
+      "samples_with_reference_plane": 41,
+      "reference_plane_coverage_pct": 87.2,
+      "gap_note": "6 of 47 sample points lack reference plane on opposite layer"
+    },
+    {
+      "net": "/USER_IO25",
+      "total_trace_mm": 50.6,
+      "samples_checked": 57,
+      "samples_with_reference_plane": 51,
+      "reference_plane_coverage_pct": 89.5,
+      "gap_note": "6 of 57 sample points lack reference plane on opposite layer"
+    },
+    {
+      "net": "/OLED_SDA",
+      "total_trace_mm": 51.6,
+      "samples_checked": 50,
+      "samples_with_reference_plane": 45,
+      "reference_plane_coverage_pct": 90.0,
+      "gap_note": "5 of 50 sample points lack reference plane on opposite layer"
+    },
+    {
+      "net": "/BOOT_IO0",
+      "total_trace_mm": 28.8,
+      "samples_checked": 22,
+      "samples_with_reference_plane": 20,
+      "reference_plane_coverage_pct": 90.9,
+      "gap_note": "2 of 22 sample points lack reference plane on opposite layer"
+    },
+    {
+      "net": "/MODE_IO26",
+      "total_trace_mm": 42.1,
+      "samples_checked": 38,
+      "samples_with_reference_plane": 35,
+      "reference_plane_coverage_pct": 92.1,
+      "gap_note": "3 of 38 sample points lack reference plane on opposite layer"
+    }
+  ],
+  "reference_plane_changes": [],
+  "connectivity_graph": {
+    "/V3V3": {
+      "islands": 1,
+      "components": {
+        "J1:1": 0,
+        "J3:1": 0,
+        "R1:1": 0,
+        "R3:1": 0,
+        "R4:1": 0,
+        "R7:1": 0,
+        "R8:1": 0,
+        "via_0": 0,
+        "via_1": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "/OLED_SDA": {
+      "islands": 1,
+      "components": {
+        "J2:6": 0,
+        "J3:4": 0,
+        "R4:2": 0,
+        "via_2": 0,
+        "via_3": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "/GND": {
+      "islands": 1,
+      "components": {
+        "D1:1": 0,
+        "D2:1": 0,
+        "J1:14": 0,
+        "J2:1": 0,
+        "J3:2": 0,
+        "J4:1": 0,
+        "J5:1": 0,
+        "SW2:2": 0,
+        "SW2:2#1": 0,
+        "via_4": 0,
+        "via_5": 0,
+        "via_6": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "/RESET_EN": {
+      "islands": 1,
+      "components": {
+        "J1:2": 0,
+        "J5:2": 0,
+        "via_7": 0,
+        "via_8": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "/BOOT_IO0": {
+      "islands": 1,
+      "components": {
+        "J2:14": 0,
+        "J5:3": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "/STATUS_LED_A": {
+      "islands": 1,
+      "components": {
+        "D2:2": 0,
+        "R2:2": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "/OLED_SCL": {
+      "islands": 1,
+      "components": {
+        "J2:3": 0,
+        "J3:3": 0,
+        "R3:2": 0,
+        "via_10": 0,
+        "via_9": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "/PWR_LED_A": {
+      "islands": 1,
+      "components": {
+        "D1:2": 0,
+        "R1:2": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J1-Pin_3-Pad3)": {
+      "islands": 1,
+      "components": {
+        "J1:3": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J1-Pin_4-Pad4)": {
+      "islands": 1,
+      "components": {
+        "J1:4": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J1-Pin_5-Pad5)": {
+      "islands": 1,
+      "components": {
+        "J1:5": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J1-Pin_6-Pad6)": {
+      "islands": 1,
+      "components": {
+        "J1:6": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J1-Pin_7-Pad7)": {
+      "islands": 1,
+      "components": {
+        "J1:7": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J1-Pin_8-Pad8)": {
+      "islands": 1,
+      "components": {
+        "J1:8": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "/USER_IO25": {
+      "islands": 1,
+      "components": {
+        "J1:9": 0,
+        "R7:2": 0,
+        "SW2:1": 0,
+        "SW2:1#1": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "/MODE_IO26": {
+      "islands": 1,
+      "components": {
+        "J1:10": 0,
+        "J4:2": 0,
+        "R8:2": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "/STATUS_IO27": {
+      "islands": 1,
+      "components": {
+        "J1:11": 0,
+        "R2:1": 0,
+        "via_11": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J1-Pin_12-Pad12)": {
+      "islands": 1,
+      "components": {
+        "J1:12": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J1-Pin_13-Pad13)": {
+      "islands": 1,
+      "components": {
+        "J1:13": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J1-Pin_15-Pad15)": {
+      "islands": 1,
+      "components": {
+        "J1:15": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J1-Pin_16-Pad16)": {
+      "islands": 1,
+      "components": {
+        "J1:16": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J1-Pin_17-Pad17)": {
+      "islands": 1,
+      "components": {
+        "J1:17": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J1-Pin_18-Pad18)": {
+      "islands": 1,
+      "components": {
+        "J1:18": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J1-Pin_19-Pad19)": {
+      "islands": 1,
+      "components": {
+        "J1:19": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J2-Pin_2-Pad2)": {
+      "islands": 1,
+      "components": {
+        "J2:2": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J2-Pin_4-Pad4)": {
+      "islands": 1,
+      "components": {
+        "J2:4": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J2-Pin_5-Pad5)": {
+      "islands": 1,
+      "components": {
+        "J2:5": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J2-Pin_7-Pad7)": {
+      "islands": 1,
+      "components": {
+        "J2:7": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J2-Pin_8-Pad8)": {
+      "islands": 1,
+      "components": {
+        "J2:8": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J2-Pin_9-Pad9)": {
+      "islands": 1,
+      "components": {
+        "J2:9": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J2-Pin_10-Pad10)": {
+      "islands": 1,
+      "components": {
+        "J2:10": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J2-Pin_11-Pad11)": {
+      "islands": 1,
+      "components": {
+        "J2:11": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J2-Pin_12-Pad12)": {
+      "islands": 1,
+      "components": {
+        "J2:12": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J2-Pin_13-Pad13)": {
+      "islands": 1,
+      "components": {
+        "J2:13": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J2-Pin_15-Pad15)": {
+      "islands": 1,
+      "components": {
+        "J2:15": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J2-Pin_16-Pad16)": {
+      "islands": 1,
+      "components": {
+        "J2:16": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J2-Pin_17-Pad17)": {
+      "islands": 1,
+      "components": {
+        "J2:17": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J2-Pin_18-Pad18)": {
+      "islands": 1,
+      "components": {
+        "J2:18": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    },
+    "unconnected-(J2-Pin_19-Pad19)": {
+      "islands": 1,
+      "components": {
+        "J2:19": 0
+      },
+      "gaps": [],
+      "disconnected_pads": []
+    }
+  },
+  "dfm_summary": {
+    "dfm_tier": "standard",
+    "metrics": {
+      "min_track_width_mm": 0.25,
+      "approx_min_spacing_mm": 0.25,
+      "min_drill_mm": 0.3,
+      "min_annular_ring_mm": 0.15,
+      "board_width_mm": 48.3,
+      "board_height_mm": 61.2
+    },
+    "violation_count": 0
+  },
+  "placement_density": {
+    "board_area_cm2": 29.56,
+    "front_density_per_cm2": 0.6,
+    "back_density_per_cm2": 0.1
+  },
+  "board_thickness_mm": 1.6,
+  "copper_presence_summary": [
+    {
+      "opposite_layer_nets": "/GND",
+      "component_count": 8,
+      "components": [
+        "D1",
+        "D2",
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R7",
+        "R8"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "net": "/GND",
+      "net_number": 2,
+      "min_track_width_mm": 0.25,
+      "max_track_width_mm": 0.25,
+      "track_widths_used": [
+        0.25
+      ],
+      "copper_layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "segment_count": 56,
+      "via_count": 3,
+      "via_drill_sizes_mm": [
+        0.3
+      ],
+      "zones": [
+        {
+          "layers": [
+            "F.Cu"
+          ],
+          "filled_area_mm2": 2295.78,
+          "min_thickness": 0.2
+        },
+        {
+          "layers": [
+            "B.Cu"
+          ],
+          "filled_area_mm2": 2360.1,
+          "min_thickness": 0.2
+        }
+      ],
+      "detector": "analyze_current_capacity",
+      "rule_id": "CC-DET",
+      "category": "current_capacity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "Power net /GND: 0.25mm min trace",
+      "description": "Power/ground net /GND: min trace 0.25mm, max 0.25mm, 56 segments.",
+      "components": [],
+      "nets": [
+        "/GND"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Current Capacity",
+        "impact": "Power delivery",
+        "standard_ref": "IPC-2221"
+      },
+      "stages": [
+        "layout",
+        "pre_fab"
+      ],
+      "finding_id": "pcb:CC-DET-/gnd"
+    },
+    {
+      "net": "/PWR_LED_A",
+      "net_number": 6,
+      "min_track_width_mm": 0.25,
+      "max_track_width_mm": 0.25,
+      "track_widths_used": [
+        0.25
+      ],
+      "copper_layers": [
+        "F.Cu"
+      ],
+      "segment_count": 4,
+      "via_count": 0,
+      "detector": "analyze_current_capacity",
+      "rule_id": "CC-DET",
+      "category": "current_capacity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "Power net /PWR_LED_A: 0.25mm min trace",
+      "description": "Power/ground net /PWR_LED_A: min trace 0.25mm, max 0.25mm, 4 segments.",
+      "components": [],
+      "nets": [
+        "/PWR_LED_A"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Current Capacity",
+        "impact": "Power delivery",
+        "standard_ref": "IPC-2221"
+      },
+      "stages": [
+        "layout",
+        "pre_fab"
+      ],
+      "finding_id": "pcb:CC-DET-/pwr_led_a"
+    },
+    {
+      "net": "/V3V3",
+      "net_number": 11,
+      "min_track_width_mm": 0.25,
+      "max_track_width_mm": 0.25,
+      "track_widths_used": [
+        0.25
+      ],
+      "copper_layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "segment_count": 50,
+      "via_count": 2,
+      "via_drill_sizes_mm": [
+        0.3
+      ],
+      "detector": "analyze_current_capacity",
+      "rule_id": "CC-DET",
+      "category": "current_capacity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "Power net /V3V3: 0.25mm min trace",
+      "description": "Power/ground net /V3V3: min trace 0.25mm, max 0.25mm, 50 segments.",
+      "components": [],
+      "nets": [
+        "/V3V3"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Current Capacity",
+        "impact": "Power delivery",
+        "standard_ref": "IPC-2221"
+      },
+      "stages": [
+        "layout",
+        "pre_fab"
+      ],
+      "finding_id": "pcb:CC-DET-/v3v3"
+    },
+    {
+      "component": "H1",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under H1",
+      "description": "Component H1 has no copper zone on the opposite layer.",
+      "components": [
+        "H1"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:h1"
+    },
+    {
+      "component": "H2",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under H2",
+      "description": "Component H2 has no copper zone on the opposite layer.",
+      "components": [
+        "H2"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:h2"
+    },
+    {
+      "component": "H3",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under H3",
+      "description": "Component H3 has no copper zone on the opposite layer.",
+      "components": [
+        "H3"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:h3"
+    },
+    {
+      "component": "H4",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under H4",
+      "description": "Component H4 has no copper zone on the opposite layer.",
+      "components": [
+        "H4"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:h4"
+    },
+    {
+      "component": "H5",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under H5",
+      "description": "Component H5 has no copper zone on the opposite layer.",
+      "components": [
+        "H5"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:h5"
+    },
+    {
+      "component": "H6",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under H6",
+      "description": "Component H6 has no copper zone on the opposite layer.",
+      "components": [
+        "H6"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:h6"
+    },
+    {
+      "component": "J1",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under J1",
+      "description": "Component J1 has no copper zone on the opposite layer.",
+      "components": [
+        "J1"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:j1"
+    },
+    {
+      "component": "J2",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under J2",
+      "description": "Component J2 has no copper zone on the opposite layer.",
+      "components": [
+        "J2"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:j2"
+    },
+    {
+      "component": "J3",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under J3",
+      "description": "Component J3 has no copper zone on the opposite layer.",
+      "components": [
+        "J3"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:j3"
+    },
+    {
+      "component": "J4",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under J4",
+      "description": "Component J4 has no copper zone on the opposite layer.",
+      "components": [
+        "J4"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:j4"
+    },
+    {
+      "component": "J5",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under J5",
+      "description": "Component J5 has no copper zone on the opposite layer.",
+      "components": [
+        "J5"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:j5"
+    },
+    {
+      "component": "SW2",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under SW2",
+      "description": "Component SW2 has no copper zone on the opposite layer.",
+      "components": [
+        "SW2"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:sw2"
+    },
+    {
+      "side": "B.Cu",
+      "fiducial_count": 0,
+      "fiducial_refs": [],
+      "smd_component_count": 2,
+      "finest_smd_pad_dim_mm": 1.025,
+      "detector": "analyze_fiducials",
+      "rule_id": "FD-001",
+      "category": "assembly",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "No fiducials on B.Cu (2 SMD components) (finest pad dim 1.02mm \u2014 coarse pitch only)",
+      "description": "B.Cu has 0 fiducial(s) but 2 SMD components. Assembly machines need >= 3 fiducials for accurate placement.",
+      "components": [],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Add fiducial markers for pick-and-place alignment (3 per side with SMD).",
+      "report_context": {
+        "section": "Assembly",
+        "impact": "Pick-and-place alignment",
+        "standard_ref": "IPC-7351"
+      },
+      "stages": [
+        "pre_fab"
+      ],
+      "finding_id": "pcb:FD-001:92059e2730c1"
+    },
+    {
+      "side": "F.Cu",
+      "fiducial_count": 0,
+      "fiducial_refs": [],
+      "smd_component_count": 6,
+      "finest_smd_pad_dim_mm": 0.975,
+      "detector": "analyze_fiducials",
+      "rule_id": "FD-001",
+      "category": "assembly",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "No fiducials on F.Cu (6 SMD components) (finest pad dim 0.97mm \u2014 coarse pitch only)",
+      "description": "F.Cu has 0 fiducial(s) but 6 SMD components. Assembly machines need >= 3 fiducials for accurate placement.",
+      "components": [],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Add fiducial markers for pick-and-place alignment (3 per side with SMD).",
+      "report_context": {
+        "section": "Assembly",
+        "impact": "Pick-and-place alignment",
+        "standard_ref": "IPC-7351"
+      },
+      "stages": [
+        "pre_fab"
+      ],
+      "finding_id": "pcb:FD-001:5a7e444a2e2a"
+    },
+    {
+      "component": "H1",
+      "layer": "F.Cu",
+      "edge_clearance_mm": 0.7,
+      "detector": "analyze_placement",
+      "rule_id": "PM-002",
+      "category": "placement",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "H1 is 0.7mm from board edge (edge-mount footprint \u2014 by-design at board edge)",
+      "description": "Component H1 on F.Cu is only 0.7mm from the board edge, risking damage during depaneling or handling.",
+      "components": [
+        "H1"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Move H1 further from board edge (currently 0.7mm, recommend >= 1.0mm)",
+      "report_context": {
+        "section": "Placement",
+        "impact": "manufacturability",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:PM-002:h1"
+    },
+    {
+      "component": "H2",
+      "layer": "F.Cu",
+      "edge_clearance_mm": 0.7,
+      "detector": "analyze_placement",
+      "rule_id": "PM-002",
+      "category": "placement",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "H2 is 0.7mm from board edge (edge-mount footprint \u2014 by-design at board edge)",
+      "description": "Component H2 on F.Cu is only 0.7mm from the board edge, risking damage during depaneling or handling.",
+      "components": [
+        "H2"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Move H2 further from board edge (currently 0.7mm, recommend >= 1.0mm)",
+      "report_context": {
+        "section": "Placement",
+        "impact": "manufacturability",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:PM-002:h2"
+    },
+    {
+      "component": "H3",
+      "layer": "F.Cu",
+      "edge_clearance_mm": 0.55,
+      "detector": "analyze_placement",
+      "rule_id": "PM-002",
+      "category": "placement",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "H3 is 0.55mm from board edge (edge-mount footprint \u2014 by-design at board edge)",
+      "description": "Component H3 on F.Cu is only 0.55mm from the board edge, risking damage during depaneling or handling.",
+      "components": [
+        "H3"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Move H3 further from board edge (currently 0.55mm, recommend >= 1.0mm)",
+      "report_context": {
+        "section": "Placement",
+        "impact": "manufacturability",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:PM-002:h3"
+    },
+    {
+      "component": "H4",
+      "layer": "F.Cu",
+      "edge_clearance_mm": 0.55,
+      "detector": "analyze_placement",
+      "rule_id": "PM-002",
+      "category": "placement",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "H4 is 0.55mm from board edge (edge-mount footprint \u2014 by-design at board edge)",
+      "description": "Component H4 on F.Cu is only 0.55mm from the board edge, risking damage during depaneling or handling.",
+      "components": [
+        "H4"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Move H4 further from board edge (currently 0.55mm, recommend >= 1.0mm)",
+      "report_context": {
+        "section": "Placement",
+        "impact": "manufacturability",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:PM-002:h4"
+    },
+    {
+      "component": "H5",
+      "layer": "F.Cu",
+      "edge_clearance_mm": 0.55,
+      "detector": "analyze_placement",
+      "rule_id": "PM-002",
+      "category": "placement",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "H5 is 0.55mm from board edge (edge-mount footprint \u2014 by-design at board edge)",
+      "description": "Component H5 on F.Cu is only 0.55mm from the board edge, risking damage during depaneling or handling.",
+      "components": [
+        "H5"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Move H5 further from board edge (currently 0.55mm, recommend >= 1.0mm)",
+      "report_context": {
+        "section": "Placement",
+        "impact": "manufacturability",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:PM-002:h5"
+    },
+    {
+      "component": "H6",
+      "layer": "F.Cu",
+      "edge_clearance_mm": 0.55,
+      "detector": "analyze_placement",
+      "rule_id": "PM-002",
+      "category": "placement",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "H6 is 0.55mm from board edge (edge-mount footprint \u2014 by-design at board edge)",
+      "description": "Component H6 on F.Cu is only 0.55mm from the board edge, risking damage during depaneling or handling.",
+      "components": [
+        "H6"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Move H6 further from board edge (currently 0.55mm, recommend >= 1.0mm)",
+      "report_context": {
+        "section": "Placement",
+        "impact": "manufacturability",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:PM-002:h6"
+    },
+    {
+      "component": "J1",
+      "layer": "F.Cu",
+      "edge_clearance_mm": -0.67,
+      "detector": "analyze_placement",
+      "rule_id": "PM-002",
+      "category": "placement",
+      "severity": "error",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "J1 courtyard overhangs board edge by 0.67mm",
+      "description": "Component J1 on F.Cu has a courtyard extending 0.67mm past the board outline. If not intentional (castellated or edge-mount part), it will collide with the edge.",
+      "components": [
+        "J1"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Verify the overhang on J1 is intentional; if not, place it inside the outline.",
+      "report_context": {
+        "section": "Placement",
+        "impact": "manufacturability",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:PM-002:j1"
+    },
+    {
+      "component": "J2",
+      "layer": "F.Cu",
+      "edge_clearance_mm": -0.48,
+      "detector": "analyze_placement",
+      "rule_id": "PM-002",
+      "category": "placement",
+      "severity": "error",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "J2 courtyard overhangs board edge by 0.48mm",
+      "description": "Component J2 on F.Cu has a courtyard extending 0.48mm past the board outline. If not intentional (castellated or edge-mount part), it will collide with the edge.",
+      "components": [
+        "J2"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Verify the overhang on J2 is intentional; if not, place it inside the outline.",
+      "report_context": {
+        "section": "Placement",
+        "impact": "manufacturability",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:PM-002:j2"
+    },
+    {
+      "total_signal_nets": 39,
+      "nets_with_test_points": 0,
+      "coverage_pct": 0.0,
+      "test_point_count": 0,
+      "detector": "analyze_test_point_coverage",
+      "rule_id": "TE-001",
+      "category": "testability",
+      "severity": "warning",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "Test point coverage: 0/39 nets (0%)",
+      "description": "0 of 39 signal nets have test points (0% coverage).",
+      "components": [],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Add test points to improve ICT/flying probe coverage.",
+      "report_context": {
+        "section": "Testability",
+        "impact": "ICT accessibility",
+        "standard_ref": ""
+      },
+      "stages": [
+        "pre_fab"
+      ],
+      "finding_id": "pcb:TE-001:88ec9cc1fcee"
+    },
+    {
+      "net": "/GND",
+      "zone_layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "zone_area_mm2": 5616.9,
+      "via_count": 3,
+      "via_density_per_cm2": 0.1,
+      "drill_sizes_mm": [
+        0.3
+      ],
+      "detector": "analyze_thermal_vias",
+      "rule_id": "TS-DET",
+      "category": "thermal",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "Zone stitching: /GND 3 vias",
+      "description": "Zone stitching on net /GND: 3 vias across layers ['B.Cu', 'F.Cu'].",
+      "components": [],
+      "nets": [
+        "/GND"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Thermal",
+        "impact": "Thermal/ground plane connectivity",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:TS-DET-/gnd"
+    }
+  ],
+  "assessments": [],
+  "trust_summary": {
+    "total_findings": 27,
+    "trust_level": "high",
+    "by_confidence": {
+      "deterministic": 27,
+      "heuristic": 0,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 15,
+      "heuristic_rule": 0,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 12,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": 0.0
+  },
+  "summary": {
+    "total_findings": 27,
+    "by_severity": {
+      "error": 2,
+      "warning": 1,
+      "info": 24
+    }
+  },
+  "inputs": {
+    "source_files": [
+      "/Users/leonard/Downloads/esp32-rf-transmitter/carrier-prototype-stl-module-layout/carrier_prototype.kicad_pcb"
+    ],
+    "source_hashes": {
+      "/Users/leonard/Downloads/esp32-rf-transmitter/carrier-prototype-stl-module-layout/carrier_prototype.kicad_pcb": "7f12590cae8d972555998b30d19b374297a5706272c5e39f0229694bbe17901f"
+    },
+    "run_id": "20261201T114154Z-8b0d99",
+    "config_hash": null,
+    "upstream_artifacts": {}
+  },
+  "compat": {
+    "minimum_consumer_version": "1.4.0",
+    "deprecated_fields": [],
+    "experimental_fields": []
+  },
+  "diagnostics": [],
+  "design_intent": {
+    "product_class": "prototype",
+    "ipc_class": 2,
+    "target_market": "hobby",
+    "expected_lifetime_years": 5,
+    "operating_temp_range": [
+      -10,
+      70
+    ],
+    "preferred_passive_size": "0603",
+    "test_coverage_target": 0.85,
+    "approved_manufacturers": [],
+    "confidence": 0.3,
+    "detection_signals": [],
+    "source": {
+      "ipc_class": "auto",
+      "product_class": "auto",
+      "target_market": "auto",
+      "expected_lifetime_years": "auto",
+      "operating_temp_range": "auto",
+      "preferred_passive_size": "auto",
+      "test_coverage_target": "auto",
+      "approved_manufacturers": "auto"
+    }
+  },
+  "audience_summary": {
+    "designer": {
+      "total_findings": 27,
+      "by_severity": {
+        "error": 2,
+        "warning": 1,
+        "info": 24
+      },
+      "by_category": {
+        "current_capacity": 3,
+        "copper_integrity": 12,
+        "assembly": 2,
+        "placement": 8,
+        "testability": 1,
+        "thermal": 1
+      },
+      "top_issues": [
+        {
+          "component": "J1",
+          "layer": "F.Cu",
+          "edge_clearance_mm": -0.67,
+          "detector": "analyze_placement",
+          "rule_id": "PM-002",
+          "category": "placement",
+          "severity": "error",
+          "confidence": "deterministic",
+          "evidence_source": "topology",
+          "summary": "J1 courtyard overhangs board edge by 0.67mm",
+          "description": "Component J1 on F.Cu has a courtyard extending 0.67mm past the board outline. If not intentional (castellated or edge-mount part), it will collide with the edge.",
+          "components": [
+            "J1"
+          ],
+          "nets": [],
+          "pins": [],
+          "recommendation": "Verify the overhang on J1 is intentional; if not, place it inside the outline.",
+          "report_context": {
+            "section": "Placement",
+            "impact": "manufacturability",
+            "standard_ref": ""
+          },
+          "stages": [
+            "layout"
+          ],
+          "finding_id": "pcb:PM-002:j1"
+        },
+        {
+          "component": "J2",
+          "layer": "F.Cu",
+          "edge_clearance_mm": -0.48,
+          "detector": "analyze_placement",
+          "rule_id": "PM-002",
+          "category": "placement",
+          "severity": "error",
+          "confidence": "deterministic",
+          "evidence_source": "topology",
+          "summary": "J2 courtyard overhangs board edge by 0.48mm",
+          "description": "Component J2 on F.Cu has a courtyard extending 0.48mm past the board outline. If not intentional (castellated or edge-mount part), it will collide with the edge.",
+          "components": [
+            "J2"
+          ],
+          "nets": [],
+          "pins": [],
+          "recommendation": "Verify the overhang on J2 is intentional; if not, place it inside the outline.",
+          "report_context": {
+            "section": "Placement",
+            "impact": "manufacturability",
+            "standard_ref": ""
+          },
+          "stages": [
+            "layout"
+          ],
+          "finding_id": "pcb:PM-002:j2"
+        },
+        {
+          "total_signal_nets": 39,
+          "nets_with_test_points": 0,
+          "coverage_pct": 0.0,
+          "test_point_count": 0,
+          "detector": "analyze_test_point_coverage",
+          "rule_id": "TE-001",
+          "category": "testability",
+          "severity": "warning",
+          "confidence": "deterministic",
+          "evidence_source": "topology",
+          "summary": "Test point coverage: 0/39 nets (0%)",
+          "description": "0 of 39 signal nets have test points (0% coverage).",
+          "components": [],
+          "nets": [],
+          "pins": [],
+          "recommendation": "Add test points to improve ICT/flying probe coverage.",
+          "report_context": {
+            "section": "Testability",
+            "impact": "ICT accessibility",
+            "standard_ref": ""
+          },
+          "stages": [
+            "pre_fab"
+          ],
+          "finding_id": "pcb:TE-001:88ec9cc1fcee"
+        }
+      ]
+    },
+    "reviewer": {
+      "total_findings": 3,
+      "by_category": {
+        "placement": 2,
+        "testability": 1
+      },
+      "top_issues": [
+        {
+          "rule_id": "PM-002",
+          "severity": "error",
+          "summary": "J1 courtyard overhangs board edge by 0.67mm",
+          "recommendation": "Verify the overhang on J1 is intentional; if not, place it inside the outline.",
+          "category": "placement"
+        },
+        {
+          "rule_id": "PM-002",
+          "severity": "error",
+          "summary": "J2 courtyard overhangs board edge by 0.48mm",
+          "recommendation": "Verify the overhang on J2 is intentional; if not, place it inside the outline.",
+          "category": "placement"
+        },
+        {
+          "rule_id": "TE-001",
+          "severity": "warning",
+          "summary": "Test point coverage: 0/39 nets (0%)",
+          "recommendation": "Add test points to improve ICT/flying probe coverage.",
+          "category": "testability"
+        }
+      ]
+    },
+    "manager": {
+      "risk_level": "moderate",
+      "blocker_count": 2,
+      "warning_count": 1,
+      "stage_readiness": {
+        "schematic": "pass",
+        "layout": "needs_work",
+        "pre_fab": "needs_review",
+        "bring_up": "pass"
+      },
+      "one_liner": "2 errors, 1 warning across 2 categories. Layout stage has blockers."
+    }
+  },
+  "capability_mode_ref": {
+    "source": "analysis/capability_mode.json",
+    "run_id": "20261201T114154Z-8b0d99"
+  }
+}

@@ -1,0 +1,14 @@
+KiCad 10.0.6 — controle-gerber-doorsteek.py
+
+PTH: 63 drill coordinates and diameters match the board.
+NPTH: 6 drill coordinates and diameters match the board.
+F.Paste: 12 flashes match the board SMD pad locations.
+B.Paste: 4 flashes match the board SMD pad locations.
+Edge.Cuts: one four-segment, closed 48.30 x 61.20 mm outline by centreline.
+F.Cu: 63 pad locations and X2 net labels match; 38 socket apertures are 1.70 mm.
+B.Cu: 55 pad locations and X2 net labels match; 38 socket apertures are 1.70 mm.
+F.Mask: 69 pad-opening centres match.
+B.Mask: 61 pad-opening centres match.
+F.Paste: 12 aperture definitions equal copper and mask at the same centres.
+B.Paste: 4 aperture definitions equal copper and mask at the same centres.
+Stencil process allowances, actual copper clearances, viewer alignment and fabrication remain to review.

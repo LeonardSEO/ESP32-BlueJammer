@@ -1,0 +1,1260 @@
+{
+  "analyzer_type": "gerber",
+  "schema_version": "1.4.0",
+  "directory": "controle/gerber-doorsteek",
+  "generator": "Pcbnew 10.0.6",
+  "layer_count": 2,
+  "board_dimensions": {
+    "width_mm": 48.35,
+    "height_mm": 61.25,
+    "area_mm2": 2961.4,
+    "source": "gbrjob"
+  },
+  "statistics": {
+    "gerber_files": 9,
+    "drill_files": 2,
+    "total_holes": 69,
+    "total_flashes": 288,
+    "total_draws": 11251
+  },
+  "completeness": {
+    "found_layers": [
+      "B.Cu",
+      "B.Mask",
+      "B.Paste",
+      "B.SilkS",
+      "Edge.Cuts",
+      "F.Cu",
+      "F.Mask",
+      "F.Paste",
+      "F.SilkS"
+    ],
+    "expected_layers": [
+      "B.Cu",
+      "B.Mask",
+      "B.Paste",
+      "B.SilkS",
+      "Edge.Cuts",
+      "F.Cu",
+      "F.Mask",
+      "F.Paste",
+      "F.SilkS"
+    ],
+    "missing": [],
+    "extra": [],
+    "has_pth_drill": true,
+    "has_npth_drill": true,
+    "complete": true,
+    "source": "gbrjob"
+  },
+  "alignment": {
+    "aligned": true,
+    "issues": [],
+    "layer_extents": {
+      "B.Cu": {
+        "width": 47.699,
+        "height": 60.599
+      },
+      "B.Mask": {
+        "width": 45.72,
+        "height": 56.9
+      },
+      "B.Paste": {
+        "width": 8.825,
+        "height": 0.0
+      },
+      "B.SilkS": {
+        "width": 45.6,
+        "height": 55.9
+      },
+      "Edge.Cuts": {
+        "width": 48.3,
+        "height": 61.2
+      },
+      "F.Cu": {
+        "width": 47.699,
+        "height": 60.599
+      },
+      "F.Mask": {
+        "width": 45.72,
+        "height": 56.9
+      },
+      "F.Paste": {
+        "width": 37.737,
+        "height": 18.5
+      },
+      "F.SilkS": {
+        "width": 44.952,
+        "height": 54.36
+      },
+      "drill_NPTH": {
+        "width": 42.0,
+        "height": 26.5
+      },
+      "drill_PTH": {
+        "width": 45.72,
+        "height": 54.0
+      }
+    }
+  },
+  "drill_classification": {
+    "vias": {
+      "count": 12,
+      "tools": [
+        {
+          "diameter_mm": 0.3,
+          "count": 12
+        }
+      ]
+    },
+    "component_holes": {
+      "count": 57,
+      "tools": [
+        {
+          "diameter_mm": 1.0,
+          "count": 13
+        },
+        {
+          "diameter_mm": 1.17,
+          "count": 38
+        },
+        {
+          "diameter_mm": 2.2,
+          "count": 6,
+          "type": "NPTH"
+        }
+      ]
+    },
+    "mounting_holes": {
+      "count": 0,
+      "tools": []
+    },
+    "classification_method": "x2_attributes"
+  },
+  "pad_summary": {
+    "smd_apertures": 16,
+    "via_apertures": 24,
+    "heatsink_apertures": 0,
+    "tht_holes": 57,
+    "smd_source": "x2_aperture_function",
+    "smd_ratio": 0.22
+  },
+  "trace_widths": {
+    "unique_widths_mm": [
+      0.25
+    ],
+    "min_trace_mm": 0.25,
+    "max_trace_mm": 0.25,
+    "width_count": 1,
+    "min_feature_mm": 0.25
+  },
+  "component_analysis": {
+    "total_unique": 20,
+    "front_side": 18,
+    "back_side": 2,
+    "component_refs": [
+      "D1",
+      "D2",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "H6",
+      "J1",
+      "J2",
+      "J3",
+      "J4",
+      "J5",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R7",
+      "R8",
+      "SW2"
+    ],
+    "has_x2_data": true,
+    "pads_per_component": {
+      "D1": 2,
+      "D2": 2,
+      "H1": 1,
+      "H2": 1,
+      "H3": 1,
+      "H4": 1,
+      "H5": 1,
+      "H6": 1,
+      "J1": 19,
+      "J2": 19,
+      "J3": 4,
+      "J4": 2,
+      "J5": 3,
+      "R1": 2,
+      "R2": 2,
+      "R3": 2,
+      "R4": 2,
+      "R7": 2,
+      "R8": 2,
+      "SW2": 4
+    },
+    "total_pads": 73
+  },
+  "net_analysis": {
+    "total_unique": 39,
+    "named_nets": 11,
+    "unnamed_nets": 28,
+    "power_nets": [],
+    "signal_nets": [
+      "/BOOT_IO0",
+      "/GND",
+      "/MODE_IO26",
+      "/OLED_SCL",
+      "/OLED_SDA",
+      "/PWR_LED_A",
+      "/RESET_EN",
+      "/STATUS_IO27",
+      "/STATUS_LED_A",
+      "/USER_IO25",
+      "/V3V3"
+    ],
+    "total_pins": 65
+  },
+  "gerbers": [
+    {
+      "filename": "carrier_doorsteek-B_Cu.gbl",
+      "layer_type": "B.Cu",
+      "units": "mm",
+      "aperture_count": 6,
+      "flash_count": 67,
+      "draw_count": 4503,
+      "region_count": 4,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.6",
+        "CreationDate": "2026-12-01T14:20:16+01:00",
+        "ProjectId": "carrier_doorsteek,63617272-6965-4725-9f64-6f6f72737465,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L2,Bot",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "ComponentPad": 3,
+          "SMDPad": 1,
+          "ViaPad": 1,
+          "Conductor": 1
+        },
+        "by_function_flashes": {
+          "ComponentPad": 51,
+          "SMDPad": 4,
+          "ViaPad": 12,
+          "Conductor": 0
+        },
+        "conductor_widths_mm": [
+          0.25
+        ],
+        "min_feature_mm": 0.25
+      },
+      "x2_component_count": 8,
+      "x2_net_count": 37,
+      "x2_pin_count": 53
+    },
+    {
+      "filename": "carrier_doorsteek-B_Mask.gbs",
+      "layer_type": "B.Mask",
+      "units": "mm",
+      "aperture_count": 5,
+      "flash_count": 61,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.6",
+        "CreationDate": "2026-12-01T14:20:16+01:00",
+        "ProjectId": "carrier_doorsteek,63617272-6965-4725-9f64-6f6f72737465,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Soldermask,Bot",
+        "FilePolarity": "Negative"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.5
+      },
+      "x2_component_count": 14,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "carrier_doorsteek-B_Paste.gbp",
+      "layer_type": "B.Paste",
+      "units": "mm",
+      "aperture_count": 1,
+      "flash_count": 4,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.6",
+        "CreationDate": "2026-12-01T14:20:16+01:00",
+        "ProjectId": "carrier_doorsteek,63617272-6965-4725-9f64-6f6f72737465,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Paste,Bot",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.5
+      },
+      "x2_component_count": 2,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "carrier_doorsteek-B_Silkscreen.gbo",
+      "layer_type": "B.SilkS",
+      "units": "mm",
+      "aperture_count": 3,
+      "flash_count": 0,
+      "draw_count": 1352,
+      "region_count": 11,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.6",
+        "CreationDate": "2026-12-01T14:20:16+01:00",
+        "ProjectId": "carrier_doorsteek,63617272-6965-4725-9f64-6f6f72737465,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Legend,Bot",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.15
+      },
+      "x2_component_count": 2,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "carrier_doorsteek-Edge_Cuts.gm1",
+      "layer_type": "Edge.Cuts",
+      "units": "mm",
+      "aperture_count": 1,
+      "flash_count": 0,
+      "draw_count": 4,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.6",
+        "CreationDate": "2026-12-01T14:20:16+01:00",
+        "ProjectId": "carrier_doorsteek,63617272-6965-4725-9f64-6f6f72737465,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Profile,NP"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "Profile": 1
+        },
+        "by_function_flashes": {
+          "Profile": 0
+        },
+        "min_feature_mm": 0.05
+      }
+    },
+    {
+      "filename": "carrier_doorsteek-F_Cu.gtl",
+      "layer_type": "F.Cu",
+      "units": "mm",
+      "aperture_count": 7,
+      "flash_count": 75,
+      "draw_count": 4337,
+      "region_count": 2,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.6",
+        "CreationDate": "2026-12-01T14:20:16+01:00",
+        "ProjectId": "carrier_doorsteek,63617272-6965-4725-9f64-6f6f72737465,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L1,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "SMDPad": 2,
+          "ComponentPad": 3,
+          "ViaPad": 1,
+          "Conductor": 1
+        },
+        "by_function_flashes": {
+          "SMDPad": 12,
+          "ComponentPad": 51,
+          "ViaPad": 12,
+          "Conductor": 0
+        },
+        "conductor_widths_mm": [
+          0.25
+        ],
+        "min_feature_mm": 0.25
+      },
+      "x2_component_count": 12,
+      "x2_net_count": 39,
+      "x2_pin_count": 61
+    },
+    {
+      "filename": "carrier_doorsteek-F_Mask.gts",
+      "layer_type": "F.Mask",
+      "units": "mm",
+      "aperture_count": 6,
+      "flash_count": 69,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.6",
+        "CreationDate": "2026-12-01T14:20:16+01:00",
+        "ProjectId": "carrier_doorsteek,63617272-6965-4725-9f64-6f6f72737465,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Soldermask,Top",
+        "FilePolarity": "Negative"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.5
+      },
+      "x2_component_count": 18,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "carrier_doorsteek-F_Paste.gtp",
+      "layer_type": "F.Paste",
+      "units": "mm",
+      "aperture_count": 2,
+      "flash_count": 12,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.6",
+        "CreationDate": "2026-12-01T14:20:16+01:00",
+        "ProjectId": "carrier_doorsteek,63617272-6965-4725-9f64-6f6f72737465,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Paste,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.5
+      },
+      "x2_component_count": 6,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "carrier_doorsteek-F_Silkscreen.gto",
+      "layer_type": "F.SilkS",
+      "units": "mm",
+      "aperture_count": 2,
+      "flash_count": 0,
+      "draw_count": 1055,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.6",
+        "CreationDate": "2026-12-01T14:20:16+01:00",
+        "ProjectId": "carrier_doorsteek,63617272-6965-4725-9f64-6f6f72737465,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Legend,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.15
+      },
+      "x2_component_count": 10,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    }
+  ],
+  "drills": [
+    {
+      "filename": "carrier_doorsteek-NPTH.drl",
+      "type": "NPTH",
+      "units": "mm",
+      "hole_count": 6,
+      "tools": {
+        "T1": {
+          "diameter_mm": 2.2,
+          "hole_count": 6,
+          "aper_function": "NonPlated,NPTH,ComponentDrill"
+        }
+      },
+      "layer_span": [
+        1,
+        2
+      ],
+      "x2_attributes": {
+        "CreationDate": "2026-12-01T14:20:09+01:00",
+        "GenerationSoftware": "Kicad,Pcbnew,10.0.6",
+        "FileFunction": "NonPlated,1,2,NPTH"
+      }
+    },
+    {
+      "filename": "carrier_doorsteek-PTH.drl",
+      "type": "PTH",
+      "units": "mm",
+      "hole_count": 63,
+      "tools": {
+        "T1": {
+          "diameter_mm": 0.3,
+          "hole_count": 12,
+          "aper_function": "Plated,PTH,ViaDrill"
+        },
+        "T2": {
+          "diameter_mm": 1.0,
+          "hole_count": 13,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T3": {
+          "diameter_mm": 1.17,
+          "hole_count": 38,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        }
+      },
+      "layer_span": [
+        1,
+        2
+      ],
+      "x2_attributes": {
+        "CreationDate": "2026-12-01T14:20:09+01:00",
+        "GenerationSoftware": "Kicad,Pcbnew,10.0.6",
+        "FileFunction": "Plated,1,2,PTH"
+      }
+    }
+  ],
+  "drill_tools": {
+    "2.2mm": {
+      "diameter_mm": 2.2,
+      "count": 6,
+      "type": "NPTH"
+    },
+    "0.3mm": {
+      "diameter_mm": 0.3,
+      "count": 12,
+      "type": "PTH"
+    },
+    "1.0mm": {
+      "diameter_mm": 1.0,
+      "count": 13,
+      "type": "PTH"
+    },
+    "1.17mm": {
+      "diameter_mm": 1.17,
+      "count": 38,
+      "type": "PTH"
+    }
+  },
+  "job_file": {
+    "generator": "Pcbnew 10.0.6",
+    "vendor": "KiCad",
+    "creation_date": "2026-12-01T14:20:16+01:00",
+    "board_width_mm": 48.35,
+    "board_height_mm": 61.25,
+    "layer_count": 2,
+    "board_thickness_mm": 1.6,
+    "finish": "None",
+    "project_name": "carrier_doorsteek",
+    "design_rules": [
+      {
+        "layers": "Outer",
+        "PadToPad": 0.2,
+        "PadToTrack": 0.2,
+        "TrackToTrack": 0.2,
+        "MinLineWidth": 0.25,
+        "TrackToRegion": 0.25,
+        "RegionToRegion": 0.25
+      }
+    ],
+    "expected_files": [
+      {
+        "path": "carrier_doorsteek-F_Cu.gtl",
+        "function": "Copper,L1,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "carrier_doorsteek-B_Cu.gbl",
+        "function": "Copper,L2,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "carrier_doorsteek-F_Paste.gtp",
+        "function": "SolderPaste,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "carrier_doorsteek-B_Paste.gbp",
+        "function": "SolderPaste,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "carrier_doorsteek-F_Silkscreen.gto",
+        "function": "Legend,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "carrier_doorsteek-B_Silkscreen.gbo",
+        "function": "Legend,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "carrier_doorsteek-F_Mask.gts",
+        "function": "SolderMask,Top",
+        "polarity": "Negative"
+      },
+      {
+        "path": "carrier_doorsteek-B_Mask.gbs",
+        "function": "SolderMask,Bot",
+        "polarity": "Negative"
+      },
+      {
+        "path": "carrier_doorsteek-Edge_Cuts.gm1",
+        "function": "Profile",
+        "polarity": "Positive"
+      }
+    ],
+    "stackup": [
+      {
+        "type": "Legend",
+        "name": "Top Silk Screen"
+      },
+      {
+        "type": "SolderPaste",
+        "name": "Top Solder Paste"
+      },
+      {
+        "type": "SolderMask",
+        "name": "Top Solder Mask",
+        "thickness_mm": 0.01
+      },
+      {
+        "type": "Copper",
+        "name": "F.Cu",
+        "thickness_mm": 0.035
+      },
+      {
+        "type": "Dielectric",
+        "name": "F.Cu/B.Cu",
+        "thickness_mm": 1.51,
+        "material": "FR4"
+      },
+      {
+        "type": "Copper",
+        "name": "B.Cu",
+        "thickness_mm": 0.035
+      },
+      {
+        "type": "SolderMask",
+        "name": "Bottom Solder Mask",
+        "thickness_mm": 0.01
+      },
+      {
+        "type": "SolderPaste",
+        "name": "Bottom Solder Paste"
+      },
+      {
+        "type": "Legend",
+        "name": "Bottom Silk Screen"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "detector": "analyze_gerbers",
+      "rule_id": "GR-004",
+      "category": "gerber_completeness",
+      "severity": "warning",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "summary": "B paste layer: 4 flashes vs 67 copper (6%)",
+      "description": "B-side paste layer has significantly fewer flashes (4) than copper layer (67). This may indicate missing solder paste apertures.",
+      "components": [],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+      "report_context": {
+        "section": "Gerber Completeness",
+        "impact": "Assembly solder joint quality",
+        "standard_ref": ""
+      },
+      "stages": [
+        "pre_fab"
+      ],
+      "finding_id": "gerber:GR-004:8d6154c7a905"
+    },
+    {
+      "detector": "analyze_gerbers",
+      "rule_id": "GR-004",
+      "category": "gerber_completeness",
+      "severity": "warning",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "summary": "F paste layer: 12 flashes vs 75 copper (16%)",
+      "description": "F-side paste layer has significantly fewer flashes (12) than copper layer (75). This may indicate missing solder paste apertures.",
+      "components": [],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+      "report_context": {
+        "section": "Gerber Completeness",
+        "impact": "Assembly solder joint quality",
+        "standard_ref": ""
+      },
+      "stages": [
+        "pre_fab"
+      ],
+      "finding_id": "gerber:GR-004:b242021d4c39"
+    }
+  ],
+  "assessments": [],
+  "summary": {
+    "total_findings": 2,
+    "by_severity": {
+      "error": 0,
+      "warning": 2,
+      "info": 0
+    }
+  },
+  "trust_summary": {
+    "total_findings": 2,
+    "trust_level": "low",
+    "by_confidence": {
+      "deterministic": 0,
+      "heuristic": 2,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 2,
+      "heuristic_rule": 0,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": 0.0
+  },
+  "connectivity": [
+    {
+      "ref": "D1",
+      "pin": "1",
+      "pin_name": "",
+      "net": "/GND"
+    },
+    {
+      "ref": "D1",
+      "pin": "2",
+      "pin_name": "",
+      "net": "/PWR_LED_A"
+    },
+    {
+      "ref": "D2",
+      "pin": "1",
+      "pin_name": "",
+      "net": "/GND"
+    },
+    {
+      "ref": "D2",
+      "pin": "2",
+      "pin_name": "",
+      "net": "/STATUS_LED_A"
+    },
+    {
+      "ref": "J1",
+      "pin": "1",
+      "pin_name": "",
+      "net": "/V3V3"
+    },
+    {
+      "ref": "J1",
+      "pin": "10",
+      "pin_name": "",
+      "net": "/MODE_IO26"
+    },
+    {
+      "ref": "J1",
+      "pin": "11",
+      "pin_name": "",
+      "net": "/STATUS_IO27"
+    },
+    {
+      "ref": "J1",
+      "pin": "12",
+      "pin_name": "",
+      "net": "unconnected-(J1-Pin_12-Pad12)"
+    },
+    {
+      "ref": "J1",
+      "pin": "13",
+      "pin_name": "",
+      "net": "unconnected-(J1-Pin_13-Pad13)"
+    },
+    {
+      "ref": "J1",
+      "pin": "14",
+      "pin_name": "",
+      "net": "/GND"
+    },
+    {
+      "ref": "J1",
+      "pin": "15",
+      "pin_name": "",
+      "net": "unconnected-(J1-Pin_15-Pad15)"
+    },
+    {
+      "ref": "J1",
+      "pin": "16",
+      "pin_name": "",
+      "net": "unconnected-(J1-Pin_16-Pad16)"
+    },
+    {
+      "ref": "J1",
+      "pin": "17",
+      "pin_name": "",
+      "net": "unconnected-(J1-Pin_17-Pad17)"
+    },
+    {
+      "ref": "J1",
+      "pin": "18",
+      "pin_name": "",
+      "net": "unconnected-(J1-Pin_18-Pad18)"
+    },
+    {
+      "ref": "J1",
+      "pin": "19",
+      "pin_name": "",
+      "net": "unconnected-(J1-Pin_19-Pad19)"
+    },
+    {
+      "ref": "J1",
+      "pin": "2",
+      "pin_name": "",
+      "net": "/RESET_EN"
+    },
+    {
+      "ref": "J1",
+      "pin": "3",
+      "pin_name": "",
+      "net": "unconnected-(J1-Pin_3-Pad3)"
+    },
+    {
+      "ref": "J1",
+      "pin": "4",
+      "pin_name": "",
+      "net": "unconnected-(J1-Pin_4-Pad4)"
+    },
+    {
+      "ref": "J1",
+      "pin": "5",
+      "pin_name": "",
+      "net": "unconnected-(J1-Pin_5-Pad5)"
+    },
+    {
+      "ref": "J1",
+      "pin": "6",
+      "pin_name": "",
+      "net": "unconnected-(J1-Pin_6-Pad6)"
+    },
+    {
+      "ref": "J1",
+      "pin": "7",
+      "pin_name": "",
+      "net": "unconnected-(J1-Pin_7-Pad7)"
+    },
+    {
+      "ref": "J1",
+      "pin": "8",
+      "pin_name": "",
+      "net": "unconnected-(J1-Pin_8-Pad8)"
+    },
+    {
+      "ref": "J1",
+      "pin": "9",
+      "pin_name": "",
+      "net": "/USER_IO25"
+    },
+    {
+      "ref": "J2",
+      "pin": "1",
+      "pin_name": "",
+      "net": "/GND"
+    },
+    {
+      "ref": "J2",
+      "pin": "10",
+      "pin_name": "",
+      "net": "unconnected-(J2-Pin_10-Pad10)"
+    },
+    {
+      "ref": "J2",
+      "pin": "11",
+      "pin_name": "",
+      "net": "unconnected-(J2-Pin_11-Pad11)"
+    },
+    {
+      "ref": "J2",
+      "pin": "12",
+      "pin_name": "",
+      "net": "unconnected-(J2-Pin_12-Pad12)"
+    },
+    {
+      "ref": "J2",
+      "pin": "13",
+      "pin_name": "",
+      "net": "unconnected-(J2-Pin_13-Pad13)"
+    },
+    {
+      "ref": "J2",
+      "pin": "14",
+      "pin_name": "",
+      "net": "/BOOT_IO0"
+    },
+    {
+      "ref": "J2",
+      "pin": "15",
+      "pin_name": "",
+      "net": "unconnected-(J2-Pin_15-Pad15)"
+    },
+    {
+      "ref": "J2",
+      "pin": "16",
+      "pin_name": "",
+      "net": "unconnected-(J2-Pin_16-Pad16)"
+    },
+    {
+      "ref": "J2",
+      "pin": "17",
+      "pin_name": "",
+      "net": "unconnected-(J2-Pin_17-Pad17)"
+    },
+    {
+      "ref": "J2",
+      "pin": "18",
+      "pin_name": "",
+      "net": "unconnected-(J2-Pin_18-Pad18)"
+    },
+    {
+      "ref": "J2",
+      "pin": "19",
+      "pin_name": "",
+      "net": "unconnected-(J2-Pin_19-Pad19)"
+    },
+    {
+      "ref": "J2",
+      "pin": "2",
+      "pin_name": "",
+      "net": "unconnected-(J2-Pin_2-Pad2)"
+    },
+    {
+      "ref": "J2",
+      "pin": "3",
+      "pin_name": "",
+      "net": "/OLED_SCL"
+    },
+    {
+      "ref": "J2",
+      "pin": "4",
+      "pin_name": "",
+      "net": "unconnected-(J2-Pin_4-Pad4)"
+    },
+    {
+      "ref": "J2",
+      "pin": "5",
+      "pin_name": "",
+      "net": "unconnected-(J2-Pin_5-Pad5)"
+    },
+    {
+      "ref": "J2",
+      "pin": "6",
+      "pin_name": "",
+      "net": "/OLED_SDA"
+    },
+    {
+      "ref": "J2",
+      "pin": "7",
+      "pin_name": "",
+      "net": "unconnected-(J2-Pin_7-Pad7)"
+    },
+    {
+      "ref": "J2",
+      "pin": "8",
+      "pin_name": "",
+      "net": "unconnected-(J2-Pin_8-Pad8)"
+    },
+    {
+      "ref": "J2",
+      "pin": "9",
+      "pin_name": "",
+      "net": "unconnected-(J2-Pin_9-Pad9)"
+    },
+    {
+      "ref": "J3",
+      "pin": "1",
+      "pin_name": "",
+      "net": "/V3V3"
+    },
+    {
+      "ref": "J3",
+      "pin": "2",
+      "pin_name": "",
+      "net": "/GND"
+    },
+    {
+      "ref": "J3",
+      "pin": "3",
+      "pin_name": "",
+      "net": "/OLED_SCL"
+    },
+    {
+      "ref": "J3",
+      "pin": "4",
+      "pin_name": "",
+      "net": "/OLED_SDA"
+    },
+    {
+      "ref": "J4",
+      "pin": "1",
+      "pin_name": "",
+      "net": "/GND"
+    },
+    {
+      "ref": "J4",
+      "pin": "2",
+      "pin_name": "",
+      "net": "/MODE_IO26"
+    },
+    {
+      "ref": "J5",
+      "pin": "1",
+      "pin_name": "",
+      "net": "/GND"
+    },
+    {
+      "ref": "J5",
+      "pin": "2",
+      "pin_name": "",
+      "net": "/RESET_EN"
+    },
+    {
+      "ref": "J5",
+      "pin": "3",
+      "pin_name": "",
+      "net": "/BOOT_IO0"
+    },
+    {
+      "ref": "R1",
+      "pin": "1",
+      "pin_name": "",
+      "net": "/V3V3"
+    },
+    {
+      "ref": "R1",
+      "pin": "2",
+      "pin_name": "",
+      "net": "/PWR_LED_A"
+    },
+    {
+      "ref": "R2",
+      "pin": "1",
+      "pin_name": "",
+      "net": "/STATUS_IO27"
+    },
+    {
+      "ref": "R2",
+      "pin": "2",
+      "pin_name": "",
+      "net": "/STATUS_LED_A"
+    },
+    {
+      "ref": "R3",
+      "pin": "1",
+      "pin_name": "",
+      "net": "/V3V3"
+    },
+    {
+      "ref": "R3",
+      "pin": "2",
+      "pin_name": "",
+      "net": "/OLED_SCL"
+    },
+    {
+      "ref": "R4",
+      "pin": "1",
+      "pin_name": "",
+      "net": "/V3V3"
+    },
+    {
+      "ref": "R4",
+      "pin": "2",
+      "pin_name": "",
+      "net": "/OLED_SDA"
+    },
+    {
+      "ref": "R7",
+      "pin": "1",
+      "pin_name": "",
+      "net": "/V3V3"
+    },
+    {
+      "ref": "R7",
+      "pin": "2",
+      "pin_name": "",
+      "net": "/USER_IO25"
+    },
+    {
+      "ref": "R8",
+      "pin": "1",
+      "pin_name": "",
+      "net": "/V3V3"
+    },
+    {
+      "ref": "R8",
+      "pin": "2",
+      "pin_name": "",
+      "net": "/MODE_IO26"
+    },
+    {
+      "ref": "SW2",
+      "pin": "1",
+      "pin_name": "",
+      "net": "/USER_IO25"
+    },
+    {
+      "ref": "SW2",
+      "pin": "2",
+      "pin_name": "",
+      "net": "/GND"
+    }
+  ],
+  "inputs": {
+    "source_files": [
+      "controle/gerber-doorsteek/carrier_doorsteek-B_Cu.gbl",
+      "controle/gerber-doorsteek/carrier_doorsteek-B_Mask.gbs",
+      "controle/gerber-doorsteek/carrier_doorsteek-B_Paste.gbp",
+      "controle/gerber-doorsteek/carrier_doorsteek-B_Silkscreen.gbo",
+      "controle/gerber-doorsteek/carrier_doorsteek-Edge_Cuts.gm1",
+      "controle/gerber-doorsteek/carrier_doorsteek-F_Cu.gtl",
+      "controle/gerber-doorsteek/carrier_doorsteek-F_Mask.gts",
+      "controle/gerber-doorsteek/carrier_doorsteek-F_Paste.gtp",
+      "controle/gerber-doorsteek/carrier_doorsteek-F_Silkscreen.gto",
+      "controle/gerber-doorsteek/carrier_doorsteek-NPTH.drl",
+      "controle/gerber-doorsteek/carrier_doorsteek-PTH.drl",
+      "controle/gerber-doorsteek/carrier_doorsteek-job.gbrjob"
+    ],
+    "source_hashes": {
+      "controle/gerber-doorsteek/carrier_doorsteek-B_Cu.gbl": "32d7626a4c7e3bc3ec980ed80c8cf1c1a4deba7f0d0eab6b45f6a83f3a64c263",
+      "controle/gerber-doorsteek/carrier_doorsteek-B_Mask.gbs": "5a28e328b4d3a901b7c357eac79726ae1f33eb924f4280c0c1419e61b282bd50",
+      "controle/gerber-doorsteek/carrier_doorsteek-B_Paste.gbp": "1a9526a0330fbb5acf1f96f97c7e7df0e3c8d216a2d278a1034c1de10af4dfc3",
+      "controle/gerber-doorsteek/carrier_doorsteek-B_Silkscreen.gbo": "b65b8d491520b04cf961c41ae439bf46a5fc4db79d669f7bd57df9417818d880",
+      "controle/gerber-doorsteek/carrier_doorsteek-Edge_Cuts.gm1": "22585a6bf5c35f0f0568cb4de1fe6915c60156f440d912a5e90a96b1406a3e79",
+      "controle/gerber-doorsteek/carrier_doorsteek-F_Cu.gtl": "b6ef54918edd2b6d527dab9c0dfccc2b7c545b8c77db3c6ad98f90548126b65a",
+      "controle/gerber-doorsteek/carrier_doorsteek-F_Mask.gts": "0e9a6193b3b3d3b336169b089055e26d7d09ebb31af14569b07cd35b8d3bac4c",
+      "controle/gerber-doorsteek/carrier_doorsteek-F_Paste.gtp": "bc1320601aff268de3c27a054a8c87cfaa324f1d23738b1b4ce57f44f5561ea7",
+      "controle/gerber-doorsteek/carrier_doorsteek-F_Silkscreen.gto": "a8104714e07fd680d298dcf8e92a5ccb73c672a2266758f4589d113cde1d05f2",
+      "controle/gerber-doorsteek/carrier_doorsteek-NPTH.drl": "3b7884e6e8ec941b896086c8ca9ca937e6905624433fbcfe70e40e08468c741d",
+      "controle/gerber-doorsteek/carrier_doorsteek-PTH.drl": "eefac8389f3aea9c26895a9fbdc4e37688526cd904e02906f61fc68a45f3e65f",
+      "controle/gerber-doorsteek/carrier_doorsteek-job.gbrjob": "71872b57f708e55de3a9a1fc35341b44ed329d89e180ad90fe5fe6298ac9bec6"
+    },
+    "run_id": "20261201T132301Z-ac7375",
+    "config_hash": null,
+    "upstream_artifacts": {}
+  },
+  "compat": {
+    "minimum_consumer_version": "1.4.0",
+    "deprecated_fields": [],
+    "experimental_fields": []
+  },
+  "diagnostics": [],
+  "audience_summary": {
+    "designer": {
+      "total_findings": 2,
+      "by_severity": {
+        "error": 0,
+        "warning": 2,
+        "info": 0
+      },
+      "by_category": {
+        "gerber_completeness": 2
+      },
+      "top_issues": [
+        {
+          "detector": "analyze_gerbers",
+          "rule_id": "GR-004",
+          "category": "gerber_completeness",
+          "severity": "warning",
+          "confidence": "heuristic",
+          "evidence_source": "topology",
+          "summary": "B paste layer: 4 flashes vs 67 copper (6%)",
+          "description": "B-side paste layer has significantly fewer flashes (4) than copper layer (67). This may indicate missing solder paste apertures.",
+          "components": [],
+          "nets": [],
+          "pins": [],
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "report_context": {
+            "section": "Gerber Completeness",
+            "impact": "Assembly solder joint quality",
+            "standard_ref": ""
+          },
+          "stages": [
+            "pre_fab"
+          ],
+          "finding_id": "gerber:GR-004:8d6154c7a905"
+        },
+        {
+          "detector": "analyze_gerbers",
+          "rule_id": "GR-004",
+          "category": "gerber_completeness",
+          "severity": "warning",
+          "confidence": "heuristic",
+          "evidence_source": "topology",
+          "summary": "F paste layer: 12 flashes vs 75 copper (16%)",
+          "description": "F-side paste layer has significantly fewer flashes (12) than copper layer (75). This may indicate missing solder paste apertures.",
+          "components": [],
+          "nets": [],
+          "pins": [],
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "report_context": {
+            "section": "Gerber Completeness",
+            "impact": "Assembly solder joint quality",
+            "standard_ref": ""
+          },
+          "stages": [
+            "pre_fab"
+          ],
+          "finding_id": "gerber:GR-004:b242021d4c39"
+        }
+      ]
+    },
+    "reviewer": {
+      "total_findings": 2,
+      "by_category": {
+        "gerber_completeness": 2
+      },
+      "top_issues": [
+        {
+          "rule_id": "GR-004",
+          "severity": "warning",
+          "summary": "B paste layer: 4 flashes vs 67 copper (6%)",
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "category": "gerber_completeness"
+        },
+        {
+          "rule_id": "GR-004",
+          "severity": "warning",
+          "summary": "F paste layer: 12 flashes vs 75 copper (16%)",
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "category": "gerber_completeness"
+        }
+      ]
+    },
+    "manager": {
+      "risk_level": "low",
+      "blocker_count": 0,
+      "warning_count": 2,
+      "stage_readiness": {
+        "schematic": "pass",
+        "layout": "pass",
+        "pre_fab": "needs_review",
+        "bring_up": "pass"
+      },
+      "one_liner": "2 warnings across 1 category."
+    }
+  },
+  "capability_mode_ref": {
+    "source": "analysis/capability_mode.json",
+    "run_id": "20261201T132301Z-ac7375"
+  }
+}

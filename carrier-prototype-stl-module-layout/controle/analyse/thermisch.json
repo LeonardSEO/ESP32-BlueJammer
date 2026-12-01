@@ -1,0 +1,81 @@
+{
+  "analyzer_type": "thermal",
+  "schema_version": "1.4.0",
+  "inputs": {
+    "source_files": [
+      "/tmp/esp32-oled-schema.json",
+      "/tmp/esp32-oled-pcb.json"
+    ],
+    "source_hashes": {
+      "/tmp/esp32-oled-schema.json": "fd934a8a72a098a05d70f62c5eacb9356beb128f61cc3c1b9f8d511f5b428740",
+      "/tmp/esp32-oled-pcb.json": "85a7b9683744a855563be953b9d778e2ec63a5e789f72b25423ad0d63851c50e"
+    },
+    "run_id": "20261201T114154Z-8b0d99",
+    "config_hash": null,
+    "upstream_artifacts": {
+      "schematic": {
+        "path": "/tmp/esp32-oled-schema.json",
+        "sha256": "fd934a8a72a098a05d70f62c5eacb9356beb128f61cc3c1b9f8d511f5b428740",
+        "schema_version": "1.4.0",
+        "run_id": "20261201T114154Z-8b0d99"
+      },
+      "pcb": {
+        "path": "/tmp/esp32-oled-pcb.json",
+        "sha256": "85a7b9683744a855563be953b9d778e2ec63a5e789f72b25423ad0d63851c50e",
+        "schema_version": "1.4.0",
+        "run_id": "20261201T114154Z-8b0d99"
+      }
+    }
+  },
+  "compat": {
+    "minimum_consumer_version": "1.4.0",
+    "deprecated_fields": [],
+    "experimental_fields": []
+  },
+  "diagnostics": [],
+  "summary": {
+    "total_findings": 0,
+    "components_assessed": 0,
+    "components_skipped": 0,
+    "active": 0,
+    "suppressed": 0,
+    "by_severity": {
+      "error": 0,
+      "warning": 0,
+      "info": 0
+    },
+    "thermal_score": null,
+    "skipped_reason": "No components had quantifiable power dissipation data (missing MPNs or no datasheet extraction cache)",
+    "total_board_dissipation_w": 0,
+    "components_analyzed": 0,
+    "components_above_85c": 0,
+    "components_above_tjmax": 0,
+    "ambient_c": 25.0
+  },
+  "findings": [],
+  "assessments": [],
+  "elapsed_s": 0.0,
+  "trust_summary": {
+    "total_findings": 0,
+    "trust_level": "high",
+    "by_confidence": {
+      "deterministic": 0,
+      "heuristic": 0,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 0,
+      "heuristic_rule": 0,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": null
+  },
+  "capability_mode_ref": {
+    "source": "analysis/capability_mode.json",
+    "run_id": "20261201T114154Z-8b0d99"
+  }
+}

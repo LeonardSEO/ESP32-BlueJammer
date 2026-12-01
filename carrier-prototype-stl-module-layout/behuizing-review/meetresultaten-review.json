@@ -1,0 +1,143 @@
+{
+  "closure_depth_mm": 23.96,
+  "metrics": {
+    "shell_intersection_mm3": 0.0017894771758554158,
+    "original_shell_intersection_mm3": 0.0017894771756351475,
+    "bare_board_vs_top_mm3": 0.0,
+    "bare_board_vs_bottom_mm3": 0.0,
+    "example_usb_envelope_vs_top_mm3": 0.0,
+    "example_usb_envelope_vs_bottom_mm3": 0.0,
+    "coax_-1_guard_vs_top_mm3": 0.0,
+    "coax_-1_guard_vs_bottom_mm3": 0.0,
+    "coax_1_guard_vs_top_mm3": 0.0,
+    "coax_1_guard_vs_bottom_mm3": 0.0,
+    "pilot_0_1_obstruction_mm3": 0.0,
+    "oled_head_1_vs_bottom_mm3": 0.0,
+    "head_0_1_vs_board_mm3": 0.0,
+    "pilot_0_2_obstruction_mm3": 0.0,
+    "oled_head_2_vs_bottom_mm3": 0.0,
+    "head_0_2_vs_board_mm3": 0.0,
+    "pilot_0_3_obstruction_mm3": 0.0,
+    "oled_head_3_vs_bottom_mm3": 0.0,
+    "head_0_3_vs_board_mm3": 0.0,
+    "pilot_0_4_obstruction_mm3": 0.0,
+    "oled_head_4_vs_bottom_mm3": 0.0,
+    "head_0_4_vs_board_mm3": 0.0,
+    "pilot_1_1_obstruction_mm3": 0.0,
+    "pcb_head_1_vs_top_mm3": 0.0,
+    "head_1_1_vs_board_mm3": -2.1819568721270777e-17,
+    "pilot_1_2_obstruction_mm3": 0.0,
+    "pcb_head_2_vs_top_mm3": 0.0,
+    "head_1_2_vs_board_mm3": 6.884683795282953e-16,
+    "pilot_1_3_obstruction_mm3": 0.0,
+    "pcb_head_3_vs_top_mm3": 0.0,
+    "head_1_3_vs_board_mm3": 1.569200664938006e-17,
+    "pilot_1_4_obstruction_mm3": 0.0,
+    "pcb_head_4_vs_top_mm3": 0.0,
+    "head_1_4_vs_board_mm3": 2.3288662664988635e-16
+  },
+  "pilot_diameter_mm": 1.6,
+  "operations": [
+    {
+      "name": "OLED-steun 1 3.2 mm",
+      "mode": "normal_part",
+      "intersection_mm3": 4.0098,
+      "volume_delta_mm3": 20.0488
+    },
+    {
+      "name": "OLED-steun 2 3.2 mm",
+      "mode": "normal_part",
+      "intersection_mm3": 4.0098,
+      "volume_delta_mm3": 20.0488
+    },
+    {
+      "name": "OLED-steun 3 3.2 mm",
+      "mode": "normal_part",
+      "intersection_mm3": 4.0098,
+      "volume_delta_mm3": 20.0488
+    },
+    {
+      "name": "OLED-steun 4 3.2 mm",
+      "mode": "normal_part",
+      "intersection_mm3": 4.0098,
+      "volume_delta_mm3": 20.0488
+    },
+    {
+      "name": "USB-C 14 x 10 mm VOORLOPIG",
+      "mode": "negative_part",
+      "intersection_mm3": 164.431,
+      "volume_delta_mm3": -164.431
+    },
+    {
+      "name": "Boven coax -1 7.5 mm",
+      "mode": "negative_part",
+      "intersection_mm3": 20.0073,
+      "volume_delta_mm3": -20.0073
+    },
+    {
+      "name": "Boven coax +1 7.5 mm",
+      "mode": "negative_part",
+      "intersection_mm3": 20.2046,
+      "volume_delta_mm3": -20.2046
+    },
+    {
+      "name": "Printsteun 1 4.8 mm",
+      "mode": "normal_part",
+      "intersection_mm3": 8.3002,
+      "volume_delta_mm3": 85.5283
+    },
+    {
+      "name": "Printsteun 2 4.8 mm",
+      "mode": "normal_part",
+      "intersection_mm3": 8.3002,
+      "volume_delta_mm3": 85.5283
+    },
+    {
+      "name": "Printsteun 3 4.8 mm",
+      "mode": "normal_part",
+      "intersection_mm3": 8.6807,
+      "volume_delta_mm3": 85.1478
+    },
+    {
+      "name": "Printsteun 4 4.8 mm",
+      "mode": "normal_part",
+      "intersection_mm3": 8.6783,
+      "volume_delta_mm3": 85.1502
+    },
+    {
+      "name": "Onder coax -1 7.5 mm",
+      "mode": "negative_part",
+      "intersection_mm3": 0.4434,
+      "volume_delta_mm3": -0.4434
+    },
+    {
+      "name": "Onder coax +1 7.5 mm",
+      "mode": "negative_part",
+      "intersection_mm3": 0.4434,
+      "volume_delta_mm3": -0.4434
+    },
+    {
+      "name": "Vepando logo gravure 0.4 mm raster",
+      "mode": "negative_part",
+      "intersection_mm3": 19.459,
+      "volume_delta_mm3": -19.459
+    },
+    {
+      "name": "Leonard van Hemert gravure 0.4 mm raster",
+      "mode": "negative_part",
+      "intersection_mm3": 5.161,
+      "volume_delta_mm3": -5.161
+    }
+  ],
+  "printer_model_from_saved_workbasis": "Bambu Lab A1",
+  "nozzle_mm": [
+    "0.2"
+  ],
+  "source_3mf_sha256": "415c30d27d1dbc8e346a56a008a5b949193dac7082386198f6215feed9bbf68f",
+  "source_settings_3mf_sha256": "55b9ecc610e97e6970b5b30b93cc9e41377aada9b0d97e1cba7c4b08bd69bffc",
+  "outputs": {
+    "Vepando-DIY-Bambu-REVIEW.3mf": "81e4e2ab80d9df9ba72479622517627b1fb11b23f05ac5b4b4db22f38733db28",
+    "Vepando-DIY-boven-REVIEW.stl": "d1249032b8498356830ad137623e5d30f68eb335d6523ef51fedaadeb0b0c4ff",
+    "Vepando-DIY-onder-REVIEW.stl": "cf9a8be056b6d9b2159ad75bc25cca278d6cb9d10132a4cee36061c7179ddb8e"
+  }
+}

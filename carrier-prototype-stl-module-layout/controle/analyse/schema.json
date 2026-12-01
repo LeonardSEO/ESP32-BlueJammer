@@ -1,0 +1,6002 @@
+{
+  "analyzer_type": "schematic",
+  "schema_version": "1.4.0",
+  "summary": {
+    "total_findings": 13,
+    "by_severity": {
+      "error": 0,
+      "warning": 3,
+      "info": 10
+    }
+  },
+  "trust_summary": {
+    "total_findings": 13,
+    "trust_level": "high",
+    "by_confidence": {
+      "deterministic": 12,
+      "heuristic": 1,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 11,
+      "heuristic_rule": 0,
+      "symbol_footprint": 0,
+      "bom": 2,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": 76.9,
+    "bom_coverage": {
+      "total_components": 14,
+      "with_mpn": 8,
+      "with_datasheet": 8,
+      "mpn_pct": 57.1,
+      "datasheet_pct": 57.1
+    }
+  },
+  "kicad_version": "10.0",
+  "file_version": "20260306",
+  "title_block": {
+    "title": "ESP32 enclosure carrier - DESIGN DRAFT",
+    "rev": "0.2",
+    "comment_1": "Powerbank USB-C direct to DevKit; review fit before fabrication"
+  },
+  "statistics": {
+    "total_components": 17,
+    "unique_parts": 14,
+    "dnp_parts": 0,
+    "total_nets": 40,
+    "total_wires": 45,
+    "total_no_connects": 29,
+    "component_types": {
+      "switch": 4,
+      "connector": 5,
+      "resistor": 6,
+      "led": 2
+    },
+    "power_rails": [
+      {
+        "name": "GND",
+        "voltage": null
+      },
+      {
+        "name": "PWR_LED_A",
+        "voltage": null
+      },
+      {
+        "name": "V3V3",
+        "voltage": 3.3
+      }
+    ],
+    "missing_mpn": [
+      "J4",
+      "J3",
+      "S1",
+      "J5",
+      "SW3",
+      "SW4"
+    ],
+    "missing_footprint": [
+      "S1",
+      "SW3",
+      "SW4"
+    ]
+  },
+  "findings": [
+    {
+      "ref": "J1",
+      "value": "32U CP2102 USB-C left socket",
+      "total_pins": 19,
+      "ground_pins": 1,
+      "signal_pins": 17,
+      "signal_per_ground": 17.0,
+      "status": "advisory",
+      "detail": "J1: 17 signal pins per ground pin (recommended: \u22643 for EMI control)",
+      "detector": "audit_connector_ground_distribution",
+      "rule_id": "CG-AUD",
+      "category": "connectors",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "Connector J1: 17:1 signal-to-ground ratio",
+      "description": "Connector J1 has 17.0 signal pins per ground pin.",
+      "components": [
+        "J1"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Add more ground pins (target \u22643 signal pins per ground).",
+      "report_context": {
+        "section": "Connector Ground",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "cg_ground_audit",
+        "confidence": "deterministic",
+        "claimed_components": [
+          "J1"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "connector_ground_audit:4e03f8f166ee",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:connector_ground_audit-4e03f8f166ee"
+    },
+    {
+      "ref": "J2",
+      "value": "32U CP2102 USB-C right socket",
+      "total_pins": 19,
+      "ground_pins": 1,
+      "signal_pins": 18,
+      "signal_per_ground": 18.0,
+      "status": "advisory",
+      "detail": "J2: 18 signal pins per ground pin (recommended: \u22643 for EMI control)",
+      "detector": "audit_connector_ground_distribution",
+      "rule_id": "CG-AUD",
+      "category": "connectors",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "Connector J2: 18:1 signal-to-ground ratio",
+      "description": "Connector J2 has 18.0 signal pins per ground pin.",
+      "components": [
+        "J2"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Add more ground pins (target \u22643 signal pins per ground).",
+      "report_context": {
+        "section": "Connector Ground",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "cg_ground_audit",
+        "confidence": "deterministic",
+        "claimed_components": [
+          "J2"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "connector_ground_audit:4a7eaec1e7a7",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:connector_ground_audit-4a7eaec1e7a7"
+    },
+    {
+      "detector": "audit_datasheet_coverage",
+      "rule_id": "DS-002",
+      "severity": "warning",
+      "confidence": "deterministic",
+      "evidence_source": "bom",
+      "category": "verification",
+      "summary": "No datasheets directory found (11/17 parts have MPNs). Sync datasheets before making pin-level claims.",
+      "components": [
+        "D1",
+        "D2",
+        "J1",
+        "J2",
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R7",
+        "R8",
+        "SW2"
+      ],
+      "nets": [],
+      "pins": [],
+      "datasheets_dir": null,
+      "datasheet_file_count": 0,
+      "bom_size": 17,
+      "mpn_coverage_percent": 64.7,
+      "recommendation": "Run datasheet sync via the digikey / mouser / lcsc / element14 skill (which one depends on the user's distributor access and API credentials). A ./datasheets/ directory with PDFs and a manifest.json enables pin-level verification in the next analyzer run.",
+      "report_context": {
+        "section": "Datasheet Coverage",
+        "impact": "Review claims must stay at consistency level until datasheets land.",
+        "standard_ref": ""
+      },
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:DS-002:d1"
+    },
+    {
+      "connector_ref": "J1",
+      "connector_value": "32U CP2102 USB-C left socket",
+      "interface_type": "usb",
+      "risk_level": "high_risk",
+      "signal_nets": [
+        "MODE_IO26",
+        "RESET_EN",
+        "STATUS_IO27",
+        "USER_IO25",
+        "__unnamed_0",
+        "__unnamed_1",
+        "__unnamed_10",
+        "__unnamed_11",
+        "__unnamed_12",
+        "__unnamed_2",
+        "__unnamed_3",
+        "__unnamed_4",
+        "__unnamed_5",
+        "__unnamed_6",
+        "__unnamed_7",
+        "__unnamed_8",
+        "__unnamed_9"
+      ],
+      "protected_nets": [],
+      "unprotected_nets": [
+        "MODE_IO26",
+        "RESET_EN",
+        "STATUS_IO27",
+        "USER_IO25",
+        "__unnamed_0",
+        "__unnamed_1",
+        "__unnamed_10",
+        "__unnamed_11",
+        "__unnamed_12",
+        "__unnamed_2",
+        "__unnamed_3",
+        "__unnamed_4",
+        "__unnamed_5",
+        "__unnamed_6",
+        "__unnamed_7",
+        "__unnamed_8",
+        "__unnamed_9"
+      ],
+      "coverage": "none",
+      "esd_devices": [],
+      "esd_device_details": [],
+      "detector": "audit_esd_protection",
+      "rule_id": "EP-AUD",
+      "category": "protection",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "ESD audit J1 (usb): none coverage",
+      "description": "ESD protection audit for usb connector J1: none coverage.",
+      "components": [
+        "J1"
+      ],
+      "nets": [
+        "MODE_IO26",
+        "RESET_EN",
+        "STATUS_IO27",
+        "USER_IO25",
+        "__unnamed_0",
+        "__unnamed_1",
+        "__unnamed_10",
+        "__unnamed_11",
+        "__unnamed_12",
+        "__unnamed_2",
+        "__unnamed_3",
+        "__unnamed_4",
+        "__unnamed_5",
+        "__unnamed_6",
+        "__unnamed_7",
+        "__unnamed_8",
+        "__unnamed_9"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "ESD Protection",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "esd_coverage_audit",
+        "confidence": "deterministic",
+        "claimed_components": [
+          "J1"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:EP-AUD-j1"
+    },
+    {
+      "connector_ref": "J2",
+      "connector_value": "32U CP2102 USB-C right socket",
+      "interface_type": "usb",
+      "risk_level": "high_risk",
+      "signal_nets": [
+        "BOOT_IO0",
+        "OLED_SCL",
+        "OLED_SDA",
+        "__unnamed_13",
+        "__unnamed_14",
+        "__unnamed_15",
+        "__unnamed_16",
+        "__unnamed_17",
+        "__unnamed_18",
+        "__unnamed_19",
+        "__unnamed_20",
+        "__unnamed_21",
+        "__unnamed_22",
+        "__unnamed_23",
+        "__unnamed_24",
+        "__unnamed_25",
+        "__unnamed_26",
+        "__unnamed_27"
+      ],
+      "protected_nets": [],
+      "unprotected_nets": [
+        "BOOT_IO0",
+        "OLED_SCL",
+        "OLED_SDA",
+        "__unnamed_13",
+        "__unnamed_14",
+        "__unnamed_15",
+        "__unnamed_16",
+        "__unnamed_17",
+        "__unnamed_18",
+        "__unnamed_19",
+        "__unnamed_20",
+        "__unnamed_21",
+        "__unnamed_22",
+        "__unnamed_23",
+        "__unnamed_24",
+        "__unnamed_25",
+        "__unnamed_26",
+        "__unnamed_27"
+      ],
+      "coverage": "none",
+      "esd_devices": [],
+      "esd_device_details": [],
+      "detector": "audit_esd_protection",
+      "rule_id": "EP-AUD",
+      "category": "protection",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "ESD audit J2 (usb): none coverage",
+      "description": "ESD protection audit for usb connector J2: none coverage.",
+      "components": [
+        "J2"
+      ],
+      "nets": [
+        "BOOT_IO0",
+        "OLED_SCL",
+        "OLED_SDA",
+        "__unnamed_13",
+        "__unnamed_14",
+        "__unnamed_15",
+        "__unnamed_16",
+        "__unnamed_17",
+        "__unnamed_18",
+        "__unnamed_19",
+        "__unnamed_20",
+        "__unnamed_21",
+        "__unnamed_22",
+        "__unnamed_23",
+        "__unnamed_24",
+        "__unnamed_25",
+        "__unnamed_26",
+        "__unnamed_27"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "ESD Protection",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "esd_coverage_audit",
+        "confidence": "deterministic",
+        "claimed_components": [
+          "J2"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:EP-AUD-j2"
+    },
+    {
+      "connector_ref": "J3",
+      "connector_value": "OLED I2C CABLE",
+      "interface_type": "i2c",
+      "risk_level": "medium_risk",
+      "signal_nets": [
+        "OLED_SCL",
+        "OLED_SDA"
+      ],
+      "protected_nets": [],
+      "unprotected_nets": [
+        "OLED_SCL",
+        "OLED_SDA"
+      ],
+      "coverage": "none",
+      "esd_devices": [],
+      "esd_device_details": [],
+      "detector": "audit_esd_protection",
+      "rule_id": "EP-AUD",
+      "category": "protection",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "ESD audit J3 (i2c): none coverage",
+      "description": "ESD protection audit for i2c connector J3: none coverage.",
+      "components": [
+        "J3"
+      ],
+      "nets": [
+        "OLED_SCL",
+        "OLED_SDA"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "ESD Protection",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "esd_coverage_audit",
+        "confidence": "deterministic",
+        "claimed_components": [
+          "J3"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:EP-AUD-j3"
+    },
+    {
+      "connector_ref": "J4",
+      "connector_value": "MODE SWITCH CABLE",
+      "interface_type": "header",
+      "risk_level": "medium_risk",
+      "signal_nets": [
+        "MODE_IO26"
+      ],
+      "protected_nets": [],
+      "unprotected_nets": [
+        "MODE_IO26"
+      ],
+      "coverage": "none",
+      "esd_devices": [],
+      "esd_device_details": [],
+      "detector": "audit_esd_protection",
+      "rule_id": "EP-AUD",
+      "category": "protection",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "ESD audit J4 (header): none coverage",
+      "description": "ESD protection audit for header connector J4: none coverage.",
+      "components": [
+        "J4"
+      ],
+      "nets": [
+        "MODE_IO26"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "ESD Protection",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "esd_coverage_audit",
+        "confidence": "deterministic",
+        "claimed_components": [
+          "J4"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:EP-AUD-j4"
+    },
+    {
+      "connector_ref": "J5",
+      "connector_value": "BOOT / RESET CABLE",
+      "interface_type": "header",
+      "risk_level": "medium_risk",
+      "signal_nets": [
+        "BOOT_IO0",
+        "RESET_EN"
+      ],
+      "protected_nets": [],
+      "unprotected_nets": [
+        "BOOT_IO0",
+        "RESET_EN"
+      ],
+      "coverage": "none",
+      "esd_devices": [],
+      "esd_device_details": [],
+      "detector": "audit_esd_protection",
+      "rule_id": "EP-AUD",
+      "category": "protection",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "ESD audit J5 (header): none coverage",
+      "description": "ESD protection audit for header connector J5: none coverage.",
+      "components": [
+        "J5"
+      ],
+      "nets": [
+        "BOOT_IO0",
+        "RESET_EN"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "ESD Protection",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "esd_coverage_audit",
+        "confidence": "deterministic",
+        "claimed_components": [
+          "J5"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:EP-AUD-j5"
+    },
+    {
+      "ref": "D1",
+      "value": "POWER",
+      "type": "indicator_led",
+      "drive_method": "resistor_limited",
+      "detector": "audit_led_circuits",
+      "rule_id": "LA-AUD",
+      "category": "led_control",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "LED D1 (POWER) [resistor_limited]",
+      "description": "LED audit: D1 using resistor_limited drive method.",
+      "components": [
+        "D1",
+        "R1"
+      ],
+      "nets": [
+        "PWR_LED_A"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "LED Audit",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "series_resistor": {
+        "ref": "R1",
+        "ohms": 1000.0
+      },
+      "supply_net": "PWR_LED_A",
+      "provenance": {
+        "evidence": "led_audit",
+        "confidence": "deterministic",
+        "claimed_components": [
+          "D1"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:LA-AUD-d1"
+    },
+    {
+      "ref": "D2",
+      "value": "STATUS",
+      "type": "indicator_led",
+      "drive_method": "resistor_limited",
+      "detector": "audit_led_circuits",
+      "rule_id": "LA-AUD",
+      "category": "led_control",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "LED D2 (STATUS) [resistor_limited]",
+      "description": "LED audit: D2 using resistor_limited drive method.",
+      "components": [
+        "D2",
+        "R2"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "LED Audit",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "series_resistor": {
+        "ref": "R2",
+        "ohms": 1000.0
+      },
+      "provenance": {
+        "evidence": "led_audit",
+        "confidence": "deterministic",
+        "claimed_components": [
+          "D2"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:LA-AUD-d2"
+    },
+    {
+      "detector": "audit_rail_sources",
+      "rule_id": "RS-001",
+      "severity": "warning",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "category": "power",
+      "summary": "PWR_LED_A has no declared source",
+      "description": "Net PWR_LED_A is named like a power rail (no power_in pin on it) but has no power_out pin, no PWR_FLAG, no regulator output mapping, and no bridged solder jumper path to a sourced net.",
+      "components": [],
+      "nets": [
+        "PWR_LED_A"
+      ],
+      "pins": [],
+      "source_path": "none",
+      "recommendation": "Add a PWR_FLAG to declare the rail as externally powered (e.g. from a connector) or trace the rail back to a regulator output. If the source lives on another sheet, promote the net name to a global label.",
+      "report_context": {
+        "section": "Power \u2014 Rail Sources",
+        "impact": "Rail has no source visible to the analyser; likely a wiring gap or missing PWR_FLAG.",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "rs_rail_audit",
+        "confidence": "heuristic",
+        "claimed_components": [],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "schema_era": "v3.0",
+      "detection_id": "",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:RS-001:pwr_led_a"
+    },
+    {
+      "detector": "audit_sourcing_gate",
+      "rule_id": "SS-002",
+      "severity": "warning",
+      "confidence": "deterministic",
+      "evidence_source": "bom",
+      "category": "sourcing",
+      "summary": "Sourcing gap: 8/14 unique BOM lines have an MPN (57%). Populate before fab.",
+      "description": "Sourcing audit: 8 of 14 unique BOM lines (grouped by value + footprint) carry a manufacturer part number (57.1%). Pre-fab readiness requires 100% coverage; production assembly requires all parts sourceable via one of the supported distributors.",
+      "components": [
+        "J3",
+        "J4",
+        "J5",
+        "S1",
+        "SW3",
+        "SW4"
+      ],
+      "nets": [],
+      "pins": [],
+      "mpn_coverage_percent": 57.1,
+      "missing_mpn_lines": 6,
+      "missing_mpn_refs": 6,
+      "total_bom_lines": 14,
+      "recommendation": "Populate the MPN field on the listed refs (use the digikey / mouser / lcsc / element14 skill to search by value/footprint when the MPN isn't already known).",
+      "report_context": {
+        "section": "Sourcing",
+        "impact": "Pre-fab gate: board cannot be ordered until MPN coverage reaches 100%.",
+        "standard_ref": ""
+      },
+      "stages": [
+        "pre_fab"
+      ],
+      "finding_id": "schematic:SS-002:j3"
+    },
+    {
+      "detector": "audit_lifecycle_skipped",
+      "rule_id": "LC-007",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "category": "lifecycle",
+      "summary": "Lifecycle audit not run \u2014 --lifecycle flag not passed",
+      "description": "Component lifecycle / obsolescence audit was not run this session. Reason: --lifecycle flag not passed (run with --lifecycle to query DigiKey / Mouser / LCSC / element14 for obsolescence + operating-temp coverage; requires network + API keys). The review cannot report active / NRND / EOL / obsolete status, last-time-buy windows, or operating-temperature coverage for any BOM part. Treat the lifecycle section of the report as 'not performed'.",
+      "components": [],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Run with --lifecycle (requires DIGIKEY_CLIENT_ID / MOUSER_SEARCH_API_KEY / ELEMENT14_API_KEY env vars; LCSC needs no auth) to populate this section. If intentionally skipped, note it explicitly in the report's 'Not Performed' section.",
+      "report_context": {
+        "section": "Component Lifecycle",
+        "impact": "No obsolescence / temperature-grade evidence available.",
+        "standard_ref": ""
+      },
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:LC-007:8ddf539c9727"
+    }
+  ],
+  "assessments": [],
+  "bom": [
+    {
+      "value": "POWER",
+      "footprint": "CarrierLocal:LED_APT2012_0805",
+      "mpn": "APT2012CGCK",
+      "manufacturer": "Kingbright",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://www.kingbrightusa.com/images/catalog/SPEC/APT2012CGCK.pdf",
+      "description": "",
+      "references": [
+        "D1"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "led"
+    },
+    {
+      "value": "STATUS",
+      "footprint": "CarrierLocal:LED_APT2012_0805",
+      "mpn": "APT2012SURCK",
+      "manufacturer": "Kingbright",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://www.kingbrightusa.com/images/catalog/SPEC/APT2012SURCK.pdf",
+      "description": "",
+      "references": [
+        "D2"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "led"
+    },
+    {
+      "value": "32U CP2102 USB-C left socket",
+      "footprint": "CarrierLocal:DevKit_PinSocket_1x19",
+      "mpn": "SSW-119-01-G-S",
+      "manufacturer": "Samtec",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://suddendocs.samtec.com/catalog_english/ssw_th.pdf",
+      "description": "",
+      "references": [
+        "J1"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector"
+    },
+    {
+      "value": "32U CP2102 USB-C right socket",
+      "footprint": "CarrierLocal:DevKit_PinSocket_1x19",
+      "mpn": "SSW-119-01-G-S",
+      "manufacturer": "Samtec",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://suddendocs.samtec.com/catalog_english/ssw_th.pdf",
+      "description": "",
+      "references": [
+        "J2"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector"
+    },
+    {
+      "value": "OLED I2C CABLE",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "references": [
+        "J3"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector"
+    },
+    {
+      "value": "MODE SWITCH CABLE",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "references": [
+        "J4"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector"
+    },
+    {
+      "value": "BOOT / RESET CABLE",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "references": [
+        "J5"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector"
+    },
+    {
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "mpn": "RC0805FR-071KL",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-071KL",
+      "description": "",
+      "references": [
+        "R1",
+        "R2"
+      ],
+      "quantity": 2,
+      "dnp": false,
+      "type": "resistor"
+    },
+    {
+      "value": "4.7k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "mpn": "RC0805FR-074K7L",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-074K7L",
+      "description": "",
+      "references": [
+        "R3",
+        "R4"
+      ],
+      "quantity": 2,
+      "dnp": false,
+      "type": "resistor"
+    },
+    {
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "mpn": "RC0805FR-0710KL",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-0710KL",
+      "description": "",
+      "references": [
+        "R8",
+        "R7"
+      ],
+      "quantity": 2,
+      "dnp": false,
+      "type": "resistor"
+    },
+    {
+      "value": "MODE SWITCH OFFBOARD",
+      "footprint": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "references": [
+        "S1"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "switch"
+    },
+    {
+      "value": "SKHHDTA010",
+      "footprint": "CarrierLocal:SW2_SKHHDTA010",
+      "mpn": "SKHHDTA010",
+      "manufacturer": "Alps Alpine",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "https://tech.alpsalpine.com/e/products/detail/SKHHDTA010/",
+      "description": "",
+      "references": [
+        "SW2"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "switch"
+    },
+    {
+      "value": "RESET OFFBOARD",
+      "footprint": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "references": [
+        "SW3"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "switch"
+    },
+    {
+      "value": "BOOT OFFBOARD",
+      "footprint": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "references": [
+        "SW4"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "switch"
+    }
+  ],
+  "components": [
+    {
+      "reference": "SW2",
+      "value": "SKHHDTA010",
+      "lib_id": "Switch:SW_Push",
+      "lib_name": "",
+      "footprint": "CarrierLocal:SW2_SKHHDTA010",
+      "datasheet": "https://tech.alpsalpine.com/e/products/detail/SKHHDTA010/",
+      "description": "",
+      "mpn": "SKHHDTA010",
+      "manufacturer": "Alps Alpine",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 204.47,
+      "y": 101.6,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "12fc9ba3-23a0-4c59-895a-6dbb9eee4208",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "a6a33d22-9ccb-4905-b389-d7f60869719a",
+        "2": "82a23c5c-292d-451e-a87c-80f11adc1ca0"
+      },
+      "type": "switch",
+      "keywords": "switch normally-open pushbutton push-button",
+      "instance_path": "/12fc9ba3-23a0-4c59-895a-6dbb9eee4208",
+      "_sheet": 0,
+      "category": "switch",
+      "pin_nets": {
+        "1": "USER_IO25",
+        "2": "GND"
+      }
+    },
+    {
+      "reference": "J1",
+      "value": "32U CP2102 USB-C left socket",
+      "lib_id": "Connector_Generic:Conn_01x19",
+      "lib_name": "",
+      "footprint": "CarrierLocal:DevKit_PinSocket_1x19",
+      "datasheet": "https://suddendocs.samtec.com/catalog_english/ssw_th.pdf",
+      "description": "",
+      "mpn": "SSW-119-01-G-S",
+      "manufacturer": "Samtec",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 54.61,
+      "y": 58.42,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "14375dfa-8aee-414f-9f1e-912dd4976e56",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "23a9f476-173d-4831-b632-a83884cff6b1",
+        "2": "17433cd7-61aa-4ef0-8d38-62eb8d23ddfe",
+        "3": "f32a6f30-ecbb-4e06-aaa7-f0b00b1bf61f",
+        "4": "febf05e4-8e65-45d4-a30a-687aa12a9262",
+        "5": "d63e101e-649d-4dd9-a83d-70bed02a4268",
+        "6": "5dad3ddb-832c-4cd7-90ae-d67777edd98e",
+        "7": "ae188924-2b1b-4c22-8e90-f2e3def70610",
+        "8": "5540a24d-7bb4-478a-8f60-183114bddc99",
+        "9": "8786f3ec-cba3-488d-b956-d18da026bb4b",
+        "10": "a4f91b9a-6827-4a21-9b01-ffb6e4d9185e",
+        "11": "8fc303e6-3f47-41a3-b712-06e7fa4ccb77",
+        "12": "bd118173-04e9-4725-aa36-494c7f62b629",
+        "13": "0e44c95f-a075-4f40-9c07-988a17be5568",
+        "14": "168b2792-ae49-404a-9152-b3e4aa930da9",
+        "15": "4f0dc62c-661c-4a02-905e-ef6093eb1a6e",
+        "16": "0435f5cb-a8e0-4b70-9472-86693e5ddf6b",
+        "17": "e4ef1941-e266-4976-8270-b8bedddb7a47",
+        "18": "7bfac3f4-6ead-400b-8762-b35eb47fbe13",
+        "19": "85ab9cd3-4835-44ca-ac8f-1ce57948c76f"
+      },
+      "type": "connector",
+      "keywords": "connector",
+      "is_external_connector": true,
+      "connector_layout": "usb_c",
+      "instance_path": "/14375dfa-8aee-414f-9f1e-912dd4976e56",
+      "_sheet": 0,
+      "category": "connector",
+      "pin_nets": {
+        "9": "USER_IO25",
+        "14": "GND",
+        "1": "V3V3",
+        "2": "RESET_EN",
+        "3": "__unnamed_0",
+        "4": "__unnamed_1",
+        "5": "__unnamed_2",
+        "6": "__unnamed_3",
+        "7": "__unnamed_4",
+        "8": "__unnamed_5",
+        "10": "MODE_IO26",
+        "11": "STATUS_IO27",
+        "12": "__unnamed_6",
+        "13": "__unnamed_7",
+        "15": "__unnamed_8",
+        "16": "__unnamed_9",
+        "17": "__unnamed_10",
+        "18": "__unnamed_11",
+        "19": "__unnamed_12"
+      }
+    },
+    {
+      "reference": "J4",
+      "value": "MODE SWITCH CABLE",
+      "lib_id": "Connector_Generic:Conn_01x02",
+      "lib_name": "",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 204.47,
+      "y": 154.94,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "17383368-b05e-4fa6-85a2-46ecb2fba3f7",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "e8f6e0ed-4388-4b42-b10c-2453c4af7c52",
+        "2": "d42a5e28-890b-4ea5-95cc-6111efd1e985"
+      },
+      "type": "connector",
+      "keywords": "connector",
+      "is_external_connector": false,
+      "connector_layout": "single",
+      "instance_path": "/17383368-b05e-4fa6-85a2-46ecb2fba3f7",
+      "_sheet": 0,
+      "category": "connector",
+      "pin_nets": {
+        "1": "GND",
+        "2": "MODE_IO26"
+      }
+    },
+    {
+      "reference": "R1",
+      "value": "1k",
+      "lib_id": "Device:R",
+      "lib_name": "",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "datasheet": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-071KL",
+      "description": "",
+      "mpn": "RC0805FR-071KL",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 265.43,
+      "y": 30.48,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "2e00a6a7-567c-43f9-8546-6600e1fe3b60",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "d1e640cc-6044-406e-b299-06d34f25ed4a",
+        "2": "4d052569-6199-4ac2-9750-64451652fa28"
+      },
+      "type": "resistor",
+      "keywords": "R res resistor",
+      "instance_path": "/2e00a6a7-567c-43f9-8546-6600e1fe3b60",
+      "_sheet": 0,
+      "category": "resistor",
+      "parsed_value": 1000.0,
+      "pin_nets": {
+        "1": "V3V3",
+        "2": "PWR_LED_A"
+      }
+    },
+    {
+      "reference": "D1",
+      "value": "POWER",
+      "lib_id": "Device:LED",
+      "lib_name": "",
+      "footprint": "CarrierLocal:LED_APT2012_0805",
+      "datasheet": "https://www.kingbrightusa.com/images/catalog/SPEC/APT2012CGCK.pdf",
+      "description": "",
+      "mpn": "APT2012CGCK",
+      "manufacturer": "Kingbright",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 265.43,
+      "y": 46.99,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "32514645-78b8-4c67-a7c5-1f6a30968a24",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "24fc936a-f50c-479a-bc4f-5c00c7679aec",
+        "2": "5e175073-a2c2-40b2-ba1d-e15f728b3af1"
+      },
+      "type": "led",
+      "keywords": "LED diode",
+      "instance_path": "/32514645-78b8-4c67-a7c5-1f6a30968a24",
+      "_sheet": 0,
+      "category": "led",
+      "pin_nets": {
+        "1": "GND",
+        "2": "PWR_LED_A"
+      }
+    },
+    {
+      "reference": "D2",
+      "value": "STATUS",
+      "lib_id": "Device:LED",
+      "lib_name": "",
+      "footprint": "CarrierLocal:LED_APT2012_0805",
+      "datasheet": "https://www.kingbrightusa.com/images/catalog/SPEC/APT2012SURCK.pdf",
+      "description": "",
+      "mpn": "APT2012SURCK",
+      "manufacturer": "Kingbright",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 314.96,
+      "y": 46.99,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "606ca978-4af2-4e34-9fb0-9b2cfd4bb475",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "2644d955-237f-4a29-8c44-cad30ccd413a",
+        "2": "6393b29c-0222-401e-9d66-30ae34ec0eac"
+      },
+      "type": "led",
+      "keywords": "LED diode",
+      "instance_path": "/606ca978-4af2-4e34-9fb0-9b2cfd4bb475",
+      "_sheet": 0,
+      "category": "led",
+      "pin_nets": {
+        "1": "GND",
+        "2": "STATUS_LED_A"
+      }
+    },
+    {
+      "reference": "J3",
+      "value": "OLED I2C CABLE",
+      "lib_id": "Connector_Generic:Conn_01x04",
+      "lib_name": "",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 204.47,
+      "y": 30.48,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "9fe145af-c3cb-460e-ae08-3193d0c8a370",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "ea2576c0-0eab-4a23-99ca-245b4b789b84",
+        "2": "e9afb9c6-37f3-49f2-afb3-cd01843d7949",
+        "3": "bfccd201-f3a2-4746-a876-fb9502515722",
+        "4": "dcaf9ff2-9911-43da-8b7c-53d1e0dc6cae"
+      },
+      "type": "connector",
+      "keywords": "connector",
+      "is_external_connector": false,
+      "connector_layout": "single",
+      "instance_path": "/9fe145af-c3cb-460e-ae08-3193d0c8a370",
+      "_sheet": 0,
+      "category": "connector",
+      "pin_nets": {
+        "2": "GND",
+        "1": "V3V3",
+        "3": "OLED_SCL",
+        "4": "OLED_SDA"
+      }
+    },
+    {
+      "reference": "J2",
+      "value": "32U CP2102 USB-C right socket",
+      "lib_id": "Connector_Generic:Conn_01x19",
+      "lib_name": "",
+      "footprint": "CarrierLocal:DevKit_PinSocket_1x19",
+      "datasheet": "https://suddendocs.samtec.com/catalog_english/ssw_th.pdf",
+      "description": "",
+      "mpn": "SSW-119-01-G-S",
+      "manufacturer": "Samtec",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 104.14,
+      "y": 58.42,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "b0fc2939-4428-4362-8f7d-a01dcca5e04e",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "45ed0dcf-298d-42db-85af-58980fdbbccb",
+        "2": "c7390c1a-4347-47dd-8fa2-700b7e1bef5e",
+        "3": "0e65870c-7941-4f2a-8636-db96cd93e4bd",
+        "4": "1801b5ed-5bf0-4a46-be69-96a8a5434b07",
+        "5": "d874b049-0820-42b7-aaac-3d66ded3dfce",
+        "6": "d7e439f6-248d-43a8-8e86-f2d8291409d2",
+        "7": "5000a12f-23d6-4704-8385-bf06f98c32d7",
+        "8": "aed536f0-5c8c-42a5-9f45-935b2b66e0d8",
+        "9": "7998467c-a036-473a-a148-6dc38f4a462a",
+        "10": "219923d1-70ed-42c1-9f3f-18886f7b07ee",
+        "11": "78ee91d4-f98e-46e9-91c8-f92ffc5a9f86",
+        "12": "3c5c4a26-dda6-40e0-8827-98bd8ea399c6",
+        "13": "6b65066b-7f4c-4e66-8f2d-9223896af123",
+        "14": "ae4f39af-947e-4c81-a29b-03ae95a57d71",
+        "15": "5e5a4b7e-3e4b-4bf4-90da-1abb396ff085",
+        "16": "9048bbb4-695a-4181-a5b0-0d145871b1af",
+        "17": "29061667-4c4a-45b3-8bda-a67f5717f74d",
+        "18": "c268ae76-250e-4f29-9697-920ac470fc4c",
+        "19": "87f15975-9fe2-4da8-accd-b96d85a6ac7b"
+      },
+      "type": "connector",
+      "keywords": "connector",
+      "is_external_connector": true,
+      "connector_layout": "usb_c",
+      "instance_path": "/b0fc2939-4428-4362-8f7d-a01dcca5e04e",
+      "_sheet": 0,
+      "category": "connector",
+      "pin_nets": {
+        "1": "GND",
+        "3": "OLED_SCL",
+        "6": "OLED_SDA",
+        "2": "__unnamed_13",
+        "4": "__unnamed_14",
+        "5": "__unnamed_15",
+        "7": "__unnamed_16",
+        "8": "__unnamed_17",
+        "9": "__unnamed_18",
+        "10": "__unnamed_19",
+        "11": "__unnamed_20",
+        "12": "__unnamed_21",
+        "13": "__unnamed_22",
+        "14": "BOOT_IO0",
+        "15": "__unnamed_23",
+        "16": "__unnamed_24",
+        "17": "__unnamed_25",
+        "18": "__unnamed_26",
+        "19": "__unnamed_27"
+      }
+    },
+    {
+      "reference": "S1",
+      "value": "MODE SWITCH OFFBOARD",
+      "lib_id": "Switch:SW_SPDT",
+      "lib_name": "",
+      "footprint": "",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 204.47,
+      "y": 118.11,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "b7e97e1f-2518-44da-ad88-e02f028a766c",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": false,
+      "pin_uuids": {
+        "1": "6e900b65-dbbc-4c2d-9110-030029bfdc8a",
+        "2": "dde9570a-aae7-451b-8609-29aefbc72f5a",
+        "3": "581d2c9d-909e-4814-90d7-a0487d0ff8c3"
+      },
+      "type": "switch",
+      "keywords": "switch single-pole double-throw spdt ON-ON",
+      "instance_path": "/b7e97e1f-2518-44da-ad88-e02f028a766c",
+      "_sheet": 0,
+      "category": "switch",
+      "pin_nets": {
+        "1": "GND",
+        "2": "MODE_IO26",
+        "3": "__unnamed_28"
+      }
+    },
+    {
+      "reference": "R2",
+      "value": "1k",
+      "lib_id": "Device:R",
+      "lib_name": "",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "datasheet": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-071KL",
+      "description": "",
+      "mpn": "RC0805FR-071KL",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 314.96,
+      "y": 30.48,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "bfe01724-21d2-4371-a274-7a219be04664",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "fd71b099-6c22-4ed8-88ea-aa67da83c72a",
+        "2": "599f4f2b-0989-4a2f-a876-ee30a70aa4e0"
+      },
+      "type": "resistor",
+      "keywords": "R res resistor",
+      "instance_path": "/bfe01724-21d2-4371-a274-7a219be04664",
+      "_sheet": 0,
+      "category": "resistor",
+      "parsed_value": 1000.0,
+      "pin_nets": {
+        "1": "STATUS_IO27",
+        "2": "STATUS_LED_A"
+      }
+    },
+    {
+      "reference": "R8",
+      "value": "10k",
+      "lib_id": "Device:R",
+      "lib_name": "",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "datasheet": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-0710KL",
+      "description": "",
+      "mpn": "RC0805FR-0710KL",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 250.19,
+      "y": 118.11,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "c29cc970-98c2-4216-8b66-15bad1098b10",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "bb968e7c-f5f2-4876-926b-8f0f974d78b5",
+        "2": "15887580-608d-4db6-be81-21108834a595"
+      },
+      "type": "resistor",
+      "keywords": "R res resistor",
+      "instance_path": "/c29cc970-98c2-4216-8b66-15bad1098b10",
+      "_sheet": 0,
+      "category": "resistor",
+      "parsed_value": 10000.0,
+      "pin_nets": {
+        "1": "V3V3",
+        "2": "MODE_IO26"
+      }
+    },
+    {
+      "reference": "R7",
+      "value": "10k",
+      "lib_id": "Device:R",
+      "lib_name": "",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "datasheet": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-0710KL",
+      "description": "",
+      "mpn": "RC0805FR-0710KL",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 229.87,
+      "y": 101.6,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "dd910b85-3cf0-4814-a834-30904c7b83f3",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "a44a5c9c-a782-4689-85e4-05e0c13b716d",
+        "2": "2c974c2e-2578-4d12-a997-6e66e48c2c21"
+      },
+      "type": "resistor",
+      "keywords": "R res resistor",
+      "instance_path": "/dd910b85-3cf0-4814-a834-30904c7b83f3",
+      "_sheet": 0,
+      "category": "resistor",
+      "parsed_value": 10000.0,
+      "pin_nets": {
+        "2": "USER_IO25",
+        "1": "V3V3"
+      }
+    },
+    {
+      "reference": "R3",
+      "value": "4.7k",
+      "lib_id": "Device:R",
+      "lib_name": "",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "datasheet": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-074K7L",
+      "description": "",
+      "mpn": "RC0805FR-074K7L",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 279.4,
+      "y": 78.74,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "ef04a897-87b9-4637-8ba7-c1ef33b1009f",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "70d6d8c6-f2de-40be-9553-e382e364aa98",
+        "2": "ca66271a-280b-4746-bac2-f529f827b0e4"
+      },
+      "type": "resistor",
+      "keywords": "R res resistor",
+      "instance_path": "/ef04a897-87b9-4637-8ba7-c1ef33b1009f",
+      "_sheet": 0,
+      "category": "resistor",
+      "parsed_value": 4700.0,
+      "pin_nets": {
+        "1": "V3V3",
+        "2": "OLED_SCL"
+      }
+    },
+    {
+      "reference": "R4",
+      "value": "4.7k",
+      "lib_id": "Device:R",
+      "lib_name": "",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "datasheet": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0805FR-074K7L",
+      "description": "",
+      "mpn": "RC0805FR-074K7L",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 299.72,
+      "y": 78.74,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "04e50d54-fe46-4358-811f-66ca308bcd7f",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "753809c6-6baf-45b4-b0a4-7ddc9fbe2121",
+        "2": "dfd4fae3-8112-4006-b5e5-5f1e7fb93037"
+      },
+      "type": "resistor",
+      "keywords": "R res resistor",
+      "instance_path": "/04e50d54-fe46-4358-811f-66ca308bcd7f",
+      "_sheet": 0,
+      "category": "resistor",
+      "parsed_value": 4700.0,
+      "pin_nets": {
+        "1": "V3V3",
+        "2": "OLED_SDA"
+      }
+    },
+    {
+      "reference": "J5",
+      "value": "BOOT / RESET CABLE",
+      "lib_id": "Connector_Generic:Conn_01x03",
+      "lib_name": "",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 279.4,
+      "y": 160.02,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "bc2aaa4b-0484-4892-a500-e3c2ae9b2701",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "ab19d0c5-c1b7-435d-ad21-c92953a22863",
+        "2": "ff162cf9-6189-4af8-a2c8-b5d4798e4330",
+        "3": "56eabb7b-4611-4c6d-9a5f-709c3b7bb154"
+      },
+      "type": "connector",
+      "keywords": "connector",
+      "is_external_connector": false,
+      "connector_layout": "single",
+      "instance_path": "/bc2aaa4b-0484-4892-a500-e3c2ae9b2701",
+      "_sheet": 0,
+      "category": "connector",
+      "pin_nets": {
+        "1": "GND",
+        "2": "RESET_EN",
+        "3": "BOOT_IO0"
+      }
+    },
+    {
+      "reference": "SW3",
+      "value": "RESET OFFBOARD",
+      "lib_id": "Switch:SW_Push",
+      "lib_name": "",
+      "footprint": "",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 335.28,
+      "y": 116.84,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "966a4406-d4b7-43be-a62f-e12ff2784e20",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": false,
+      "pin_uuids": {
+        "1": "d74b2008-2b92-429b-8e02-403e0e27f809",
+        "2": "c235f81f-5a9d-4ccf-baaa-75e83b2004b9"
+      },
+      "type": "switch",
+      "keywords": "switch normally-open pushbutton push-button",
+      "instance_path": "/966a4406-d4b7-43be-a62f-e12ff2784e20",
+      "_sheet": 0,
+      "category": "switch",
+      "pin_nets": {
+        "2": "GND",
+        "1": "RESET_EN"
+      }
+    },
+    {
+      "reference": "SW4",
+      "value": "BOOT OFFBOARD",
+      "lib_id": "Switch:SW_Push",
+      "lib_name": "",
+      "footprint": "",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 335.28,
+      "y": 144.78,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "ffe541b8-7acf-4977-afa6-1878adf2ae02",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": false,
+      "pin_uuids": {
+        "1": "fc883936-e6a2-413a-998b-7bf9d8135978",
+        "2": "ad66c257-7593-4848-8fb7-c57e28c2501f"
+      },
+      "type": "switch",
+      "keywords": "switch normally-open pushbutton push-button",
+      "instance_path": "/ffe541b8-7acf-4977-afa6-1878adf2ae02",
+      "_sheet": 0,
+      "category": "switch",
+      "pin_nets": {
+        "2": "GND",
+        "1": "BOOT_IO0"
+      }
+    }
+  ],
+  "nets": {
+    "USER_IO25": {
+      "name": "USER_IO25",
+      "pins": [
+        {
+          "component": "SW2",
+          "pin_number": "1",
+          "pin_name": "1",
+          "pin_type": "passive"
+        },
+        {
+          "component": "J1",
+          "pin_number": "9",
+          "pin_name": "Pin_9",
+          "pin_type": "passive"
+        },
+        {
+          "component": "R7",
+          "pin_number": "2",
+          "pin_name": "",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 6,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "USER_IO25",
+          "type": "label"
+        }
+      ]
+    },
+    "GND": {
+      "name": "GND",
+      "pins": [
+        {
+          "component": "SW2",
+          "pin_number": "2",
+          "pin_name": "2",
+          "pin_type": "passive"
+        },
+        {
+          "component": "J1",
+          "pin_number": "14",
+          "pin_name": "Pin_14",
+          "pin_type": "passive"
+        },
+        {
+          "component": "J4",
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive"
+        },
+        {
+          "component": "D1",
+          "pin_number": "1",
+          "pin_name": "K",
+          "pin_type": "passive"
+        },
+        {
+          "component": "D2",
+          "pin_number": "1",
+          "pin_name": "K",
+          "pin_type": "passive"
+        },
+        {
+          "component": "J3",
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive"
+        },
+        {
+          "component": "J2",
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive"
+        },
+        {
+          "component": "S1",
+          "pin_number": "1",
+          "pin_name": "A",
+          "pin_type": "passive"
+        },
+        {
+          "component": "J5",
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive"
+        },
+        {
+          "component": "SW3",
+          "pin_number": "2",
+          "pin_name": "2",
+          "pin_type": "passive"
+        },
+        {
+          "component": "SW4",
+          "pin_number": "2",
+          "pin_name": "2",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 24,
+      "no_connect": false,
+      "has_pwr_flag": true,
+      "labels": [
+        {
+          "name": "GND",
+          "type": "label"
+        }
+      ]
+    },
+    "V3V3": {
+      "name": "V3V3",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive"
+        },
+        {
+          "component": "R1",
+          "pin_number": "1",
+          "pin_name": "",
+          "pin_type": "passive"
+        },
+        {
+          "component": "J3",
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive"
+        },
+        {
+          "component": "R8",
+          "pin_number": "1",
+          "pin_name": "",
+          "pin_type": "passive"
+        },
+        {
+          "component": "R7",
+          "pin_number": "1",
+          "pin_name": "",
+          "pin_type": "passive"
+        },
+        {
+          "component": "R3",
+          "pin_number": "1",
+          "pin_name": "",
+          "pin_type": "passive"
+        },
+        {
+          "component": "R4",
+          "pin_number": "1",
+          "pin_name": "",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 16,
+      "no_connect": false,
+      "has_pwr_flag": true,
+      "labels": [
+        {
+          "name": "V3V3",
+          "type": "label"
+        }
+      ]
+    },
+    "RESET_EN": {
+      "name": "RESET_EN",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive"
+        },
+        {
+          "component": "J5",
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive"
+        },
+        {
+          "component": "SW3",
+          "pin_number": "1",
+          "pin_name": "1",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 6,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "RESET_EN",
+          "type": "label"
+        }
+      ]
+    },
+    "__unnamed_0": {
+      "name": "__unnamed_0",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "3",
+          "pin_name": "Pin_3",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_1": {
+      "name": "__unnamed_1",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "4",
+          "pin_name": "Pin_4",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_2": {
+      "name": "__unnamed_2",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "5",
+          "pin_name": "Pin_5",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_3": {
+      "name": "__unnamed_3",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "6",
+          "pin_name": "Pin_6",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_4": {
+      "name": "__unnamed_4",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "7",
+          "pin_name": "Pin_7",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_5": {
+      "name": "__unnamed_5",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "8",
+          "pin_name": "Pin_8",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "MODE_IO26": {
+      "name": "MODE_IO26",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "10",
+          "pin_name": "Pin_10",
+          "pin_type": "passive"
+        },
+        {
+          "component": "J4",
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive"
+        },
+        {
+          "component": "S1",
+          "pin_number": "2",
+          "pin_name": "B",
+          "pin_type": "passive"
+        },
+        {
+          "component": "R8",
+          "pin_number": "2",
+          "pin_name": "",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 8,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "MODE_IO26",
+          "type": "label"
+        }
+      ]
+    },
+    "STATUS_IO27": {
+      "name": "STATUS_IO27",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "11",
+          "pin_name": "Pin_11",
+          "pin_type": "passive"
+        },
+        {
+          "component": "R2",
+          "pin_number": "1",
+          "pin_name": "",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 4,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "STATUS_IO27",
+          "type": "label"
+        }
+      ]
+    },
+    "__unnamed_6": {
+      "name": "__unnamed_6",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "12",
+          "pin_name": "Pin_12",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_7": {
+      "name": "__unnamed_7",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "13",
+          "pin_name": "Pin_13",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_8": {
+      "name": "__unnamed_8",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "15",
+          "pin_name": "Pin_15",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_9": {
+      "name": "__unnamed_9",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "16",
+          "pin_name": "Pin_16",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_10": {
+      "name": "__unnamed_10",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "17",
+          "pin_name": "Pin_17",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_11": {
+      "name": "__unnamed_11",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "18",
+          "pin_name": "Pin_18",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_12": {
+      "name": "__unnamed_12",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "19",
+          "pin_name": "Pin_19",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "PWR_LED_A": {
+      "name": "PWR_LED_A",
+      "pins": [
+        {
+          "component": "R1",
+          "pin_number": "2",
+          "pin_name": "",
+          "pin_type": "passive"
+        },
+        {
+          "component": "D1",
+          "pin_number": "2",
+          "pin_name": "A",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 4,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "PWR_LED_A",
+          "type": "label"
+        }
+      ]
+    },
+    "STATUS_LED_A": {
+      "name": "STATUS_LED_A",
+      "pins": [
+        {
+          "component": "D2",
+          "pin_number": "2",
+          "pin_name": "A",
+          "pin_type": "passive"
+        },
+        {
+          "component": "R2",
+          "pin_number": "2",
+          "pin_name": "",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 4,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "STATUS_LED_A",
+          "type": "label"
+        }
+      ]
+    },
+    "OLED_SCL": {
+      "name": "OLED_SCL",
+      "pins": [
+        {
+          "component": "J3",
+          "pin_number": "3",
+          "pin_name": "Pin_3",
+          "pin_type": "passive"
+        },
+        {
+          "component": "J2",
+          "pin_number": "3",
+          "pin_name": "Pin_3",
+          "pin_type": "passive"
+        },
+        {
+          "component": "R3",
+          "pin_number": "2",
+          "pin_name": "",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 6,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "OLED_SCL",
+          "type": "label"
+        }
+      ]
+    },
+    "OLED_SDA": {
+      "name": "OLED_SDA",
+      "pins": [
+        {
+          "component": "J3",
+          "pin_number": "4",
+          "pin_name": "Pin_4",
+          "pin_type": "passive"
+        },
+        {
+          "component": "J2",
+          "pin_number": "6",
+          "pin_name": "Pin_6",
+          "pin_type": "passive"
+        },
+        {
+          "component": "R4",
+          "pin_number": "2",
+          "pin_name": "",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 6,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "OLED_SDA",
+          "type": "label"
+        }
+      ]
+    },
+    "__unnamed_13": {
+      "name": "__unnamed_13",
+      "pins": [
+        {
+          "component": "J2",
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_14": {
+      "name": "__unnamed_14",
+      "pins": [
+        {
+          "component": "J2",
+          "pin_number": "4",
+          "pin_name": "Pin_4",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_15": {
+      "name": "__unnamed_15",
+      "pins": [
+        {
+          "component": "J2",
+          "pin_number": "5",
+          "pin_name": "Pin_5",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_16": {
+      "name": "__unnamed_16",
+      "pins": [
+        {
+          "component": "J2",
+          "pin_number": "7",
+          "pin_name": "Pin_7",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_17": {
+      "name": "__unnamed_17",
+      "pins": [
+        {
+          "component": "J2",
+          "pin_number": "8",
+          "pin_name": "Pin_8",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_18": {
+      "name": "__unnamed_18",
+      "pins": [
+        {
+          "component": "J2",
+          "pin_number": "9",
+          "pin_name": "Pin_9",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_19": {
+      "name": "__unnamed_19",
+      "pins": [
+        {
+          "component": "J2",
+          "pin_number": "10",
+          "pin_name": "Pin_10",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_20": {
+      "name": "__unnamed_20",
+      "pins": [
+        {
+          "component": "J2",
+          "pin_number": "11",
+          "pin_name": "Pin_11",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_21": {
+      "name": "__unnamed_21",
+      "pins": [
+        {
+          "component": "J2",
+          "pin_number": "12",
+          "pin_name": "Pin_12",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_22": {
+      "name": "__unnamed_22",
+      "pins": [
+        {
+          "component": "J2",
+          "pin_number": "13",
+          "pin_name": "Pin_13",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "BOOT_IO0": {
+      "name": "BOOT_IO0",
+      "pins": [
+        {
+          "component": "J2",
+          "pin_number": "14",
+          "pin_name": "Pin_14",
+          "pin_type": "passive"
+        },
+        {
+          "component": "J5",
+          "pin_number": "3",
+          "pin_name": "Pin_3",
+          "pin_type": "passive"
+        },
+        {
+          "component": "SW4",
+          "pin_number": "1",
+          "pin_name": "1",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 6,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "BOOT_IO0",
+          "type": "label"
+        }
+      ]
+    },
+    "__unnamed_23": {
+      "name": "__unnamed_23",
+      "pins": [
+        {
+          "component": "J2",
+          "pin_number": "15",
+          "pin_name": "Pin_15",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_24": {
+      "name": "__unnamed_24",
+      "pins": [
+        {
+          "component": "J2",
+          "pin_number": "16",
+          "pin_name": "Pin_16",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_25": {
+      "name": "__unnamed_25",
+      "pins": [
+        {
+          "component": "J2",
+          "pin_number": "17",
+          "pin_name": "Pin_17",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_26": {
+      "name": "__unnamed_26",
+      "pins": [
+        {
+          "component": "J2",
+          "pin_number": "18",
+          "pin_name": "Pin_18",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_27": {
+      "name": "__unnamed_27",
+      "pins": [
+        {
+          "component": "J2",
+          "pin_number": "19",
+          "pin_name": "Pin_19",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "__unnamed_28": {
+      "name": "__unnamed_28",
+      "pins": [
+        {
+          "component": "S1",
+          "pin_number": "3",
+          "pin_name": "C",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    }
+  },
+  "subcircuits": [],
+  "ic_pin_analysis": [
+    {
+      "reference": "J1",
+      "value": "32U CP2102 USB-C left socket",
+      "type": "connector",
+      "lib_id": "Connector_Generic:Conn_01x19",
+      "mpn": "SSW-119-01-G-S",
+      "description": "",
+      "datasheet": "https://suddendocs.samtec.com/catalog_english/ssw_th.pdf",
+      "function": "",
+      "total_pins": 19,
+      "unconnected_pins": 0,
+      "pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive",
+          "net": "V3V3",
+          "connected_to": [
+            {
+              "ref": "R1",
+              "value": "1k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            },
+            {
+              "ref": "J3",
+              "value": "OLED I2C CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "R8",
+              "value": "10k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            },
+            {
+              "ref": "R7",
+              "value": "10k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            },
+            {
+              "ref": "R3",
+              "value": "4.7k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            },
+            {
+              "ref": "R4",
+              "value": "4.7k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            }
+          ]
+        },
+        {
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive",
+          "net": "RESET_EN",
+          "connected_to": [
+            {
+              "ref": "J5",
+              "value": "BOOT / RESET CABLE",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "SW3",
+              "value": "RESET OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ]
+        },
+        {
+          "pin_number": "3",
+          "pin_name": "Pin_3",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "4",
+          "pin_name": "Pin_4",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "5",
+          "pin_name": "Pin_5",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "6",
+          "pin_name": "Pin_6",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "7",
+          "pin_name": "Pin_7",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "8",
+          "pin_name": "Pin_8",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "9",
+          "pin_name": "Pin_9",
+          "pin_type": "passive",
+          "net": "USER_IO25",
+          "connected_to": [
+            {
+              "ref": "SW2",
+              "value": "SKHHDTA010",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "1"
+            },
+            {
+              "ref": "R7",
+              "value": "10k",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": ""
+            }
+          ]
+        },
+        {
+          "pin_number": "10",
+          "pin_name": "Pin_10",
+          "pin_type": "passive",
+          "net": "MODE_IO26",
+          "connected_to": [
+            {
+              "ref": "J4",
+              "value": "MODE SWITCH CABLE",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "S1",
+              "value": "MODE SWITCH OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "B"
+            },
+            {
+              "ref": "R8",
+              "value": "10k",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": ""
+            }
+          ]
+        },
+        {
+          "pin_number": "11",
+          "pin_name": "Pin_11",
+          "pin_type": "passive",
+          "net": "STATUS_IO27",
+          "connected_to": [
+            {
+              "ref": "R2",
+              "value": "1k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            }
+          ]
+        },
+        {
+          "pin_number": "12",
+          "pin_name": "Pin_12",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "13",
+          "pin_name": "Pin_13",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "14",
+          "pin_name": "Pin_14",
+          "pin_type": "passive",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "SW2",
+              "value": "SKHHDTA010",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "J4",
+              "value": "MODE SWITCH CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "D1",
+              "value": "POWER",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "D2",
+              "value": "STATUS",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J3",
+              "value": "OLED I2C CABLE",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "J2",
+              "value": "32U CP2102 USB-C right socket",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "S1",
+              "value": "MODE SWITCH OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "A"
+            },
+            {
+              "ref": "J5",
+              "value": "BOOT / RESET CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "SW3",
+              "value": "RESET OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "SW4",
+              "value": "BOOT OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        },
+        {
+          "pin_number": "15",
+          "pin_name": "Pin_15",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "16",
+          "pin_name": "Pin_16",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "17",
+          "pin_name": "Pin_17",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "18",
+          "pin_name": "Pin_18",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "19",
+          "pin_name": "Pin_19",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        }
+      ],
+      "power_pins": [
+        {
+          "pin_number": "14",
+          "pin_name": "Pin_14",
+          "pin_type": "passive",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "SW2",
+              "value": "SKHHDTA010",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "J4",
+              "value": "MODE SWITCH CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "D1",
+              "value": "POWER",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "D2",
+              "value": "STATUS",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J3",
+              "value": "OLED I2C CABLE",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "J2",
+              "value": "32U CP2102 USB-C right socket",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "S1",
+              "value": "MODE SWITCH OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "A"
+            },
+            {
+              "ref": "J5",
+              "value": "BOOT / RESET CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "SW3",
+              "value": "RESET OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "SW4",
+              "value": "BOOT OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        }
+      ],
+      "signal_pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive",
+          "net": "V3V3",
+          "connected_to": [
+            {
+              "ref": "R1",
+              "value": "1k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            },
+            {
+              "ref": "J3",
+              "value": "OLED I2C CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "R8",
+              "value": "10k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            },
+            {
+              "ref": "R7",
+              "value": "10k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            },
+            {
+              "ref": "R3",
+              "value": "4.7k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            },
+            {
+              "ref": "R4",
+              "value": "4.7k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            }
+          ]
+        },
+        {
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive",
+          "net": "RESET_EN",
+          "connected_to": [
+            {
+              "ref": "J5",
+              "value": "BOOT / RESET CABLE",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "SW3",
+              "value": "RESET OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ]
+        },
+        {
+          "pin_number": "3",
+          "pin_name": "Pin_3",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "4",
+          "pin_name": "Pin_4",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "5",
+          "pin_name": "Pin_5",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "6",
+          "pin_name": "Pin_6",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "7",
+          "pin_name": "Pin_7",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "8",
+          "pin_name": "Pin_8",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "9",
+          "pin_name": "Pin_9",
+          "pin_type": "passive",
+          "net": "USER_IO25",
+          "connected_to": [
+            {
+              "ref": "SW2",
+              "value": "SKHHDTA010",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "1"
+            },
+            {
+              "ref": "R7",
+              "value": "10k",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": ""
+            }
+          ]
+        },
+        {
+          "pin_number": "10",
+          "pin_name": "Pin_10",
+          "pin_type": "passive",
+          "net": "MODE_IO26",
+          "connected_to": [
+            {
+              "ref": "J4",
+              "value": "MODE SWITCH CABLE",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "S1",
+              "value": "MODE SWITCH OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "B"
+            },
+            {
+              "ref": "R8",
+              "value": "10k",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": ""
+            }
+          ]
+        },
+        {
+          "pin_number": "11",
+          "pin_name": "Pin_11",
+          "pin_type": "passive",
+          "net": "STATUS_IO27",
+          "connected_to": [
+            {
+              "ref": "R2",
+              "value": "1k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            }
+          ]
+        },
+        {
+          "pin_number": "12",
+          "pin_name": "Pin_12",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "13",
+          "pin_name": "Pin_13",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "15",
+          "pin_name": "Pin_15",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "16",
+          "pin_name": "Pin_16",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "17",
+          "pin_name": "Pin_17",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "18",
+          "pin_name": "Pin_18",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "19",
+          "pin_name": "Pin_19",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        }
+      ],
+      "decoupling_caps_by_rail": {}
+    },
+    {
+      "reference": "J4",
+      "value": "MODE SWITCH CABLE",
+      "type": "connector",
+      "lib_id": "Connector_Generic:Conn_01x02",
+      "mpn": "",
+      "description": "",
+      "datasheet": "",
+      "function": "",
+      "total_pins": 2,
+      "unconnected_pins": 0,
+      "pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "SW2",
+              "value": "SKHHDTA010",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "J1",
+              "value": "32U CP2102 USB-C left socket",
+              "type": "connector",
+              "pin": "14",
+              "pin_name": "Pin_14"
+            },
+            {
+              "ref": "D1",
+              "value": "POWER",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "D2",
+              "value": "STATUS",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J3",
+              "value": "OLED I2C CABLE",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "J2",
+              "value": "32U CP2102 USB-C right socket",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "S1",
+              "value": "MODE SWITCH OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "A"
+            },
+            {
+              "ref": "J5",
+              "value": "BOOT / RESET CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "SW3",
+              "value": "RESET OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "SW4",
+              "value": "BOOT OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        },
+        {
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive",
+          "net": "MODE_IO26",
+          "connected_to": [
+            {
+              "ref": "J1",
+              "value": "32U CP2102 USB-C left socket",
+              "type": "connector",
+              "pin": "10",
+              "pin_name": "Pin_10"
+            },
+            {
+              "ref": "S1",
+              "value": "MODE SWITCH OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "B"
+            },
+            {
+              "ref": "R8",
+              "value": "10k",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": ""
+            }
+          ]
+        }
+      ],
+      "power_pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "SW2",
+              "value": "SKHHDTA010",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "J1",
+              "value": "32U CP2102 USB-C left socket",
+              "type": "connector",
+              "pin": "14",
+              "pin_name": "Pin_14"
+            },
+            {
+              "ref": "D1",
+              "value": "POWER",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "D2",
+              "value": "STATUS",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J3",
+              "value": "OLED I2C CABLE",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "J2",
+              "value": "32U CP2102 USB-C right socket",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "S1",
+              "value": "MODE SWITCH OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "A"
+            },
+            {
+              "ref": "J5",
+              "value": "BOOT / RESET CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "SW3",
+              "value": "RESET OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "SW4",
+              "value": "BOOT OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        }
+      ],
+      "signal_pins": [
+        {
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive",
+          "net": "MODE_IO26",
+          "connected_to": [
+            {
+              "ref": "J1",
+              "value": "32U CP2102 USB-C left socket",
+              "type": "connector",
+              "pin": "10",
+              "pin_name": "Pin_10"
+            },
+            {
+              "ref": "S1",
+              "value": "MODE SWITCH OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "B"
+            },
+            {
+              "ref": "R8",
+              "value": "10k",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": ""
+            }
+          ]
+        }
+      ],
+      "decoupling_caps_by_rail": {}
+    },
+    {
+      "reference": "J3",
+      "value": "OLED I2C CABLE",
+      "type": "connector",
+      "lib_id": "Connector_Generic:Conn_01x04",
+      "mpn": "",
+      "description": "",
+      "datasheet": "",
+      "function": "",
+      "total_pins": 4,
+      "unconnected_pins": 0,
+      "pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive",
+          "net": "V3V3",
+          "connected_to": [
+            {
+              "ref": "J1",
+              "value": "32U CP2102 USB-C left socket",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "R1",
+              "value": "1k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            },
+            {
+              "ref": "R8",
+              "value": "10k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            },
+            {
+              "ref": "R7",
+              "value": "10k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            },
+            {
+              "ref": "R3",
+              "value": "4.7k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            },
+            {
+              "ref": "R4",
+              "value": "4.7k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            }
+          ]
+        },
+        {
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "SW2",
+              "value": "SKHHDTA010",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "J1",
+              "value": "32U CP2102 USB-C left socket",
+              "type": "connector",
+              "pin": "14",
+              "pin_name": "Pin_14"
+            },
+            {
+              "ref": "J4",
+              "value": "MODE SWITCH CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "D1",
+              "value": "POWER",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "D2",
+              "value": "STATUS",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J2",
+              "value": "32U CP2102 USB-C right socket",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "S1",
+              "value": "MODE SWITCH OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "A"
+            },
+            {
+              "ref": "J5",
+              "value": "BOOT / RESET CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "SW3",
+              "value": "RESET OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "SW4",
+              "value": "BOOT OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        },
+        {
+          "pin_number": "3",
+          "pin_name": "Pin_3",
+          "pin_type": "passive",
+          "net": "OLED_SCL",
+          "connected_to": [
+            {
+              "ref": "J2",
+              "value": "32U CP2102 USB-C right socket",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "Pin_3"
+            },
+            {
+              "ref": "R3",
+              "value": "4.7k",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": ""
+            }
+          ]
+        },
+        {
+          "pin_number": "4",
+          "pin_name": "Pin_4",
+          "pin_type": "passive",
+          "net": "OLED_SDA",
+          "connected_to": [
+            {
+              "ref": "J2",
+              "value": "32U CP2102 USB-C right socket",
+              "type": "connector",
+              "pin": "6",
+              "pin_name": "Pin_6"
+            },
+            {
+              "ref": "R4",
+              "value": "4.7k",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": ""
+            }
+          ]
+        }
+      ],
+      "power_pins": [
+        {
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "SW2",
+              "value": "SKHHDTA010",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "J1",
+              "value": "32U CP2102 USB-C left socket",
+              "type": "connector",
+              "pin": "14",
+              "pin_name": "Pin_14"
+            },
+            {
+              "ref": "J4",
+              "value": "MODE SWITCH CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "D1",
+              "value": "POWER",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "D2",
+              "value": "STATUS",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J2",
+              "value": "32U CP2102 USB-C right socket",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "S1",
+              "value": "MODE SWITCH OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "A"
+            },
+            {
+              "ref": "J5",
+              "value": "BOOT / RESET CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "SW3",
+              "value": "RESET OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "SW4",
+              "value": "BOOT OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        }
+      ],
+      "signal_pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive",
+          "net": "V3V3",
+          "connected_to": [
+            {
+              "ref": "J1",
+              "value": "32U CP2102 USB-C left socket",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "R1",
+              "value": "1k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            },
+            {
+              "ref": "R8",
+              "value": "10k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            },
+            {
+              "ref": "R7",
+              "value": "10k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            },
+            {
+              "ref": "R3",
+              "value": "4.7k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            },
+            {
+              "ref": "R4",
+              "value": "4.7k",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": ""
+            }
+          ]
+        },
+        {
+          "pin_number": "3",
+          "pin_name": "Pin_3",
+          "pin_type": "passive",
+          "net": "OLED_SCL",
+          "connected_to": [
+            {
+              "ref": "J2",
+              "value": "32U CP2102 USB-C right socket",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "Pin_3"
+            },
+            {
+              "ref": "R3",
+              "value": "4.7k",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": ""
+            }
+          ]
+        },
+        {
+          "pin_number": "4",
+          "pin_name": "Pin_4",
+          "pin_type": "passive",
+          "net": "OLED_SDA",
+          "connected_to": [
+            {
+              "ref": "J2",
+              "value": "32U CP2102 USB-C right socket",
+              "type": "connector",
+              "pin": "6",
+              "pin_name": "Pin_6"
+            },
+            {
+              "ref": "R4",
+              "value": "4.7k",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": ""
+            }
+          ]
+        }
+      ],
+      "decoupling_caps_by_rail": {}
+    },
+    {
+      "reference": "J2",
+      "value": "32U CP2102 USB-C right socket",
+      "type": "connector",
+      "lib_id": "Connector_Generic:Conn_01x19",
+      "mpn": "SSW-119-01-G-S",
+      "description": "",
+      "datasheet": "https://suddendocs.samtec.com/catalog_english/ssw_th.pdf",
+      "function": "",
+      "total_pins": 19,
+      "unconnected_pins": 0,
+      "pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "SW2",
+              "value": "SKHHDTA010",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "J1",
+              "value": "32U CP2102 USB-C left socket",
+              "type": "connector",
+              "pin": "14",
+              "pin_name": "Pin_14"
+            },
+            {
+              "ref": "J4",
+              "value": "MODE SWITCH CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "D1",
+              "value": "POWER",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "D2",
+              "value": "STATUS",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J3",
+              "value": "OLED I2C CABLE",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "S1",
+              "value": "MODE SWITCH OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "A"
+            },
+            {
+              "ref": "J5",
+              "value": "BOOT / RESET CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "SW3",
+              "value": "RESET OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "SW4",
+              "value": "BOOT OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        },
+        {
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "3",
+          "pin_name": "Pin_3",
+          "pin_type": "passive",
+          "net": "OLED_SCL",
+          "connected_to": [
+            {
+              "ref": "J3",
+              "value": "OLED I2C CABLE",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "Pin_3"
+            },
+            {
+              "ref": "R3",
+              "value": "4.7k",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": ""
+            }
+          ]
+        },
+        {
+          "pin_number": "4",
+          "pin_name": "Pin_4",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "5",
+          "pin_name": "Pin_5",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "6",
+          "pin_name": "Pin_6",
+          "pin_type": "passive",
+          "net": "OLED_SDA",
+          "connected_to": [
+            {
+              "ref": "J3",
+              "value": "OLED I2C CABLE",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "Pin_4"
+            },
+            {
+              "ref": "R4",
+              "value": "4.7k",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": ""
+            }
+          ]
+        },
+        {
+          "pin_number": "7",
+          "pin_name": "Pin_7",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "8",
+          "pin_name": "Pin_8",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "9",
+          "pin_name": "Pin_9",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "10",
+          "pin_name": "Pin_10",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "11",
+          "pin_name": "Pin_11",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "12",
+          "pin_name": "Pin_12",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "13",
+          "pin_name": "Pin_13",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "14",
+          "pin_name": "Pin_14",
+          "pin_type": "passive",
+          "net": "BOOT_IO0",
+          "connected_to": [
+            {
+              "ref": "J5",
+              "value": "BOOT / RESET CABLE",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "Pin_3"
+            },
+            {
+              "ref": "SW4",
+              "value": "BOOT OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ]
+        },
+        {
+          "pin_number": "15",
+          "pin_name": "Pin_15",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "16",
+          "pin_name": "Pin_16",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "17",
+          "pin_name": "Pin_17",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "18",
+          "pin_name": "Pin_18",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "19",
+          "pin_name": "Pin_19",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        }
+      ],
+      "power_pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "SW2",
+              "value": "SKHHDTA010",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "J1",
+              "value": "32U CP2102 USB-C left socket",
+              "type": "connector",
+              "pin": "14",
+              "pin_name": "Pin_14"
+            },
+            {
+              "ref": "J4",
+              "value": "MODE SWITCH CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "D1",
+              "value": "POWER",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "D2",
+              "value": "STATUS",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J3",
+              "value": "OLED I2C CABLE",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "S1",
+              "value": "MODE SWITCH OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "A"
+            },
+            {
+              "ref": "J5",
+              "value": "BOOT / RESET CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "SW3",
+              "value": "RESET OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "SW4",
+              "value": "BOOT OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        }
+      ],
+      "signal_pins": [
+        {
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "3",
+          "pin_name": "Pin_3",
+          "pin_type": "passive",
+          "net": "OLED_SCL",
+          "connected_to": [
+            {
+              "ref": "J3",
+              "value": "OLED I2C CABLE",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "Pin_3"
+            },
+            {
+              "ref": "R3",
+              "value": "4.7k",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": ""
+            }
+          ]
+        },
+        {
+          "pin_number": "4",
+          "pin_name": "Pin_4",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "5",
+          "pin_name": "Pin_5",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "6",
+          "pin_name": "Pin_6",
+          "pin_type": "passive",
+          "net": "OLED_SDA",
+          "connected_to": [
+            {
+              "ref": "J3",
+              "value": "OLED I2C CABLE",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "Pin_4"
+            },
+            {
+              "ref": "R4",
+              "value": "4.7k",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": ""
+            }
+          ]
+        },
+        {
+          "pin_number": "7",
+          "pin_name": "Pin_7",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "8",
+          "pin_name": "Pin_8",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "9",
+          "pin_name": "Pin_9",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "10",
+          "pin_name": "Pin_10",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "11",
+          "pin_name": "Pin_11",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "12",
+          "pin_name": "Pin_12",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "13",
+          "pin_name": "Pin_13",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "14",
+          "pin_name": "Pin_14",
+          "pin_type": "passive",
+          "net": "BOOT_IO0",
+          "connected_to": [
+            {
+              "ref": "J5",
+              "value": "BOOT / RESET CABLE",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "Pin_3"
+            },
+            {
+              "ref": "SW4",
+              "value": "BOOT OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ]
+        },
+        {
+          "pin_number": "15",
+          "pin_name": "Pin_15",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "16",
+          "pin_name": "Pin_16",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "17",
+          "pin_name": "Pin_17",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "18",
+          "pin_name": "Pin_18",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "19",
+          "pin_name": "Pin_19",
+          "pin_type": "passive",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        }
+      ],
+      "decoupling_caps_by_rail": {}
+    },
+    {
+      "reference": "J5",
+      "value": "BOOT / RESET CABLE",
+      "type": "connector",
+      "lib_id": "Connector_Generic:Conn_01x03",
+      "mpn": "",
+      "description": "",
+      "datasheet": "",
+      "function": "",
+      "total_pins": 3,
+      "unconnected_pins": 0,
+      "pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "SW2",
+              "value": "SKHHDTA010",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "J1",
+              "value": "32U CP2102 USB-C left socket",
+              "type": "connector",
+              "pin": "14",
+              "pin_name": "Pin_14"
+            },
+            {
+              "ref": "J4",
+              "value": "MODE SWITCH CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "D1",
+              "value": "POWER",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "D2",
+              "value": "STATUS",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J3",
+              "value": "OLED I2C CABLE",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "J2",
+              "value": "32U CP2102 USB-C right socket",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "S1",
+              "value": "MODE SWITCH OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "A"
+            },
+            {
+              "ref": "SW3",
+              "value": "RESET OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "SW4",
+              "value": "BOOT OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        },
+        {
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive",
+          "net": "RESET_EN",
+          "connected_to": [
+            {
+              "ref": "J1",
+              "value": "32U CP2102 USB-C left socket",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "SW3",
+              "value": "RESET OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ]
+        },
+        {
+          "pin_number": "3",
+          "pin_name": "Pin_3",
+          "pin_type": "passive",
+          "net": "BOOT_IO0",
+          "connected_to": [
+            {
+              "ref": "J2",
+              "value": "32U CP2102 USB-C right socket",
+              "type": "connector",
+              "pin": "14",
+              "pin_name": "Pin_14"
+            },
+            {
+              "ref": "SW4",
+              "value": "BOOT OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ]
+        }
+      ],
+      "power_pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "SW2",
+              "value": "SKHHDTA010",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "J1",
+              "value": "32U CP2102 USB-C left socket",
+              "type": "connector",
+              "pin": "14",
+              "pin_name": "Pin_14"
+            },
+            {
+              "ref": "J4",
+              "value": "MODE SWITCH CABLE",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "D1",
+              "value": "POWER",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "D2",
+              "value": "STATUS",
+              "type": "led",
+              "pin": "1",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J3",
+              "value": "OLED I2C CABLE",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "J2",
+              "value": "32U CP2102 USB-C right socket",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "S1",
+              "value": "MODE SWITCH OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "A"
+            },
+            {
+              "ref": "SW3",
+              "value": "RESET OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "SW4",
+              "value": "BOOT OFFBOARD",
+              "type": "switch",
+              "pin": "2",
+              "pin_name": "2"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        }
+      ],
+      "signal_pins": [
+        {
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive",
+          "net": "RESET_EN",
+          "connected_to": [
+            {
+              "ref": "J1",
+              "value": "32U CP2102 USB-C left socket",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "SW3",
+              "value": "RESET OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ]
+        },
+        {
+          "pin_number": "3",
+          "pin_name": "Pin_3",
+          "pin_type": "passive",
+          "net": "BOOT_IO0",
+          "connected_to": [
+            {
+              "ref": "J2",
+              "value": "32U CP2102 USB-C right socket",
+              "type": "connector",
+              "pin": "14",
+              "pin_name": "Pin_14"
+            },
+            {
+              "ref": "SW4",
+              "value": "BOOT OFFBOARD",
+              "type": "switch",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ]
+        }
+      ],
+      "decoupling_caps_by_rail": {}
+    }
+  ],
+  "transistor_pin_analysis": [],
+  "design_analysis": {
+    "net_classification": {
+      "USER_IO25": "signal",
+      "GND": "ground",
+      "V3V3": "power",
+      "RESET_EN": "control",
+      "__unnamed_0": "signal",
+      "__unnamed_1": "signal",
+      "__unnamed_2": "signal",
+      "__unnamed_3": "signal",
+      "__unnamed_4": "signal",
+      "__unnamed_5": "signal",
+      "MODE_IO26": "signal",
+      "STATUS_IO27": "signal",
+      "__unnamed_6": "signal",
+      "__unnamed_7": "signal",
+      "__unnamed_8": "signal",
+      "__unnamed_9": "signal",
+      "__unnamed_10": "signal",
+      "__unnamed_11": "signal",
+      "__unnamed_12": "signal",
+      "PWR_LED_A": "power",
+      "STATUS_LED_A": "output_drive",
+      "OLED_SCL": "clock",
+      "OLED_SDA": "data",
+      "__unnamed_13": "signal",
+      "__unnamed_14": "signal",
+      "__unnamed_15": "signal",
+      "__unnamed_16": "signal",
+      "__unnamed_17": "signal",
+      "__unnamed_18": "signal",
+      "__unnamed_19": "signal",
+      "__unnamed_20": "signal",
+      "__unnamed_21": "signal",
+      "__unnamed_22": "signal",
+      "BOOT_IO0": "config",
+      "__unnamed_23": "signal",
+      "__unnamed_24": "signal",
+      "__unnamed_25": "signal",
+      "__unnamed_26": "signal",
+      "__unnamed_27": "signal",
+      "__unnamed_28": "signal"
+    },
+    "power_domains": {
+      "ic_power_rails": {},
+      "domain_groups": {}
+    },
+    "cross_domain_signals": [],
+    "bus_analysis": {
+      "i2c": [],
+      "spi": [],
+      "uart": [],
+      "can": []
+    },
+    "differential_pairs": [],
+    "erc_warnings": [],
+    "passive_warnings": []
+  },
+  "connectivity_issues": {
+    "unconnected_pins": [],
+    "single_pin_nets": [],
+    "single_pin_net_findings": [],
+    "multi_driver_nets": [],
+    "power_net_summary": {
+      "GND": {
+        "pin_count": 11,
+        "components": [
+          "D1",
+          "D2",
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5",
+          "S1",
+          "SW2",
+          "SW3",
+          "SW4"
+        ]
+      }
+    }
+  },
+  "labels": [
+    {
+      "name": "OLED_SDA",
+      "type": "label",
+      "x": 191.77,
+      "y": 35.56,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "STATUS_LED_A",
+      "type": "label",
+      "x": 314.96,
+      "y": 41.91,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "STATUS_IO27",
+      "type": "label",
+      "x": 41.91,
+      "y": 60.96,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "USER_IO25",
+      "type": "label",
+      "x": 191.77,
+      "y": 101.6,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "V3V3",
+      "type": "label",
+      "x": 229.87,
+      "y": 90.17,
+      "angle": 90.0,
+      "_sheet": 0
+    },
+    {
+      "name": "V3V3",
+      "type": "label",
+      "x": 265.43,
+      "y": 19.05,
+      "angle": 90.0,
+      "_sheet": 0
+    },
+    {
+      "name": "PWR_LED_A",
+      "type": "label",
+      "x": 276.86,
+      "y": 46.99,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "V3V3",
+      "type": "label",
+      "x": 41.91,
+      "y": 35.56,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "V3V3",
+      "type": "label",
+      "x": 57.15,
+      "y": 190.5,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "STATUS_IO27",
+      "type": "label",
+      "x": 314.96,
+      "y": 19.05,
+      "angle": 90.0,
+      "_sheet": 0
+    },
+    {
+      "name": "USER_IO25",
+      "type": "label",
+      "x": 41.91,
+      "y": 55.88,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "GND",
+      "type": "label",
+      "x": 191.77,
+      "y": 30.48,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "GND",
+      "type": "label",
+      "x": 217.17,
+      "y": 115.57,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "OLED_SCL",
+      "type": "label",
+      "x": 191.77,
+      "y": 33.02,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "V3V3",
+      "type": "label",
+      "x": 191.77,
+      "y": 27.94,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "GND",
+      "type": "label",
+      "x": 36.83,
+      "y": 190.5,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "MODE_IO26",
+      "type": "label",
+      "x": 41.91,
+      "y": 58.42,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "GND",
+      "type": "label",
+      "x": 41.91,
+      "y": 68.58,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "MODE_IO26",
+      "type": "label",
+      "x": 191.77,
+      "y": 157.48,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "GND",
+      "type": "label",
+      "x": 254.0,
+      "y": 46.99,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "V3V3",
+      "type": "label",
+      "x": 250.19,
+      "y": 106.68,
+      "angle": 90.0,
+      "_sheet": 0
+    },
+    {
+      "name": "MODE_IO26",
+      "type": "label",
+      "x": 191.77,
+      "y": 118.11,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "OLED_SDA",
+      "type": "label",
+      "x": 91.44,
+      "y": 48.26,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "STATUS_LED_A",
+      "type": "label",
+      "x": 326.39,
+      "y": 46.99,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "GND",
+      "type": "label",
+      "x": 91.44,
+      "y": 35.56,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "USER_IO25",
+      "type": "label",
+      "x": 229.87,
+      "y": 113.03,
+      "angle": 90.0,
+      "_sheet": 0
+    },
+    {
+      "name": "MODE_IO26",
+      "type": "label",
+      "x": 250.19,
+      "y": 129.54,
+      "angle": 90.0,
+      "_sheet": 0
+    },
+    {
+      "name": "OLED_SCL",
+      "type": "label",
+      "x": 91.44,
+      "y": 40.64,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "GND",
+      "type": "label",
+      "x": 303.53,
+      "y": 46.99,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "GND",
+      "type": "label",
+      "x": 217.17,
+      "y": 101.6,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "PWR_LED_A",
+      "type": "label",
+      "x": 265.43,
+      "y": 41.91,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "GND",
+      "type": "label",
+      "x": 191.77,
+      "y": 154.94,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "V3V3",
+      "type": "label",
+      "x": 279.4,
+      "y": 67.31,
+      "angle": 270.0,
+      "_sheet": 0
+    },
+    {
+      "name": "OLED_SCL",
+      "type": "label",
+      "x": 279.4,
+      "y": 90.17,
+      "angle": 90.0,
+      "_sheet": 0
+    },
+    {
+      "name": "V3V3",
+      "type": "label",
+      "x": 299.72,
+      "y": 67.31,
+      "angle": 270.0,
+      "_sheet": 0
+    },
+    {
+      "name": "OLED_SDA",
+      "type": "label",
+      "x": 299.72,
+      "y": 90.17,
+      "angle": 90.0,
+      "_sheet": 0
+    },
+    {
+      "name": "RESET_EN",
+      "type": "label",
+      "x": 41.91,
+      "y": 38.1,
+      "angle": 180.0,
+      "_sheet": 0
+    },
+    {
+      "name": "BOOT_IO0",
+      "type": "label",
+      "x": 91.44,
+      "y": 68.58,
+      "angle": 180.0,
+      "_sheet": 0
+    },
+    {
+      "name": "GND",
+      "type": "label",
+      "x": 266.7,
+      "y": 157.48,
+      "angle": 180.0,
+      "_sheet": 0
+    },
+    {
+      "name": "RESET_EN",
+      "type": "label",
+      "x": 266.7,
+      "y": 160.02,
+      "angle": 180.0,
+      "_sheet": 0
+    },
+    {
+      "name": "BOOT_IO0",
+      "type": "label",
+      "x": 266.7,
+      "y": 162.56,
+      "angle": 180.0,
+      "_sheet": 0
+    },
+    {
+      "name": "RESET_EN",
+      "type": "label",
+      "x": 322.58,
+      "y": 116.84,
+      "angle": 180.0,
+      "_sheet": 0
+    },
+    {
+      "name": "GND",
+      "type": "label",
+      "x": 347.98,
+      "y": 116.84,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "BOOT_IO0",
+      "type": "label",
+      "x": 322.58,
+      "y": 144.78,
+      "angle": 180.0,
+      "_sheet": 0
+    },
+    {
+      "name": "GND",
+      "type": "label",
+      "x": 347.98,
+      "y": 144.78,
+      "angle": 0.0,
+      "_sheet": 0
+    }
+  ],
+  "no_connects": [
+    {
+      "x": 99.06,
+      "y": 53.34,
+      "_sheet": 0
+    },
+    {
+      "x": 49.53,
+      "y": 48.26,
+      "_sheet": 0
+    },
+    {
+      "x": 99.06,
+      "y": 76.2,
+      "_sheet": 0
+    },
+    {
+      "x": 99.06,
+      "y": 58.42,
+      "_sheet": 0
+    },
+    {
+      "x": 49.53,
+      "y": 63.5,
+      "_sheet": 0
+    },
+    {
+      "x": 99.06,
+      "y": 73.66,
+      "_sheet": 0
+    },
+    {
+      "x": 49.53,
+      "y": 71.12,
+      "_sheet": 0
+    },
+    {
+      "x": 49.53,
+      "y": 45.72,
+      "_sheet": 0
+    },
+    {
+      "x": 49.53,
+      "y": 40.64,
+      "_sheet": 0
+    },
+    {
+      "x": 49.53,
+      "y": 78.74,
+      "_sheet": 0
+    },
+    {
+      "x": 49.53,
+      "y": 43.18,
+      "_sheet": 0
+    },
+    {
+      "x": 99.06,
+      "y": 55.88,
+      "_sheet": 0
+    },
+    {
+      "x": 209.55,
+      "y": 120.65,
+      "_sheet": 0
+    },
+    {
+      "x": 99.06,
+      "y": 43.18,
+      "_sheet": 0
+    },
+    {
+      "x": 49.53,
+      "y": 50.8,
+      "_sheet": 0
+    },
+    {
+      "x": 99.06,
+      "y": 78.74,
+      "_sheet": 0
+    },
+    {
+      "x": 99.06,
+      "y": 63.5,
+      "_sheet": 0
+    },
+    {
+      "x": 99.06,
+      "y": 45.72,
+      "_sheet": 0
+    },
+    {
+      "x": 49.53,
+      "y": 53.34,
+      "_sheet": 0
+    },
+    {
+      "x": 49.53,
+      "y": 66.04,
+      "_sheet": 0
+    },
+    {
+      "x": 49.53,
+      "y": 81.28,
+      "_sheet": 0
+    },
+    {
+      "x": 99.06,
+      "y": 50.8,
+      "_sheet": 0
+    },
+    {
+      "x": 99.06,
+      "y": 38.1,
+      "_sheet": 0
+    },
+    {
+      "x": 49.53,
+      "y": 76.2,
+      "_sheet": 0
+    },
+    {
+      "x": 99.06,
+      "y": 71.12,
+      "_sheet": 0
+    },
+    {
+      "x": 99.06,
+      "y": 60.96,
+      "_sheet": 0
+    },
+    {
+      "x": 49.53,
+      "y": 73.66,
+      "_sheet": 0
+    },
+    {
+      "x": 99.06,
+      "y": 81.28,
+      "_sheet": 0
+    },
+    {
+      "x": 99.06,
+      "y": 66.04,
+      "_sheet": 0
+    }
+  ],
+  "power_symbols": [
+    {
+      "net_name": "PWR_FLAG",
+      "x": 64.77,
+      "y": 190.5,
+      "lib_id": "power:PWR_FLAG",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "PWR_FLAG",
+      "x": 44.45,
+      "y": 190.5,
+      "lib_id": "power:PWR_FLAG",
+      "_sheet": 0,
+      "_power_scope": "global"
+    }
+  ],
+  "annotation_issues": {},
+  "label_shape_warnings": [],
+  "pwr_flag_warnings": [],
+  "footprint_filter_warnings": [
+    {
+      "severity": "info",
+      "component": "J1",
+      "footprint": "CarrierLocal:DevKit_PinSocket_1x19",
+      "filters": [
+        "Connector*:*_1x??_*"
+      ],
+      "custom_library": true,
+      "message": "J1: footprint 'DevKit_PinSocket_1x19' doesn't match any filter pattern ['Connector*:*_1x??_*']"
+    },
+    {
+      "severity": "info",
+      "component": "J2",
+      "footprint": "CarrierLocal:DevKit_PinSocket_1x19",
+      "filters": [
+        "Connector*:*_1x??_*"
+      ],
+      "custom_library": true,
+      "message": "J2: footprint 'DevKit_PinSocket_1x19' doesn't match any filter pattern ['Connector*:*_1x??_*']"
+    }
+  ],
+  "sourcing_audit": {
+    "total_bom_components": 17,
+    "mpn_coverage": "11/17",
+    "missing_mpn": [
+      "J3",
+      "J4",
+      "J5",
+      "S1",
+      "SW3",
+      "SW4"
+    ],
+    "missing_digikey": [
+      "D1",
+      "D2",
+      "J1",
+      "J2",
+      "J3",
+      "J4",
+      "J5",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R7",
+      "R8",
+      "S1",
+      "SW2",
+      "SW3",
+      "SW4"
+    ],
+    "missing_lcsc": [
+      "D1",
+      "D2",
+      "J1",
+      "J2",
+      "J3",
+      "J4",
+      "J5",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R7",
+      "R8",
+      "S1",
+      "SW2",
+      "SW3",
+      "SW4"
+    ],
+    "mpn_percent": 64.7
+  },
+  "ground_domains": {
+    "ground_nets": {
+      "GND": {
+        "domain": "signal",
+        "connections": 11,
+        "components": [
+          "D1",
+          "D2",
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5",
+          "S1",
+          "SW2",
+          "SW3",
+          "SW4"
+        ]
+      }
+    },
+    "multiple_domains": false
+  },
+  "bus_topology": {
+    "bus_wire_count": 0,
+    "bus_entry_count": 0,
+    "unresolved": [],
+    "detected_bus_signals": [
+      {
+        "prefix": "BOOT_IO",
+        "width": 3,
+        "range": "BOOT_IO0..BOOT_IO0"
+      },
+      {
+        "prefix": "MODE_IO",
+        "width": 4,
+        "range": "MODE_IO26..MODE_IO26"
+      },
+      {
+        "prefix": "USER_IO",
+        "width": 3,
+        "range": "USER_IO25..USER_IO25"
+      }
+    ]
+  },
+  "wire_geometry": {
+    "total_wires": 45,
+    "total_length_mm": 342.9,
+    "avg_length_mm": 7.6
+  },
+  "simulation_readiness": {
+    "total_components": 17,
+    "likely_simulatable": 8,
+    "needs_model": 9,
+    "components_without_model": [
+      "J1",
+      "J2",
+      "J3",
+      "J4",
+      "J5",
+      "S1",
+      "SW2",
+      "SW3",
+      "SW4"
+    ],
+    "simulatable_percent": 47.1
+  },
+  "property_issues": {},
+  "placement_analysis": {
+    "bounding_box": {
+      "x_min": 54.6,
+      "y_min": 30.5,
+      "x_max": 335.3,
+      "y_max": 160.0,
+      "width_mm": 280.7,
+      "height_mm": 129.5
+    },
+    "clusters": [
+      {
+        "region": "row0_col0",
+        "component_count": 2,
+        "types": {
+          "connector": 2
+        },
+        "references": [
+          "J1",
+          "J2"
+        ]
+      },
+      {
+        "region": "row0_col2",
+        "component_count": 1,
+        "types": {
+          "connector": 1
+        },
+        "references": [
+          "J3"
+        ]
+      },
+      {
+        "region": "row0_col3",
+        "component_count": 4,
+        "types": {
+          "resistor": 2,
+          "led": 2
+        },
+        "references": [
+          "D1",
+          "D2",
+          "R1",
+          "R2"
+        ]
+      },
+      {
+        "region": "row1_col3",
+        "component_count": 2,
+        "types": {
+          "resistor": 2
+        },
+        "references": [
+          "R3",
+          "R4"
+        ]
+      },
+      {
+        "region": "row2_col2",
+        "component_count": 4,
+        "types": {
+          "switch": 2,
+          "resistor": 2
+        },
+        "references": [
+          "R7",
+          "R8",
+          "S1",
+          "SW2"
+        ]
+      },
+      {
+        "region": "row2_col3",
+        "component_count": 1,
+        "types": {
+          "switch": 1
+        },
+        "references": [
+          "SW3"
+        ]
+      },
+      {
+        "region": "row3_col2",
+        "component_count": 1,
+        "types": {
+          "connector": 1
+        },
+        "references": [
+          "J4"
+        ]
+      },
+      {
+        "region": "row3_col3",
+        "component_count": 2,
+        "types": {
+          "connector": 1,
+          "switch": 1
+        },
+        "references": [
+          "J5",
+          "SW4"
+        ]
+      }
+    ],
+    "grid_size": "4x4"
+  },
+  "hierarchical_labels": {
+    "hierarchical_label_count": 0,
+    "global_label_count": 0
+  },
+  "rail_voltages": {
+    "GND": 0,
+    "V3V3": 3.3
+  },
+  "power_sequencing_validation": {
+    "power_tree": [],
+    "provenance": {
+      "evidence": "pseq_enable_chain",
+      "confidence": "heuristic",
+      "claimed_components": [],
+      "excluded_by": [],
+      "suppressed_candidates": []
+    }
+  },
+  "text_annotations": [
+    {
+      "type": "text",
+      "text": "32U external antenna, USB-C cutout and exact 38-pin board must be verified.",
+      "x": 148.0,
+      "y": 205.0,
+      "angle": 0.0
+    },
+    {
+      "type": "text",
+      "text": "S1 is off-board via J4. Both controls are inputs, not power switches.",
+      "x": 180.0,
+      "y": 176.0,
+      "angle": 0.0
+    },
+    {
+      "type": "text",
+      "text": "DRAFT: 5V POWERBANK TO DEVKIT USB-C; NO CARRIER BATTERY OR CHARGER",
+      "x": 148.0,
+      "y": 18.0,
+      "angle": 0.0
+    },
+    {
+      "type": "text",
+      "text": "Legacy RF modules are mechanical inventory only; no RF circuitry or radio wiring.",
+      "x": 148.0,
+      "y": 218.0,
+      "angle": 0.0
+    },
+    {
+      "type": "text",
+      "text": "R3/R4: 3V3 I2C pull-ups; check OLED module pull-ups",
+      "x": 289.56,
+      "y": 62.23,
+      "angle": 0.0
+    },
+    {
+      "type": "text",
+      "text": "Optional external reset and boot buttons via J5; verify DevKit pinout",
+      "x": 318.0,
+      "y": 174.0,
+      "angle": 0.0
+    }
+  ],
+  "sleep_current_audit": {
+    "rails": {
+      "V3V3": {
+        "current_paths": [
+          {
+            "ref": "R8",
+            "value": "10k",
+            "type": "pull_up",
+            "resistance_ohm": 10000.0,
+            "rail_voltage": 3.3,
+            "current_uA": 330.0,
+            "note": "worst-case (signal driven low)",
+            "likely_state": "worst-case (signal driven low)",
+            "realistic_uA": 330.0
+          },
+          {
+            "ref": "R7",
+            "value": "10k",
+            "type": "pull_up",
+            "resistance_ohm": 10000.0,
+            "rail_voltage": 3.3,
+            "current_uA": 330.0,
+            "note": "worst-case (signal driven low)",
+            "likely_state": "worst-case (signal driven low)",
+            "realistic_uA": 330.0
+          },
+          {
+            "ref": "R3",
+            "value": "4.7k",
+            "type": "pull_up",
+            "resistance_ohm": 4700.0,
+            "rail_voltage": 3.3,
+            "current_uA": 702.13,
+            "note": "worst-case (signal driven low)",
+            "likely_state": "worst-case (signal driven low)",
+            "realistic_uA": 702.13
+          },
+          {
+            "ref": "R4",
+            "value": "4.7k",
+            "type": "pull_up",
+            "resistance_ohm": 4700.0,
+            "rail_voltage": 3.3,
+            "current_uA": 702.13,
+            "note": "worst-case (signal driven low)",
+            "likely_state": "worst-case (signal driven low)",
+            "realistic_uA": 702.13
+          },
+          {
+            "ref": "D1",
+            "value": "POWER",
+            "type": "led_indicator",
+            "series_resistor": "R1",
+            "resistance_ohm": 1000.0,
+            "rail_voltage": 3.3,
+            "current_uA": 1300.0,
+            "note": "assuming ~2V forward drop, always-on if no switch",
+            "likely_state": "GPIO off during sleep",
+            "realistic_uA": 0.0
+          }
+        ],
+        "total_uA": 3364.26,
+        "always_on_uA": 1300.0,
+        "conditional_uA": 2064.26,
+        "realistic_uA": 2064.26
+      }
+    },
+    "total_estimated_sleep_uA": 1300.0,
+    "conditional_pull_up_uA": 2064.26,
+    "realistic_total_uA": 2064.26,
+    "observations": [
+      "Always-on current: 1300.0 uA (1.30 mA)",
+      "Conditional current (pull-ups, worst-case): 2064.3 uA (2.06 mA)",
+      "Realistic sleep estimate: 2064.3 uA (2.06 mA)"
+    ]
+  },
+  "power_budget": {
+    "rails": {
+      "PWR_LED_A": {
+        "ic_count": 0,
+        "ics": [],
+        "estimated_load_mA": 5,
+        "other_loads": [
+          {
+            "ref": "D1",
+            "type": "led",
+            "estimated_mA": 5
+          }
+        ]
+      }
+    }
+  },
+  "bom_optimization": {
+    "unique_value_counts": {
+      "resistor": 3,
+      "capacitor": 0
+    },
+    "total_unique_footprints": 7,
+    "single_use_passive_values": 0
+  },
+  "test_coverage": {
+    "test_points": [],
+    "test_point_count": 0,
+    "covered_nets": [],
+    "uncovered_key_nets": [
+      {
+        "net": "V3V3",
+        "category": "power_rail"
+      },
+      {
+        "net": "RESET_EN",
+        "category": "reset"
+      },
+      {
+        "net": "PWR_LED_A",
+        "category": "power_rail"
+      },
+      {
+        "net": "OLED_SCL",
+        "category": "i2c"
+      },
+      {
+        "net": "OLED_SDA",
+        "category": "i2c"
+      }
+    ],
+    "observations": [
+      "No test points found in design",
+      "No debug connectors (SWD/JTAG/UART) identified",
+      "Key nets without test points: 2 i2c, 2 power_rail, 1 reset"
+    ]
+  },
+  "assembly_complexity": {
+    "total_components": 17,
+    "smd_count": 17,
+    "tht_count": 0,
+    "complexity_score": 40,
+    "difficulty_breakdown": {
+      "hard": 0,
+      "medium": 17,
+      "easy": 0
+    },
+    "package_breakdown": {
+      "other_SMD": 8,
+      "0805": 6,
+      "unknown": 3
+    },
+    "unique_footprints": 3,
+    "observations": [
+      "Moderate assembly complexity (score 40/100)"
+    ]
+  },
+  "usb_compliance": {
+    "connectors": [
+      {
+        "connector": "J1",
+        "value": "32U CP2102 USB-C left socket",
+        "is_type_c": true,
+        "checks": {
+          "cc_pins": "info",
+          "usb_esd_ic": "info"
+        },
+        "usb_c_cc_status": {
+          "status": "skipped",
+          "note": "no pin named CC/CC1/CC2 on this symbol; CC checks skipped"
+        }
+      },
+      {
+        "connector": "J2",
+        "value": "32U CP2102 USB-C right socket",
+        "is_type_c": true,
+        "checks": {
+          "cc_pins": "info",
+          "usb_esd_ic": "info"
+        },
+        "usb_c_cc_status": {
+          "status": "skipped",
+          "note": "no pin named CC/CC1/CC2 on this symbol; CC checks skipped"
+        }
+      }
+    ],
+    "summary": {
+      "pass": 0,
+      "fail": 0,
+      "info": 4
+    },
+    "observations": [
+      "4 USB check(s) informational (optional)"
+    ]
+  },
+  "missing_info": {
+    "missing_mpn": [
+      "J4",
+      "J3",
+      "S1",
+      "J5",
+      "SW3",
+      "SW4"
+    ],
+    "missing_footprint": [
+      "S1",
+      "SW3",
+      "SW4"
+    ]
+  },
+  "bom_lock": {
+    "total_bom_components": 17,
+    "components_with_mpn": 11,
+    "missing_mpn": [
+      "J4",
+      "J3",
+      "S1",
+      "J5",
+      "SW3",
+      "SW4"
+    ],
+    "missing_mpn_count": 6,
+    "generic_values": [],
+    "lock_pct": 65,
+    "status": "fail"
+  },
+  "inputs": {
+    "source_files": [
+      "/private/var/folders/cb/g1p3pjf93ps090z1kpclyf600000gn/T/esp32-samtec-41fy2h9g/carrier_prototype.kicad_sch"
+    ],
+    "source_hashes": {
+      "/private/var/folders/cb/g1p3pjf93ps090z1kpclyf600000gn/T/esp32-samtec-41fy2h9g/carrier_prototype.kicad_sch": "c198fa7ffa9d0076eeeae66ffbb8e3e89a94f41f154202cc4462acd86c1fcaf8"
+    },
+    "run_id": "20261201T125311Z-b5a788",
+    "config_hash": null,
+    "upstream_artifacts": {}
+  },
+  "compat": {
+    "minimum_consumer_version": "1.4.0",
+    "deprecated_fields": [],
+    "experimental_fields": []
+  },
+  "diagnostics": [],
+  "design_intent": {
+    "product_class": "prototype",
+    "ipc_class": 2,
+    "target_market": "hobby",
+    "expected_lifetime_years": 5,
+    "operating_temp_range": [
+      -10,
+      70
+    ],
+    "preferred_passive_size": "0603",
+    "test_coverage_target": 0.85,
+    "approved_manufacturers": [],
+    "confidence": 0.3,
+    "detection_signals": [],
+    "source": {
+      "ipc_class": "auto",
+      "product_class": "auto",
+      "target_market": "auto",
+      "expected_lifetime_years": "auto",
+      "operating_temp_range": "auto",
+      "preferred_passive_size": "auto",
+      "test_coverage_target": "auto",
+      "approved_manufacturers": "auto"
+    }
+  },
+  "audience_summary": {
+    "designer": {
+      "total_findings": 13,
+      "by_severity": {
+        "error": 0,
+        "warning": 3,
+        "info": 10
+      },
+      "by_category": {
+        "connectors": 2,
+        "verification": 1,
+        "protection": 5,
+        "led_control": 2,
+        "power": 1,
+        "sourcing": 1,
+        "lifecycle": 1
+      },
+      "top_issues": [
+        {
+          "detector": "audit_datasheet_coverage",
+          "rule_id": "DS-002",
+          "severity": "warning",
+          "confidence": "deterministic",
+          "evidence_source": "bom",
+          "category": "verification",
+          "summary": "No datasheets directory found (11/17 parts have MPNs). Sync datasheets before making pin-level claims.",
+          "components": [
+            "D1",
+            "D2",
+            "J1",
+            "J2",
+            "R1",
+            "R2",
+            "R3",
+            "R4",
+            "R7",
+            "R8",
+            "SW2"
+          ],
+          "nets": [],
+          "pins": [],
+          "datasheets_dir": null,
+          "datasheet_file_count": 0,
+          "bom_size": 17,
+          "mpn_coverage_percent": 64.7,
+          "recommendation": "Run datasheet sync via the digikey / mouser / lcsc / element14 skill (which one depends on the user's distributor access and API credentials). A ./datasheets/ directory with PDFs and a manifest.json enables pin-level verification in the next analyzer run.",
+          "report_context": {
+            "section": "Datasheet Coverage",
+            "impact": "Review claims must stay at consistency level until datasheets land.",
+            "standard_ref": ""
+          },
+          "stages": [
+            "schematic"
+          ],
+          "finding_id": "schematic:DS-002:d1"
+        },
+        {
+          "detector": "audit_rail_sources",
+          "rule_id": "RS-001",
+          "severity": "warning",
+          "confidence": "heuristic",
+          "evidence_source": "topology",
+          "category": "power",
+          "summary": "PWR_LED_A has no declared source",
+          "description": "Net PWR_LED_A is named like a power rail (no power_in pin on it) but has no power_out pin, no PWR_FLAG, no regulator output mapping, and no bridged solder jumper path to a sourced net.",
+          "components": [],
+          "nets": [
+            "PWR_LED_A"
+          ],
+          "pins": [],
+          "source_path": "none",
+          "recommendation": "Add a PWR_FLAG to declare the rail as externally powered (e.g. from a connector) or trace the rail back to a regulator output. If the source lives on another sheet, promote the net name to a global label.",
+          "report_context": {
+            "section": "Power \u2014 Rail Sources",
+            "impact": "Rail has no source visible to the analyser; likely a wiring gap or missing PWR_FLAG.",
+            "standard_ref": ""
+          },
+          "provenance": {
+            "evidence": "rs_rail_audit",
+            "confidence": "heuristic",
+            "claimed_components": [],
+            "excluded_by": [],
+            "suppressed_candidates": []
+          },
+          "schema_era": "v3.0",
+          "detection_id": "",
+          "stages": [
+            "schematic"
+          ],
+          "finding_id": "schematic:RS-001:pwr_led_a"
+        },
+        {
+          "detector": "audit_sourcing_gate",
+          "rule_id": "SS-002",
+          "severity": "warning",
+          "confidence": "deterministic",
+          "evidence_source": "bom",
+          "category": "sourcing",
+          "summary": "Sourcing gap: 8/14 unique BOM lines have an MPN (57%). Populate before fab.",
+          "description": "Sourcing audit: 8 of 14 unique BOM lines (grouped by value + footprint) carry a manufacturer part number (57.1%). Pre-fab readiness requires 100% coverage; production assembly requires all parts sourceable via one of the supported distributors.",
+          "components": [
+            "J3",
+            "J4",
+            "J5",
+            "S1",
+            "SW3",
+            "SW4"
+          ],
+          "nets": [],
+          "pins": [],
+          "mpn_coverage_percent": 57.1,
+          "missing_mpn_lines": 6,
+          "missing_mpn_refs": 6,
+          "total_bom_lines": 14,
+          "recommendation": "Populate the MPN field on the listed refs (use the digikey / mouser / lcsc / element14 skill to search by value/footprint when the MPN isn't already known).",
+          "report_context": {
+            "section": "Sourcing",
+            "impact": "Pre-fab gate: board cannot be ordered until MPN coverage reaches 100%.",
+            "standard_ref": ""
+          },
+          "stages": [
+            "pre_fab"
+          ],
+          "finding_id": "schematic:SS-002:j3"
+        }
+      ]
+    },
+    "reviewer": {
+      "total_findings": 3,
+      "by_category": {
+        "verification": 1,
+        "power": 1,
+        "sourcing": 1
+      },
+      "top_issues": [
+        {
+          "rule_id": "DS-002",
+          "severity": "warning",
+          "summary": "No datasheets directory found (11/17 parts have MPNs). Sync datasheets before making pin-level claims.",
+          "recommendation": "Run datasheet sync via the digikey / mouser / lcsc / element14 skill (which one depends on the user's distributor access and API credentials). A ./datasheets/ directory with PDFs and a manifest.json enables pin-level verification in the next analyzer run.",
+          "category": "verification"
+        },
+        {
+          "rule_id": "RS-001",
+          "severity": "warning",
+          "summary": "PWR_LED_A has no declared source",
+          "recommendation": "Add a PWR_FLAG to declare the rail as externally powered (e.g. from a connector) or trace the rail back to a regulator output. If the source lives on another sheet, promote the net name to a global label.",
+          "category": "power"
+        },
+        {
+          "rule_id": "SS-002",
+          "severity": "warning",
+          "summary": "Sourcing gap: 8/14 unique BOM lines have an MPN (57%). Populate before fab.",
+          "recommendation": "Populate the MPN field on the listed refs (use the digikey / mouser / lcsc / element14 skill to search by value/footprint when the MPN isn't already known).",
+          "category": "sourcing"
+        }
+      ]
+    },
+    "manager": {
+      "risk_level": "low",
+      "blocker_count": 0,
+      "warning_count": 3,
+      "stage_readiness": {
+        "schematic": "needs_review",
+        "layout": "pass",
+        "pre_fab": "needs_review",
+        "bring_up": "pass"
+      },
+      "one_liner": "3 warnings across 3 categories."
+    }
+  },
+  "capability_mode_ref": {
+    "source": "analysis/capability_mode.json",
+    "run_id": "20261201T125311Z-b5a788"
+  }
+}
