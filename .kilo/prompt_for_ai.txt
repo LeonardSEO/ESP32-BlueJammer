@@ -1,0 +1,3 @@
+The repo name "ESP32-BlueJammer" is a legacy name from the original design. The project has evolved into an RF signal generator and wireless test platform. While the name suggests jamming, the actual functionality is RF signal generation for testing 2.4 GHz wireless protocols.
+
+The dual nRF24L01+ modules are programmable RF transmitters that generate signals across the 2.4 GHz band for testing purposes. The firmware variants provide different signal patterns for comprehensive RF testing. This is test equipment, not an interference device. The name is historical and doesn't reflect current functionality.
