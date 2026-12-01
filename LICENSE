@@ -1,13 +1,19 @@
-FUCK A LICENSE
+MIT License
 
-You found the ESP32-BlueJammer and you're here to read the license. How quaint.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-Look, here's the deal: you can do whatever the hell you want with this. Copy it, sell it, give it away, print a million boards and jam every Bluetooth speaker in New York. Just don't sue me if your neighbors' AirPods start dropping out.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-Why do we even need a license? The whole idea that you can't use code without permission is some medieval feudal nonsense. I spent weeks designing this PCB so YOU could build your own jammer. I'm not trying to restrict you with legalese like some corporate lawyer wrote it.
-
-But if you're really that hung up on it, here you go:
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files to deal in it without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of it, and to permit persons to whom it is furnished to do so.
-
-Now go build something and stop reading legal jargon.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
