@@ -25,7 +25,7 @@ Two nRF24L01+ transceivers driven by an ESP32 flood the 2.4 GHz band with noise 
 
 This repository is the **hardware**: a fabricable carrier with module sockets, an OLED header, mode and user buttons, status LEDs, a boot/reset header, test pads and a printable enclosure. Firmware binaries are included, and the board runs the well-known upstream firmware unmodified.
 
-| | |
+| Specification | Value |
 |---|---|
 | **Band** | 2.400 – 2.525 GHz (nRF24 channels 1–125) |
 | **Radio** | 2 × nRF24L01+ PA/LNA, one per SPI bus |
