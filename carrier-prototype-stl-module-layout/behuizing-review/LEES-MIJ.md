@@ -1,8 +1,10 @@
 # Vepando DIY-behuizing – reviewmodel
 
-Dit is een beoordelingsexemplaar van de **reguliere DIY-behuizing** uit `../referentie/ESP32-RF_DIY-PCB_enclosure.stl`, met de doorgestoken `carrier_doorsteek` als voorlopig printmodel. De bronbestanden zijn ongewijzigd. De in de oorspronkelijke README genoemde 70 × 55 mm hoort bij de perfboardprototype en is niet als maat van deze behuizing gebruikt.
+Dit is een beoordelingsexemplaar van de **reguliere DIY-behuizing** uit `../../3D files/ESP32-RF_DIY-PCB_enclosure/ESP32-RF_DIY-PCB_enclosure.stl`, met de doorgestoken `carrier_doorsteek` als voorlopig printmodel. De bronbestanden zijn ongewijzigd. De in de oorspronkelijke README genoemde 70 × 55 mm hoort bij de perfboardprototype en is niet als maat van deze behuizing gebruikt.
 
 ## Bestanden
+
+De meshbestanden zelf zijn niet in de repository opgenomen; genereer ze met `maak-reviewmodel.py`. Beschreven staan de eerder gemaakte uitvoer:
 
 - `Vepando-DIY-Bambu-REVIEW.3mf`: twee zwarte schalen naast elkaar; geopend en visueel bekeken in Bambu Studio 2.9.01.70. De projectgegevens komen uit de lokaal bewaarde werkbasis met een Bambu Lab A1, 0,2 mm nozzle en PLA. Dat is een overgenomen werkbasis, geen bevestiging van de juiste instellingen voor een echte print.
 - `Vepando-DIY-boven-REVIEW.stl` en `Vepando-DIY-onder-REVIEW.stl`: afzonderlijke, binaire STL's. De uitsparingen en steunen zijn onderdeel van de mesh zelf; ze hangen niet af van Bambu-specifieke negatieve volumes. STL bevat geen kleur; de zwarte kleur in 3MF/een echte print komt van de filamentkeuze.

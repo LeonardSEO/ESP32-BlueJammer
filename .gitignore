@@ -1,5 +1,7 @@
 .DS_Store
 **/.DS_Store
+.kilo/
+.codex/
 _autosave-*
 *.kicad_pcb-bak
 fp-info-cache

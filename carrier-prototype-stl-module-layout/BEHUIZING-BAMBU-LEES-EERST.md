@@ -1,6 +1,6 @@
 # Bambu Studio: DIY-behuizing als controlemodel
 
-**Concept voor beoordeling — niet printen.** `behuizing-vepando-BAMBU-concept-NIET-PRINTEN.3mf` is een afzonderlijk bewerkbaar Bambu Studio-model, gemaakt uit de geselecteerde reguliere `referentie/ESP32-RF_DIY-PCB_enclosure.stl`. De originele STL en 3MF zijn niet veranderd. Beide schalen liggen in de oorspronkelijke afdrukoriëntatie naast elkaar en zijn in het bestand bewust als **niet printbaar** aangemerkt. Er zitten geen geslicede printerinstructies in het bestand.
+**Concept voor beoordeling — niet printen.** `behuizing-vepando-BAMBU-concept-NIET-PRINTEN.3mf` is een afzonderlijk bewerkbaar Bambu Studio-model, gemaakt uit de geselecteerde reguliere `../3D files/ESP32-RF_DIY-PCB_enclosure/ESP32-RF_DIY-PCB_enclosure.stl`. De originele STL en 3MF zijn niet veranderd. Beide schalen liggen in de oorspronkelijke afdrukoriëntatie naast elkaar en zijn in het bestand bewust als **niet printbaar** aangemerkt. Er zitten geen geslicede printerinstructies in het bestand.
 
 Het bestand gebruikt **Bambu-specifieke negatieve volumes** voor uitsparingen. Andere 3MF-viewers kunnen die als massieve onderdelen tonen of afdrukken. De Bambu-opdrachtregel `--export-stl` mag hier niet worden gebruikt als bewijs van een gemaakte uitsparing: in een afzonderlijke kubusproef exporteerde die de massieve kubus zonder het negatieve gat. Een eventuele STL moet later met een werkelijk uitgevoerde meshboolean worden gemaakt en afzonderlijk gecontroleerd.
 
