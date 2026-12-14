@@ -1,6 +1,6 @@
 # Cleanup record
 
-Each directory listed in the first table includes its contents. The current PCB revision lives in `PCB/v1.0-rc1/`, and the 20 firmware binaries live in `Firmware/` with their original relative names and checksums. The 15 paths in the first table were approved and removed on 1 December 2026. All retained paths were checked before and after cleanup.
+Each directory listed in the first table includes its contents. `PCB/v1.0-rc1/` is the initial release; revisions v2.0 through v2.7 followed the same route and are not repeats of this cleanup. The 20 firmware binaries live in `Firmware/` with their original relative names and checksums. The 15 paths in the first table were approved and removed on 1 December 2026. All retained paths were checked before and after cleanup.
 
 ## Removed after approval
 
@@ -31,4 +31,8 @@ Each directory listed in the first table includes its contents. The current PCB 
 | `.kilo/` | Local tool configuration. |
 | `LICENSE` | Original license text. |
 | `Firmware/` | Preserved original firmware archive, including the locked binaries. |
-| `PCB/v1.0-rc1/` and `README.md` | Current English release and project index. |
+| `PCB/v1.0-rc1/` and `README.md` | Initial release, and the project index. |
+
+## Revisions after this record
+
+v2.0 to v2.7 were designed after this cleanup and live in their own `PCB/` folders. Each carries a verification report; the current design is [v2.7](PCB/v2.7/README.md). Nothing in this record was undone by them.

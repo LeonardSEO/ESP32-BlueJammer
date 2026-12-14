@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "CarrierLocal")(type "KiCad")(uri "${KIPRJMOD}/CarrierLocal.pretty")(options "")(descr "Header with non-fabrication outline for the enclosure-fit prototype"))
+)

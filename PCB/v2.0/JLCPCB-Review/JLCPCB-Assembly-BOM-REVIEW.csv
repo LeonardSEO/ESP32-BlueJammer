@@ -1,0 +1,4 @@
+Comment,Designator,Footprint,LCSC Part #,MPN,Manufacturer,JLCPCB Library,Quantity,Notes
+4.7k,"R1,R2,R3",R_0805_2012Metric,C60816,RC0805FR-074K7L,YAGEO,Extended,3,"R1 = blue status LED series on GPIO27; R2/R3 = I2C pull-ups to 3V3. Value per owner table; see note on LED current."
+10uF,"C1,C2",C_0805_2012Metric,C15850,CL21A106KAYNNNE,Samsung,Basic,2,"nRF24 VCC decoupling (C1=HSPI module, C2=VSPI module). 25V X5R."
+BLUE,D1,LED_0805_2012Metric,C2293,KT-0805B,Hubei KENTO,Extended,1,"Blue status LED. KiCad pad 1 = cathode (K). Confirm polarity/rotation in JLCPCB preview."

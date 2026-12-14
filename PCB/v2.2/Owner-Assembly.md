@@ -1,0 +1,12 @@
+# Owner parts and bring-up
+
+Use the 55 × 69 mm v2.2 carrier with a factory-pinned 38-position OT8921 USB-C ESP32-32U DevKit (25.40 mm row spacing), the QT revision of the Adafruit 326 OLED and its four-wire STEMMA QT cable. Supply two factory-pinned 24L01-PA nRF24L01+ PA/LNA modules matching the supplied 40.8 × 15.3 mm drawing, two compatible 2.4 GHz SMA antennas, and the ESP32 antenna with its matching IPEX lead. Use insulated OLED standoffs, low-profile fasteners and supports under the SMA ends.
+
+JLCPCB assembles all carrier components on the front, including the two HCTL female SMT sockets and two WCH controllers. The plug-in radios, ESP32, OLED, antenna hardware and cables are owner supplied. Use modules with the male 2×4 pins already fitted downward and the SMA connector already soldered. The alternate 1.27 mm edge contacts on the radio require no carrier connection.
+
+1. With power off, dry-fit both modules. View the carrier from above, USB-C to the left, SMA to the bottom. The square GND contact on each module belongs at the small “1” above the right end of its socket. Check pin engagement, clearance above C3/C4 and nearby parts, and available grip and SMA support. The headers are unkeyed.
+2. Before inserting the modules for electrical testing, mount the OLED at the rear and connect its cable to J3. Seat the ESP32 evenly across the four socket strips. Power from DevKit USB-C. Measure approximately 3.3 V between each RF socket's VCC and GND contacts, and check polarity. Disconnect power before fitting or removing a module.
+3. Program both receiver controllers once unless the assembler explicitly confirms a programming service. Use a WCH-LinkE in RISC-V mode and spring contacts. TP1 (A) and TP2 (B) are the individual SWIO signals. TP3 is ground; TP4 monitors the 3.3 V rail. Use board power and a common ground. Leave the programmer's power-output lead open when the board is USB powered. Flash the same binary on each controller, using SWIO A and B in turn, and verify readback. The solderless contact pitch is 2.54 mm. A blank controller will not receive packets. [Bridge firmware and test procedure](../../RF-Measurement/v2.2/README.md)
+4. Load the existing v2.1 packet counter on the ESP32, fit the modules and supports with power off, and attach the three antennas. Support the SMA connector body when tightening. Run the fixed-address packet test and check for valid A and B records on USB.
+
+Physical fit, antenna articulation, programming on actual hardware and packet reception require a first article.

@@ -1,0 +1,5 @@
+run_id,date,operator,condition_group,condition_value,distance_m,channel,data_rate,tx_power,antenna_orientation,N_sent,N_received,duplicates,loss,PRR_percent,notes
+1,2026-12-01,,baseline,1m LOS,1.0,76,250kbps,LOW,vertical,1000,,,,,"baseline run 1"
+2,2026-12-01,,baseline,1m LOS,1.0,76,250kbps,LOW,vertical,1000,,,,,"baseline run 2"
+3,2026-12-01,,baseline,1m LOS,1.0,76,250kbps,LOW,vertical,1000,,,,,"baseline run 3"
+4,2026-12-01,,distance,5 m,5.0,76,250kbps,LOW,vertical,1000,,,,,"change distance only"
